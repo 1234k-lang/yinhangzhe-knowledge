@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>浪尖大学生用户地图</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      color-scheme: dark;
+      --bg: #050506;
+      --surface: rgba(22, 22, 24, .72);
+      --surface-2: rgba(34, 34, 37, .66);
+      --surface-3: rgba(12, 12, 14, .78);
+      --line: rgba(255, 255, 255, .09);
+      --line-soft: rgba(255, 255, 255, .055);
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --soft: #d7d7dc;
+      --cyan: #8fd8ff;
+      --amber: #ffd166;
+      --green: #7be0ad;
+      --point-calm: #79d8ff;
+      --point-hot: #ffd166;
+      --red: #ff6270;
+      --shadow: 0 24px 80px rgba(0, 0, 0, .28);
+    }
+    html { background: var(--bg); }
+    body.map-fullscreen-active { overflow: hidden; }
+    body {
+      background: linear-gradient(180deg, #121213 0%, #070707 50%, #020202 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+      margin: 0;
+      min-height: 100vh;
+    }
+    body::before {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,255,255,.07), transparent 34%),
+        linear-gradient(180deg, rgba(255,255,255,.035), transparent 30%);
+      content: "";
+      inset: 0;
+      pointer-events: none;
+      position: fixed;
+    }
+    main { display: grid; gap: 16px; margin: 0 auto; max-width: 1720px; padding: 26px; position: relative; }
+    @keyframes surfaceIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes mapLineIn {
+      from { opacity: 0; stroke-opacity: 0; }
+      to { opacity: 1; stroke-opacity: 1; }
+    }
+    @keyframes pointIn {
+      from { opacity: 0; transform: scale(.72); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pointBreathe {
+      0%, 100% { filter: drop-shadow(0 0 12px rgba(255, 209, 102, .2)); transform: scale(1); }
+      50% { filter: drop-shadow(0 0 24px rgba(255, 209, 102, .38)); transform: scale(1.08); }
+    }
+    @keyframes labelIn {
+      from { opacity: 0; transform: translateX(-4px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .page-header {
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,.065);
+      display: flex;
+      gap: 16px;
+      justify-content: space-between;
+      min-height: 74px;
+      padding: 4px 0 20px;
+    }
+    .eyebrow { color: var(--muted); font-size: 12px; font-weight: 760; letter-spacing: 0; margin: 0 0 8px; }
+    h1 { font-size: 42px; font-weight: 760; letter-spacing: 0; line-height: 1.05; margin: 0; }
+    h2 { font-size: 20px; font-weight: 720; line-height: 1.2; margin: 0; }
+    p { color: var(--muted); margin: 7px 0 0; }
+    a { color: var(--cyan); text-decoration: none; }
+    .back-link {
+      align-items: center;
+      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--soft);
+      display: inline-flex;
+      font-weight: 800;
+      gap: 8px;
+      min-height: 40px;
+      padding: 0 12px;
+    }
+    .back-link:hover { border-color: rgba(143, 216, 255, .34); color: var(--text); }
+    section {
+      backdrop-filter: blur(22px);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.018)),
+        var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 14px;
+    }
+    .filter-panel { animation: surfaceIn 520ms cubic-bezier(.22, 1, .36, 1) both; box-shadow: 0 18px 54px rgba(0,0,0,.18); padding: 16px; }
+    .toolbar { align-items: end; display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(160px, 1fr)) auto auto; }
+    label { color: var(--muted); display: grid; font-size: 12px; font-weight: 750; gap: 6px; }
+    select, button {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      font: inherit;
+      min-height: 40px;
+      padding: 0 10px;
+    }
+    select {
+      background: rgba(10, 10, 12, .88);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
+    }
+    select:focus, button:focus-visible {
+      border-color: rgba(143, 216, 255, .7);
+      box-shadow: 0 0 0 3px rgba(143, 216, 255, .12);
+      outline: 0;
+    }
+    button {
+      align-self: end;
+      background: rgba(255, 255, 255, .065);
+      cursor: pointer;
+      font-weight: 750;
+    }
+    button:hover { border-color: rgba(255,255,255,.2); filter: brightness(1.05); }
+    button.primary { background: linear-gradient(135deg, #176a7f, #247e73); border-color: rgba(143, 216, 255, .28); }
+    .stats {
+      backdrop-filter: none;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(5, minmax(120px, 1fr));
+      padding: 0;
+    }
+    .stat {
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.018)),
+        rgba(20, 20, 22, .62);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: 8px;
+      color: var(--muted);
+      min-height: 72px;
+      padding: 11px 12px;
+      animation: surfaceIn 560ms cubic-bezier(.22, 1, .36, 1) both;
+    }
+    .stat:nth-child(2) { animation-delay: 45ms; }
+    .stat:nth-child(3) { animation-delay: 90ms; }
+    .stat:nth-child(4) { animation-delay: 135ms; }
+    .stat:nth-child(5) { animation-delay: 180ms; }
+    .stat span { display: block; font-size: 12px; font-weight: 750; }
+    .stat strong { color: var(--text); display: block; font-size: 30px; line-height: 1.1; margin-top: 8px; }
+    .stat small { color: var(--muted); display: block; margin-top: 6px; }
+    .layout {
+      align-items: start;
+      display: grid;
+      gap: 18px;
+      grid-template-columns: minmax(800px, 1fr) minmax(292px, 340px);
+      min-height: calc(100vh - 32px);
+    }
+    .map-wrap {
+      animation: surfaceIn 620ms cubic-bezier(.22, 1, .36, 1) both;
+      display: flex;
+      flex-direction: column;
+      height: min(980px, calc(100vh - 32px));
+      min-height: 760px;
+      overflow: hidden;
+      padding: 0;
+      position: sticky;
+      top: 16px;
+    }
+    .map-wrap.is-fullscreen {
+      height: auto;
+      inset: 14px;
+      min-height: 0;
+      position: fixed;
+      top: 14px;
+      z-index: 40;
+    }
+    .map-wrap:fullscreen {
+      border-radius: 0;
+      height: 100vh;
+      min-height: 0;
+      width: 100vw;
+    }
+    .map-titlebar {
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      display: flex;
+      justify-content: space-between;
+      min-height: 70px;
+      padding: 16px 18px;
+    }
+    .map-titlebar p { font-size: 13px; margin-top: 5px; }
+    .map-badge {
+      background: rgba(123, 224, 173, .06);
+      border: 1px solid rgba(123, 224, 173, .22);
+      border-radius: 999px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 10px;
+      white-space: nowrap;
+    }
+    #map {
+      cursor: grab;
+      display: block;
+      flex: 1;
+      min-height: 0;
+      touch-action: none;
+      width: 100%;
+    }
+    #map.is-dragging { cursor: grabbing; }
+    .map-controls {
+      align-items: center;
+      backdrop-filter: blur(18px);
+      background: rgba(24, 24, 26, .62);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px;
+      display: flex;
+      gap: 6px;
+      left: 18px;
+      padding: 6px;
+      position: absolute;
+      top: 88px;
+      z-index: 2;
+    }
+    .map-controls button {
+      align-self: center;
+      border-radius: 7px;
+      height: 34px;
+      min-height: 34px;
+      padding: 0;
+      width: 34px;
+    }
+    .map-controls button[aria-pressed="true"] {
+      border-color: rgba(255, 209, 102, .36);
+      color: var(--amber);
+    }
+    .zoom-level {
+      color: var(--muted);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      min-width: 42px;
+      text-align: center;
+    }
+    .province { animation: mapLineIn 640ms ease both; fill: #111112; stroke: rgba(215, 215, 220, .18); stroke-width: .56; }
+    .province:hover { fill: #171719; }
+    .city-point {
+      animation: pointIn 620ms cubic-bezier(.22, 1, .36, 1) var(--point-delay, 0ms) both;
+      cursor: pointer;
+      filter: drop-shadow(0 0 14px rgba(255, 209, 102, .22));
+      mix-blend-mode: screen;
+      stroke: rgba(255,255,255,.78);
+      stroke-width: .72;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: filter 180ms ease, stroke-width 180ms ease;
+    }
+    .city-point.is-online {
+      animation:
+        pointIn 620ms cubic-bezier(.22, 1, .36, 1) var(--point-delay, 0ms) both,
+        pointBreathe 3400ms ease-in-out var(--pulse-delay, 900ms) infinite;
+    }
+    .city-point:hover { filter: drop-shadow(0 0 28px rgba(255, 209, 102, .48)); stroke-width: 1.08; }
+    .city-label {
+      animation: labelIn 420ms ease var(--label-delay, 0ms) both;
+      fill: rgba(245,245,247,.82);
+      font-size: 9.5px;
+      font-weight: 650;
+      pointer-events: none;
+      text-shadow: 0 1px 8px #000;
+      transform-box: fill-box;
+    }
+    .legend {
+      backdrop-filter: blur(18px);
+      background: rgba(24, 24, 26, .62);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px;
+      bottom: 18px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      left: 18px;
+      max-width: calc(100% - 36px);
+      padding: 8px 10px;
+      position: absolute;
+    }
+    .legend span::before {
+      background: var(--point-calm);
+      border-radius: 999px;
+      content: "";
+      display: inline-block;
+      height: 9px;
+      margin-right: 6px;
+      width: 9px;
+    }
+    .side-panel {
+      align-content: start;
+      align-self: start;
+      display: grid;
+      gap: 14px;
+      grid-auto-rows: max-content;
+      height: min(980px, calc(100vh - 32px));
+      max-height: calc(100vh - 32px);
+      overscroll-behavior: contain;
+      overflow-y: auto;
+      padding: 0 6px 8px 0;
+      position: sticky;
+      scrollbar-color: rgba(143, 216, 255, .34) rgba(255, 255, 255, .05);
+      scrollbar-width: thin;
+      top: 16px;
+    }
+    .side-panel::-webkit-scrollbar { width: 8px; }
+    .side-panel::-webkit-scrollbar-track { background: rgba(255, 255, 255, .05); border-radius: 999px; }
+    .side-panel::-webkit-scrollbar-thumb { background: rgba(143, 216, 255, .32); border-radius: 999px; }
+    .side-panel::-webkit-scrollbar-thumb:hover { background: rgba(143, 216, 255, .5); }
+    .side-tools {
+      align-items: center;
+      backdrop-filter: blur(18px);
+      background: rgba(18, 18, 20, .78);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      justify-content: space-between;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 3;
+    }
+    .side-tools strong { color: var(--text); font-size: 13px; }
+    .side-tool-buttons { display: flex; gap: 6px; }
+    .side-tools button {
+      align-self: center;
+      border-radius: 7px;
+      font-size: 12px;
+      min-height: 30px;
+      padding: 0 9px;
+    }
+    .side-panel section {
+      animation: surfaceIn 600ms cubic-bezier(.22, 1, .36, 1) both;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.046), rgba(255,255,255,.018)),
+        rgba(18, 18, 20, .58);
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0,0,0,.18);
+      padding: 12px 18px 16px;
+    }
+    .side-panel section:nth-child(2) { animation-delay: 70ms; }
+    .side-panel section:nth-child(3) { animation-delay: 140ms; }
+    .side-panel section:nth-child(4) { animation-delay: 210ms; }
+    .side-panel section:nth-child(5) { animation-delay: 280ms; }
+    .panel-toggle {
+      align-items: center;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      display: flex;
+      font-size: 20px;
+      font-weight: 720;
+      justify-content: space-between;
+      min-height: 42px;
+      padding: 0;
+      text-align: left;
+      width: 100%;
+    }
+    .panel-toggle:hover { color: var(--cyan); filter: none; }
+    .panel-icon {
+      align-items: center;
+      background: rgba(255, 255, 255, .055);
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 999px;
+      color: var(--muted);
+      display: inline-flex;
+      font-size: 14px;
+      height: 26px;
+      justify-content: center;
+      transition: transform 180ms ease, color 180ms ease;
+      width: 26px;
+    }
+    .panel-card.is-collapsed .panel-icon { transform: rotate(-90deg); }
+    .panel-content {
+      display: grid;
+      grid-template-rows: 1fr;
+      opacity: 1;
+      transition: grid-template-rows 220ms ease, opacity 180ms ease, margin-top 180ms ease;
+    }
+    .panel-content-inner {
+      min-height: 0;
+      overflow: hidden;
+    }
+    .panel-card:not(.is-collapsed) .panel-content { margin-top: 8px; }
+    .panel-card.is-collapsed .panel-content {
+      grid-template-rows: 0fr;
+      margin-top: 0;
+      opacity: .08;
+    }
+    .ranking { margin: 0; padding: 0; }
+    .ranking li {
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,.065);
+      display: grid;
+      gap: 10px;
+      grid-template-columns: 1fr auto;
+      list-style: none;
+      min-height: 58px;
+      padding: 10px 0;
+    }
+    .ranking li:last-child { border-bottom: 0; }
+    .ranking b { display: block; }
+    .ranking a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .ranking a:hover { color: var(--cyan); text-decoration: underline; }
+    .ranking small { color: var(--muted); }
+    .count {
+      background: rgba(255, 209, 102, .09);
+      border: 1px solid rgba(255, 209, 102, .18);
+      border-radius: 999px;
+      color: var(--amber);
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      min-width: 42px;
+      padding: 4px 8px;
+      text-align: center;
+    }
+    .table-scroll { max-height: 360px; overflow: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; }
+    th { color: var(--muted); font-size: 12px; position: sticky; top: 0; background: rgba(18, 18, 20, .96); }
+    td { color: #dce6f5; }
+    .status {
+      align-items: center;
+      background: rgba(255,255,255,.025);
+      border: 1px solid var(--line-soft);
+      border-radius: 8px;
+      color: var(--muted);
+      display: flex;
+      min-height: 38px;
+      padding: 0 12px;
+    }
+    .tooltip {
+      backdrop-filter: blur(18px);
+      background: rgba(18, 18, 20, .92);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 14px 32px rgba(0,0,0,.34);
+      display: none;
+      max-width: 260px;
+      padding: 10px;
+      pointer-events: none;
+      position: fixed;
+      z-index: 10;
+    }
+    .tooltip b { display: block; margin-bottom: 4px; }
+    @media (max-width: 980px) {
+      main { padding: 12px; }
+      .page-header, .layout { display: grid; }
+      .layout { grid-template-columns: 1fr; min-height: 0; }
+      .toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .map-wrap {
+        height: auto;
+        min-height: 0;
+        position: relative;
+        top: auto;
+      }
+      #map { height: min(70vh, 660px); min-height: 480px; }
+      .side-panel {
+        height: auto;
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+        position: static;
+      }
+      .map-titlebar { align-items: start; display: grid; gap: 8px; }
+    }
+    @media (max-width: 560px) {
+      main { padding: 10px; }
+      .toolbar, .stats { grid-template-columns: 1fr; }
+      .layout { gap: 12px; }
+      #map { height: 62vh; min-height: 420px; }
+      .legend { position: static; margin: 0 12px 12px; max-width: none; }
+      .map-controls { left: 12px; top: 96px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">STUDENT MAP</p>
+        <h1>浪尖大学生用户地图</h1>
+        <p>按拟录取大学所在地聚合注册用户分布、在线用户和专业方向。</p>
+      </div>
+      <a class="back-link" href="/langjian-knowledge/">返回知识库</a>
+    </header>
+
+    <section class="filter-panel">
+      <div class="toolbar">
+        <label>省份<select id="province-filter"><option value="">全部省份</option></select></label>
+        <label>城市<select id="city-filter"><option value="">全部城市</option></select></label>
+        <label>大学<select id="university-filter"><option value="">全部大学</option></select></label>
+        <label>专业<select id="major-filter"><option value="">全部专业</option></select></label>
+        <button class="primary" id="apply-filter" type="button">筛选</button>
+        <button id="reset-filter" type="button">重置</button>
+      </div>
+      <div class="university-directory-entry">
+        <a class="back-link" id="university-directory-link" href="/langjian-knowledge/university-map/">打开高校资料地图</a>
+        <span>可把当前筛选的拟录取大学带入高校官方资料、校区与专业证据页面。</span>
+      </div>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="layout">
+      <section class="map-wrap">
+        <div class="map-titlebar">
+          <div>
+            <h2>城市热力分布</h2>
+            <p>按大学所在地聚合，筛选后实时刷新点位和排行。</p>
+          </div>
+          <span class="map-badge">LIVE</span>
+        </div>
+        <div class="map-controls" aria-label="地图缩放控制">
+          <button id="zoom-in" type="button" aria-label="放大地图">+</button>
+          <button id="zoom-out" type="button" aria-label="缩小地图">-</button>
+          <button id="zoom-reset" type="button" aria-label="重置地图缩放">1:1</button>
+          <button id="fullscreen-map" type="button" aria-label="全屏展示地图" aria-pressed="false">⛶</button>
+          <span class="zoom-level" id="zoom-level">100%</span>
+        </div>
+        <svg id="map" role="img" aria-label="中国大学生用户城市分布地图"></svg>
+        <div class="legend">
+          <span>点越大代表注册用户越多</span>
+          <span>亮色描边代表当前在线用户</span>
+          <span>低于 2 人的城市只计入总数</span>
+        </div>
+      </section>
+      <aside class="side-panel" aria-label="城市排行、专业排行、大学排行和明细">
+        <div class="side-tools" aria-label="信息面板控制">
+          <strong>信息面板</strong>
+          <div class="side-tool-buttons">
+            <button id="expand-panels" type="button">展开</button>
+            <button id="collapse-panels" type="button">收起</button>
+          </div>
+        </div>
+        <section class="panel-card" data-panel-card>
+          <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="city-ranking-panel">
+            <span>城市排行</span><span class="panel-icon" aria-hidden="true">⌄</span>
+          </button>
+          <div class="panel-content" id="city-ranking-panel">
+            <div class="panel-content-inner">
+              <ol class="ranking" id="city-ranking"></ol>
+            </div>
+          </div>
+        </section>
+        <section class="panel-card" data-panel-card>
+          <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="major-ranking-panel">
+            <span>专业排行</span><span class="panel-icon" aria-hidden="true">⌄</span>
+          </button>
+          <div class="panel-content" id="major-ranking-panel">
+            <div class="panel-content-inner">
+              <ol class="ranking" id="major-ranking"></ol>
+            </div>
+          </div>
+        </section>
+        <section class="panel-card" data-panel-card>
+          <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="university-ranking-panel">
+            <span>大学排行</span><span class="panel-icon" aria-hidden="true">⌄</span>
+          </button>
+          <div class="panel-content" id="university-ranking-panel">
+            <div class="panel-content-inner">
+              <ol class="ranking" id="university-ranking"></ol>
+            </div>
+          </div>
+        </section>
+        <section class="panel-card" data-panel-card>
+          <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="city-detail-panel">
+            <span>明细</span><span class="panel-icon" aria-hidden="true">⌄</span>
+          </button>
+          <div class="panel-content" id="city-detail-panel">
+            <div class="panel-content-inner">
+              <div class="table-scroll">
+                <table>
+                  <thead><tr><th>城市</th><th>注册</th><th>在线</th><th>专业数</th></tr></thead>
+                  <tbody id="city-table"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+    <div class="status" id="status"></div>
+  </main>
+  <div class="tooltip" id="tooltip"></div>
+  <script>
+    const dataEndpoint = "/api/student-map";
+    const chinaGeoUrl = "/api/student-map-geo?adcode=100000";
+    const provinceGeoUrl = (adcode) => "/api/student-map-geo?adcode=" + encodeURIComponent(adcode);
+    const universityMapCurrentUrl = "/static/universities/current.json";
+    const mapEl = document.querySelector("#map");
+    const mapWrap = document.querySelector(".map-wrap");
+    const statusEl = document.querySelector("#status");
+    const tooltip = document.querySelector("#tooltip");
+    const fullscreenButton = document.querySelector("#fullscreen-map");
+    const panelCards = [...document.querySelectorAll("[data-panel-card]")];
+    const filters = {
+      province: document.querySelector("#province-filter"),
+      city: document.querySelector("#city-filter"),
+      university: document.querySelector("#university-filter"),
+      major: document.querySelector("#major-filter"),
+    };
+    const numberFormatter = new Intl.NumberFormat("zh-CN");
+    let chinaGeo = null;
+    let cityCenters = new Map();
+    let cityCentersByName = new Map();
+    let projection = null;
+    const viewBoxSize = { width: 1080, height: 740 };
+    const zoomBounds = { min: 1, max: 8 };
+    const zoomState = { scale: 1, x: 0, y: 0 };
+    const zoomLevelEl = document.querySelector("#zoom-level");
+    let dragState = null;
+    let universityDirectoryByName = new Map();
+    let universityDirectoryIndexPromise = null;
+
+    function setStatus(text) { statusEl.textContent = text || ""; }
+    function formatNumber(value) {
+      return numberFormatter.format(Number(value || 0));
+    }
+    function clamp(value, min, max) {
+      return Math.min(max, Math.max(min, value));
+    }
+    function clampZoomState() {
+      zoomState.scale = clamp(zoomState.scale, zoomBounds.min, zoomBounds.max);
+      const minX = viewBoxSize.width - viewBoxSize.width * zoomState.scale;
+      const minY = viewBoxSize.height - viewBoxSize.height * zoomState.scale;
+      zoomState.x = clamp(zoomState.x, minX, 0);
+      zoomState.y = clamp(zoomState.y, minY, 0);
+    }
+    function applyMapTransform() {
+      clampZoomState();
+      const viewport = document.querySelector("#map-viewport");
+      if (viewport) {
+        viewport.setAttribute("transform", "translate(" + zoomState.x.toFixed(2) + " " + zoomState.y.toFixed(2) + ") scale(" + zoomState.scale.toFixed(3) + ")");
+      }
+      zoomLevelEl.textContent = Math.round(zoomState.scale * 100) + "%";
+    }
+    function svgPointFromClient(clientX, clientY) {
+      const rect = mapEl.getBoundingClientRect();
+      return {
+        x: ((clientX - rect.left) / Math.max(1, rect.width)) * viewBoxSize.width,
+        y: ((clientY - rect.top) / Math.max(1, rect.height)) * viewBoxSize.height,
+      };
+    }
+    function zoomAt(nextScale, center = { x: viewBoxSize.width / 2, y: viewBoxSize.height / 2 }) {
+      const scale = clamp(nextScale, zoomBounds.min, zoomBounds.max);
+      const ratio = scale / zoomState.scale;
+      zoomState.x = center.x - (center.x - zoomState.x) * ratio;
+      zoomState.y = center.y - (center.y - zoomState.y) * ratio;
+      zoomState.scale = scale;
+      applyMapTransform();
+    }
+    function resetZoom() {
+      zoomState.scale = 1;
+      zoomState.x = 0;
+      zoomState.y = 0;
+      applyMapTransform();
+    }
+    function setMapFullscreen(active) {
+      mapWrap.classList.toggle("is-fullscreen", active);
+      document.body.classList.toggle("map-fullscreen-active", active);
+      fullscreenButton.setAttribute("aria-pressed", active ? "true" : "false");
+      fullscreenButton.setAttribute("aria-label", active ? "退出全屏地图" : "全屏展示地图");
+      fullscreenButton.textContent = active ? "×" : "⛶";
+      window.setTimeout(applyMapTransform, 0);
+    }
+    async function toggleMapFullscreen() {
+      const shouldOpen = !mapWrap.classList.contains("is-fullscreen");
+      if (shouldOpen && mapWrap.requestFullscreen) {
+        try {
+          await mapWrap.requestFullscreen();
+          return;
+        } catch (error) {
+          console.warn("浏览器全屏不可用，使用页面内全屏", error);
+        }
+      }
+      if (!shouldOpen && document.fullscreenElement) {
+        await document.exitFullscreen();
+        return;
+      }
+      setMapFullscreen(shouldOpen);
+    }
+    function setPanelCollapsed(card, collapsed) {
+      card.classList.toggle("is-collapsed", collapsed);
+      const button = card.querySelector(".panel-toggle");
+      button?.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    }
+    function setAllPanelsCollapsed(collapsed) {
+      panelCards.forEach((card) => setPanelCollapsed(card, collapsed));
+    }
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+    }
+    function optionHtml(values, selected, allLabel) {
+      return '<option value="">' + allLabel + '</option>' + values.map((value) => {
+        const safe = escapeHtml(value);
+        return '<option value="' + safe + '"' + (value === selected ? " selected" : "") + '>' + safe + '</option>';
+      }).join("");
+    }
+    function filterParams() {
+      const params = new URLSearchParams();
+      for (const [key, input] of Object.entries(filters)) {
+        if (input.value) params.set(key, input.value);
+      }
+      return params;
+    }
+    function statCard(label, value, suffix = "") {
+      return '<div class="stat"><span>' + label + '</span><strong>' + escapeHtml(formatNumber(value)) + suffix + '</strong></div>';
+    }
+    function renderStats(payload) {
+      document.querySelector("#stats").innerHTML = [
+        statCard("注册用户", payload.totals.registeredUsers),
+        statCard("在线用户", payload.totals.onlineUsers),
+        statCard("活跃设备", payload.totals.activeDevices),
+        statCard("点亮城市", payload.totals.litCities),
+        statCard("隐私合并人数", payload.privacy.suppressedUsers),
+      ].join("");
+    }
+    function renderOptions(payload) {
+      filters.province.innerHTML = optionHtml(payload.options.provinces, payload.filters.province || "", "全部省份");
+      filters.city.innerHTML = optionHtml(payload.options.cities, payload.filters.city || "", "全部城市");
+      filters.university.innerHTML = optionHtml(payload.options.universities, payload.filters.university || "", "全部大学");
+      filters.major.innerHTML = optionHtml(payload.options.majors, payload.filters.major || "", "全部专业");
+      updateUniversityDirectoryLink();
+    }
+    async function loadUniversityDirectoryIndex() {
+      if (universityDirectoryIndexPromise) return universityDirectoryIndexPromise;
+      universityDirectoryIndexPromise = (async () => {
+        const current = await fetch(universityMapCurrentUrl, { cache: "force-cache" }).then((response) => {
+          if (!response.ok) throw new Error("高校目录版本加载失败");
+          return response.json();
+        });
+        const releaseId = current.contentReleaseId;
+        if (!releaseId) throw new Error("高校目录版本缺少 release");
+        const search = await fetch("/static/universities/releases/" + encodeURIComponent(releaseId) + "/search/global.json", { cache: "force-cache" }).then((response) => {
+          if (!response.ok) throw new Error("高校目录索引加载失败");
+          return response.json();
+        });
+        universityDirectoryByName = new Map((search.schools || []).map((school) => [school.name, school.universityId]).filter((item) => item[0] && item[1]));
+      })();
+      return universityDirectoryIndexPromise;
+    }
+    function universityDirectoryHref(university) {
+      if (!university) return "/university-map";
+      const params = new URLSearchParams();
+      params.set("q", university);
+      const id = universityDirectoryByName.get(university);
+      if (id) params.set("school", id);
+      return "/university-map?" + params.toString();
+    }
+    function refreshUniversityDirectoryLinks() {
+      document.querySelectorAll("[data-university-directory-name]").forEach((link) => {
+        const university = link.dataset.universityDirectoryName || "";
+        link.href = universityDirectoryHref(university);
+      });
+    }
+    function updateUniversityDirectoryLink() {
+      const link = document.querySelector("#university-directory-link");
+      if (!link) return;
+      const university = filters.university?.value?.trim() || "";
+      link.href = universityDirectoryHref(university);
+      if (university && !universityDirectoryByName.has(university)) {
+        loadUniversityDirectoryIndex()
+          .then(() => {
+            if ((filters.university?.value?.trim() || "") === university) link.href = universityDirectoryHref(university);
+            refreshUniversityDirectoryLinks();
+          })
+          .catch(() => {
+            link.href = universityDirectoryHref(university);
+          });
+      }
+    }
+    function renderRanking(cities) {
+      document.querySelector("#city-ranking").innerHTML = cities.slice(0, 10).map((item) =>
+        '<li><span><b>' + escapeHtml(item.city) + '</b><small>' + escapeHtml(item.province) + ' · ' + item.majors.length + ' 个专业方向</small></span><span class="count">' + formatNumber(item.registeredUsers) + '</span></li>'
+      ).join("") || '<li><span><b>暂无数据</b><small>当前筛选条件下没有城市记录</small></span><span class="count">0</span></li>';
+    }
+    function renderRankList(selector, rows, emptyLabel, options = {}) {
+      document.querySelector(selector).innerHTML = rows.slice(0, 10).map((item) =>
+        '<li><span><b>' + (options.universityLinks ? '<a data-university-directory-name="' + escapeHtml(item.name) + '" href="/langjian-knowledge/' + escapeHtml(universityDirectoryHref(item.name)) + '/">' + escapeHtml(item.name) + '</a>' : escapeHtml(item.name)) + '</b><small>在线 ' + formatNumber(item.onlineUsers) + ' 人 · 活跃设备 ' + formatNumber(item.activeDevices) + '</small></span><span class="count">' + formatNumber(item.registeredUsers) + '</span></li>'
+      ).join("") || '<li><span><b>' + escapeHtml(emptyLabel) + '</b><small>当前筛选条件下暂无聚合结果</small></span><span class="count">0</span></li>';
+    }
+    function renderTable(cities) {
+      document.querySelector("#city-table").innerHTML = cities.map((item) =>
+        '<tr><td>' + escapeHtml(item.province + " · " + item.city) + '</td><td>' + formatNumber(item.registeredUsers) + '</td><td>' + formatNumber(item.onlineUsers) + '</td><td>' + formatNumber(item.majors.length) + '</td></tr>'
+      ).join("");
+    }
+    function coordinatesOfGeometry(geometry) {
+      const list = [];
+      const walk = (value) => {
+        if (typeof value?.[0] === "number" && typeof value?.[1] === "number") {
+          list.push(value);
+          return;
+        }
+        if (Array.isArray(value)) value.forEach(walk);
+      };
+      walk(geometry.coordinates);
+      return list;
+    }
+    function buildProjection(geo) {
+      const points = geo.features.flatMap((feature) => coordinatesOfGeometry(feature.geometry));
+      const lons = points.map((point) => point[0]);
+      const lats = points.map((point) => point[1]);
+      const minLon = Math.min(...lons);
+      const maxLon = Math.max(...lons);
+      const minLat = Math.min(...lats);
+      const maxLat = Math.max(...lats);
+      const box = mapEl.viewBox.baseVal;
+      const width = box.width || viewBoxSize.width;
+      const height = box.height || viewBoxSize.height;
+      const padX = 46;
+      const padY = 32;
+      const middleLat = (minLat + maxLat) / 2;
+      const xFactor = Math.max(0.72, Math.cos((middleLat * Math.PI) / 180));
+      const projectedWidth = (maxLon - minLon) * xFactor;
+      const projectedHeight = maxLat - minLat;
+      const scale = Math.min(
+        (width - padX * 2) / projectedWidth,
+        (height - padY * 2) / projectedHeight,
+      );
+      const offsetX = (width - projectedWidth * scale) / 2;
+      const offsetY = (height - projectedHeight * scale) / 2;
+      return ([lon, lat]) => {
+        const x = offsetX + (lon - minLon) * xFactor * scale;
+        const y = offsetY + (maxLat - lat) * scale;
+        return [x, y];
+      };
+    }
+    function polygonPath(rings) {
+      return rings.map((ring) => ring.map((point, index) => {
+        const [x, y] = projection(point);
+        return (index === 0 ? "M" : "L") + x.toFixed(2) + "," + y.toFixed(2);
+      }).join(" ") + " Z").join(" ");
+    }
+    function geometryPath(geometry) {
+      if (geometry.type === "Polygon") return polygonPath(geometry.coordinates);
+      if (geometry.type === "MultiPolygon") return geometry.coordinates.map(polygonPath).join(" ");
+      return "";
+    }
+    async function loadChinaGeo() {
+      if (chinaGeo) return chinaGeo;
+      chinaGeo = await fetch(chinaGeoUrl).then((response) => response.json());
+      mapEl.setAttribute("viewBox", "0 0 " + viewBoxSize.width + " " + viewBoxSize.height);
+      mapEl.setAttribute("preserveAspectRatio", "xMidYMid meet");
+      projection = buildProjection(chinaGeo);
+      return chinaGeo;
+    }
+    async function loadCityCenters(provinces) {
+      await loadChinaGeo();
+      const provinceByName = new Map(chinaGeo.features.map((feature) => [feature.properties.name.replace(/省|市|壮族自治区|回族自治区|维吾尔自治区|自治区|特别行政区/g, ""), feature.properties]));
+      await Promise.all(provinces.map(async (province) => {
+        try {
+          if ([...cityCenters.values()].some((item) => item.province === province)) return;
+          const property = provinceByName.get(province);
+          if (!property) return;
+          if (["北京", "天津", "上海", "重庆"].includes(province)) {
+            cityCenters.set(province + "\u0000" + province + "市", { province, city: province + "市", center: property.center });
+            cityCentersByName.set(province + "市", property.center);
+            return;
+          }
+          const response = await fetch(provinceGeoUrl(property.adcode));
+          if (!response.ok) return;
+          const geo = await response.json();
+          for (const feature of geo.features || []) {
+            if (feature.properties?.level !== "city" || !feature.properties.center) continue;
+            cityCenters.set(province + "\u0000" + feature.properties.name, { province, city: feature.properties.name, center: feature.properties.center });
+            cityCentersByName.set(feature.properties.name, feature.properties.center);
+          }
+        } catch (error) {
+          console.warn("城市中心点加载失败", province, error);
+        }
+      }));
+    }
+    function drawBaseMap() {
+      const paths = chinaGeo.features.map((feature) => '<path class="province" d="' + geometryPath(feature.geometry) + '"><title>' + escapeHtml(feature.properties.name) + '</title></path>').join("");
+      mapEl.innerHTML = '<g id="map-viewport"><g id="base-map">' + paths + '</g><g id="points"></g><g id="labels"></g></g>';
+      applyMapTransform();
+    }
+    function pointColor(item) {
+      return item.onlineUsers > 0 ? "var(--point-hot)" : "var(--point-calm)";
+    }
+    function drawPoints(cities) {
+      const maxUsers = Math.max(1, ...cities.map((item) => item.registeredUsers));
+      const labelCityKeys = new Set(cities.slice(0, 16).map((item) => item.province + "\u0000" + item.city));
+      const pointItems = [];
+      const labelItems = [];
+      for (const [index, item] of cities.entries()) {
+        const cityKey = item.province + "\u0000" + item.city;
+        const center = cityCenters.get(item.province + "\u0000" + item.city)?.center || cityCentersByName.get(item.city);
+        if (!center) continue;
+        const [x, y] = projection(center);
+        const radius = 4.5 + Math.sqrt(item.registeredUsers / maxUsers) * 18;
+        const className = "city-point" + (item.onlineUsers > 0 ? " is-online" : "");
+        const pointDelay = Math.min(index * 18, 560);
+        pointItems.push('<circle class="' + className + '" style="--point-delay: ' + pointDelay + 'ms; --pulse-delay: ' + (pointDelay + 900) + 'ms;" cx="' + x.toFixed(2) + '" cy="' + y.toFixed(2) + '" r="' + radius.toFixed(2) + '" fill="' + pointColor(item) + '" data-city="' + escapeHtml(item.city) + '" data-province="' + escapeHtml(item.province) + '" data-registered="' + item.registeredUsers + '" data-online="' + item.onlineUsers + '" data-majors="' + escapeHtml(item.majors.slice(0, 5).join("、")) + '"></circle>');
+        if (labelCityKeys.has(cityKey) || item.registeredUsers === maxUsers) {
+          labelItems.push('<text class="city-label" style="--label-delay: ' + (pointDelay + 120) + 'ms;" x="' + (x + radius + 4).toFixed(2) + '" y="' + (y + 4).toFixed(2) + '">' + escapeHtml(item.city.replace(/市$/, "")) + '</text>');
+        }
+      }
+      document.querySelector("#points").innerHTML = pointItems.join("");
+      document.querySelector("#labels").innerHTML = labelItems.join("");
+      document.querySelectorAll(".city-point").forEach((point) => {
+        point.addEventListener("mousemove", (event) => {
+          tooltip.style.display = "block";
+          tooltip.style.left = Math.min(window.innerWidth - 280, event.clientX + 14) + "px";
+          tooltip.style.top = (event.clientY + 14) + "px";
+          tooltip.innerHTML = '<b>' + escapeHtml(point.dataset.province + " · " + point.dataset.city) + '</b>注册 ' + formatNumber(point.dataset.registered) + ' 人，在线 ' + formatNumber(point.dataset.online) + ' 人<br><small>' + escapeHtml(point.dataset.majors || "暂无专业聚合") + '</small>';
+        });
+        point.addEventListener("mouseleave", () => { tooltip.style.display = "none"; });
+      });
+    }
+    async function loadData() {
+      setStatus("正在加载用户地图...");
+      const params = filterParams();
+      const payload = await fetch(dataEndpoint + (params.toString() ? "?" + params : "")).then((response) => {
+        if (!response.ok) throw new Error("地图数据加载失败");
+        return response.json();
+      });
+      renderOptions(payload);
+      renderStats(payload);
+      renderRanking(payload.cities);
+      renderRankList("#major-ranking", payload.topMajors || [], "暂无专业");
+      renderRankList("#university-ranking", payload.topUniversities || [], "暂无大学", { universityLinks: true });
+      renderTable(payload.cities);
+      await loadChinaGeo();
+      drawBaseMap();
+      await loadCityCenters([...new Set(payload.cities.map((item) => item.province))]);
+      drawPoints(payload.cities);
+      setStatus(
+        "更新时间：" + new Date(payload.generatedAt).toLocaleString("zh-CN") +
+        "；城市隐私阈值：" + payload.privacy.minVisibleCityUsers +
+        " 人；缓存：" + (payload.cached ? "命中" : "刷新")
+      );
+    }
+    document.querySelector("#apply-filter").addEventListener("click", () => {
+      const params = filterParams();
+      history.replaceState(null, "", "/student-map" + (params.toString() ? "?" + params : ""));
+      loadData().catch((error) => setStatus(error.message || "加载失败"));
+    });
+    document.querySelector("#reset-filter").addEventListener("click", () => {
+      Object.values(filters).forEach((input) => { input.value = ""; });
+      history.replaceState(null, "", "/student-map");
+      loadData().catch((error) => setStatus(error.message || "加载失败"));
+    });
+    filters.university.addEventListener("change", updateUniversityDirectoryLink);
+    document.querySelector("#zoom-in").addEventListener("click", () => zoomAt(zoomState.scale * 1.35));
+    document.querySelector("#zoom-out").addEventListener("click", () => zoomAt(zoomState.scale / 1.35));
+    document.querySelector("#zoom-reset").addEventListener("click", resetZoom);
+    fullscreenButton.addEventListener("click", () => {
+      toggleMapFullscreen().catch((error) => {
+        console.warn("地图全屏切换失败", error);
+        setMapFullscreen(!mapWrap.classList.contains("is-fullscreen"));
+      });
+    });
+    document.addEventListener("fullscreenchange", () => {
+      setMapFullscreen(document.fullscreenElement === mapWrap);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && mapWrap.classList.contains("is-fullscreen") && !document.fullscreenElement) {
+        setMapFullscreen(false);
+      }
+    });
+    panelCards.forEach((card) => {
+      card.querySelector(".panel-toggle")?.addEventListener("click", () => {
+        setPanelCollapsed(card, !card.classList.contains("is-collapsed"));
+      });
+    });
+    document.querySelector("#expand-panels").addEventListener("click", () => setAllPanelsCollapsed(false));
+    document.querySelector("#collapse-panels").addEventListener("click", () => setAllPanelsCollapsed(true));
+    mapEl.addEventListener("wheel", (event) => {
+      event.preventDefault();
+      const factor = event.deltaY < 0 ? 1.2 : 1 / 1.2;
+      zoomAt(zoomState.scale * factor, svgPointFromClient(event.clientX, event.clientY));
+    }, { passive: false });
+    mapEl.addEventListener("pointerdown", (event) => {
+      if (event.button !== undefined && event.button !== 0) return;
+      mapEl.setPointerCapture?.(event.pointerId);
+      mapEl.classList.add("is-dragging");
+      dragState = {
+        clientX: event.clientX,
+        clientY: event.clientY,
+        x: zoomState.x,
+        y: zoomState.y,
+      };
+    });
+    mapEl.addEventListener("pointermove", (event) => {
+      if (!dragState) return;
+      const rect = mapEl.getBoundingClientRect();
+      zoomState.x = dragState.x + ((event.clientX - dragState.clientX) / Math.max(1, rect.width)) * viewBoxSize.width;
+      zoomState.y = dragState.y + ((event.clientY - dragState.clientY) / Math.max(1, rect.height)) * viewBoxSize.height;
+      applyMapTransform();
+    });
+    function stopDragging(event) {
+      if (!dragState) return;
+      dragState = null;
+      mapEl.classList.remove("is-dragging");
+      if (event?.pointerId !== undefined) mapEl.releasePointerCapture?.(event.pointerId);
+    }
+    mapEl.addEventListener("pointerup", stopDragging);
+    mapEl.addEventListener("pointercancel", stopDragging);
+    mapEl.addEventListener("mouseleave", stopDragging);
+    const initialParams = new URLSearchParams(location.search);
+    for (const [key, input] of Object.entries(filters)) input.value = initialParams.get(key) || "";
+    loadUniversityDirectoryIndex().then(() => {
+      updateUniversityDirectoryLink();
+      refreshUniversityDirectoryLinks();
+    }).catch(() => {});
+    loadData().catch((error) => setStatus(error.message || "加载失败"));
+  </script>
+</body>
+</html>
