@@ -263,15 +263,36 @@
     try {
       const data = code ? await getJson(`provinces/${code}.json`) : null
       if (token !== state.provinceRequest) return
-      state.provinceSchools = data ? data.cities.flatMap((city) => city.schools) : []
+      if (data && Array.isArray(data.cities)) {
+        state.provinceSchools = data.cities.flatMap((city) => city.schools)
+      } else if (code) {
+        // Static deployment fallback: global search index already contains all
+        // public school summaries, so no per-province request is required.
+        state.provinceSchools = state.allSchools.filter((item) => item.provinceCode === code)
+      } else {
+        state.provinceSchools = []
+      }
       $("#province-select").value = state.province
       renderGeometry()
       renderProvinces()
       renderSchools()
-      $("#map-status").textContent = data ? `${data.province} · ${data.schoolCount} 所高校` : `全国 · ${state.index.schoolCount} 所高校`
+      const provinceName = state.index.provinces.find((item) => item.code === code)?.province
+      const count = code ? state.provinceSchools.length : state.index.schoolCount
+      $("#map-status").textContent = code ? `${provinceName || "当前地区"} · ${count} 所高校` : `全国 · ${state.index.schoolCount} 所高校`
       if (syncUrl) scheduleHistory("replace")
     } catch (error) {
-      if (token === state.provinceRequest) $("#map-status").innerHTML = `<span class="error">${esc(error.message)}</span>`
+      if (token !== state.provinceRequest) return
+      if (code && Array.isArray(state.allSchools)) {
+        state.provinceSchools = state.allSchools.filter((item) => item.provinceCode === code)
+        $("#province-select").value = state.province
+        renderGeometry()
+        renderProvinces()
+        renderSchools()
+        $("#map-status").textContent = `${selectedProvinceName()} · ${state.provinceSchools.length} 所高校`
+        if (syncUrl) scheduleHistory("replace")
+      } else {
+        $("#map-status").innerHTML = `<span class="error">${esc(error.message)}</span>`
+      }
     }
   }
 
@@ -380,7 +401,18 @@
     const content = $("#drawer-content")
     content.innerHTML = `<p class="muted">正在加载官方资料…</p>`
     try {
-      const school = await getJson(`schools/${id}.json`)
+      let school
+      try {
+        school = await getJson(`schools/${id}.json`)
+      } catch (detailError) {
+        const summary = state.allSchools.find((item) => item.universityId === id)
+        if (!summary) throw detailError
+        school = {
+          ...summary,
+          officialWebsite: summary.officialWebsite ? { value: summary.officialWebsite } : null,
+          sources: [],
+        }
+      }
       if (token !== state.schoolRequest) return
       const officialHref = safeHref(school.officialWebsite?.value)
       const detailHref = `/langjian-knowledge/university-map/?school=${encodeURIComponent(school.universityId)}`
