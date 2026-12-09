@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>线性代数高效学习指南（矩阵篇）</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="引航者知识库"/><meta property="og:title" content="线性代数高效学习指南（矩阵篇）"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="线性代数高效学习指南（矩阵篇）"/><meta name="twitter:description" content="线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略 说实话，线性代数是大学数学里最”结构化”的一门课。 它的概念、定理都很抽象，但一旦理解了，就会发现其实很有规律。 今天学长分享矩阵运算与秩的学习方法，帮你建立线性代数的框架。 行列式：矩阵的基础 行列式的定义 二阶行列式： |a₁₁ a₁₂| |a₂₁ a₂₂| = a₁₁a₂₂ - a₁₂a₂₁ 三阶行列式（沙路法）： |a₁₁ a₁₂ a₁₃| |a₂₁ a₂₂ a₂₃| = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂ |a₃₁ a₃₂ a₃₃| - a₁₃a₂₂a₃₁ - a₁₂a₂₁a₃₃ - a₁₁a₂..."/><meta property="og:description" content="线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略 说实话，线性代数是大学数学里最”结构化”的一门课。 它的概念、定理都很抽象，但一旦理解了，就会发现其实很有规律。 今天学长分享矩阵运算与秩的学习方法，帮你建立线性代数的框架。 行列式：矩阵的基础 行列式的定义 二阶行列式： |a₁₁ a₁₂| |a₂₁ a₂₂| = a₁₁a₂₂ - a₁₂a₂₁ 三阶行列式（沙路法）： |a₁₁ a₁₂ a₁₃| |a₂₁ a₂₂ a₂₃| = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂ |a₃₁ a₃₂ a₃₃| - a₁₃a₂₂a₃₁ - a₁₂a₂₁a₃₃ - a₁₁a₂..."/><meta property="og:image:alt" content="线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略 说实话，线性代数是大学数学里最”结构化”的一门课。 它的概念、定理都很抽象，但一旦理解了，就会发现其实很有规律。 今天学长分享矩阵运算与秩的学习方法，帮你建立线性代数的框架。 行列式：矩阵的基础 行列式的定义 二阶行列式： |a₁₁ a₁₂| |a₂₁ a₂₂| = a₁₁a₂₂ - a₁₂a₂₁ 三阶行列式（沙路法）： |a₁₁ a₁₂ a₁₃| |a₂₁ a₂₂ a₂₃| = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂ |a₃₁ a₃₂ a₃₃| - a₁₃a₂₂a₃₁ - a₁₂a₂₁a₃₃ - a₁₁a₂..."/><meta property="og:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:url" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta name="twitter:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="1234k-lang.github.io/langjian-knowledge"/><meta property="og:url" content="https://1234k-lang.github.io/langjian-knowledge/0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（矩阵篇）"/><meta property="twitter:url" content="https://1234k-lang.github.io/langjian-knowledge/0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（矩阵篇）"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略 说实话，线性代数是大学数学里最”结构化”的一门课。 它的概念、定理都很抽象，但一旦理解了，就会发现其实很有规律。 今天学长分享矩阵运算与秩的学习方法，帮你建立线性代数的框架。 行列式：矩阵的基础 行列式的定义 二阶行列式： |a₁₁ a₁₂| |a₂₁ a₂₂| = a₁₁a₂₂ - a₁₂a₂₁ 三阶行列式（沙路法）： |a₁₁ a₁₂ a₁₃| |a₂₁ a₂₂ a₂₃| = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂ |a₃₁ a₃₂ a₃₃| - a₁₃a₂₂a₃₁ - a₁₂a₂₁a₃₃ - a₁₁a₂..."/><meta name="generator" content="Quartz"/><link href="../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+    let __quartzNavIndexPromise
+    let __quartzGraphIndexPromise
+    let __quartzSearchManifestPromise
+    let __quartzSearchLightIndexPromise
+    let __quartzSearchIndexPromise
+    const __quartzFetchJson = (path) => fetch(path).then(data => data.json())
+    const __quartzJoinIndexPath = (indexPath, chunkPath) => {
+      if (chunkPath.startsWith("/") || /^https?:\/\//.test(chunkPath)) return chunkPath
+      const splitAt = indexPath.lastIndexOf("/")
+      return `${splitAt >= 0 ? indexPath.slice(0, splitAt + 1) : ""}${chunkPath}`
+    }
+    window.__quartzGraphRuntimePath = "../../static/graph.runtime.js"
+    const __quartzFetchSearchManifest = () => {
+      __quartzSearchManifestPromise ??= __quartzFetchJson("../../static/searchIndex.json")
+      return __quartzSearchManifestPromise
+    }
+    const __quartzFetchSearchChunk = (chunk) => __quartzFetchJson(__quartzJoinIndexPath("../../static/searchIndex.json", chunk))
+    const __quartzFetchSearchLightData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (manifest?.lightIndex) return __quartzFetchJson(__quartzJoinIndexPath("../../static/searchIndex.json", manifest.lightIndex))
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      return __quartzFetchSearchChunk(manifest.chunks[0])
+    }
+    const __quartzFetchSearchData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      const chunks = await Promise.all(
+        manifest.chunks.map(chunk => __quartzFetchSearchChunk(chunk)),
+      )
+      return Object.assign({}, ...chunks)
+    }
+    const fetchNavData = {
+      then(onFulfilled, onRejected) {
+        __quartzNavIndexPromise ??= __quartzFetchJson("../../static/navIndex.json")
+        return __quartzNavIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchGraphData = {
+      then(onFulfilled, onRejected) {
+        __quartzGraphIndexPromise ??= __quartzFetchJson("../../static/graphIndex.json")
+        return __quartzGraphIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchIndexPromise ??= __quartzFetchSearchData()
+        return __quartzSearchIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchLightData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchLightIndexPromise ??= __quartzFetchSearchLightData()
+        return __quartzSearchLightIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchChunkData = (chunk) => __quartzFetchSearchChunk(chunk)
+  </script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://1234k-lang.github.io/langjian-knowledge/index.xml"/></head><body data-slug="0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（矩阵篇）"><script>window.__quartzGraphV3BasePath = "/langjian-knowledge/static/graph-v3/";</script><div id="quartz-root" class="page" data-page-kind="article"><a class="skip-link" href="#quartz-main">跳到正文</a><div id="quartz-body"><aside class="left sidebar" aria-label="左侧导航"><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-850"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>目录</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-850" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></aside><main id="quartz-main" tabindex="-1" class="center" data-page-kind="article"><div class="page-header"><div data-reading-slot="site-header"><header><h2 class="page-title"><a href="../..">引航者知识库</a></h2><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div></header></div><div class="popover-hint" data-reading-slot="document-header"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../0001大一核心信息差/">0001大一核心信息差</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../0001大一核心信息差/12.大学基础公共课/">12.大学基础公共课</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>线性代数高效学习指南（矩阵篇）</a></div></nav><h1 class="article-title">线性代数高效学习指南（矩阵篇）</h1><p show-comma="true" class="content-meta"><time datetime="2026-05-19T09:29:05.000Z">2026年5月19日</time><span>12分钟阅读</span></p></div></div><div data-reading-slot="content"><article class="popover-hint"><h1 id="线性代数高效学习指南矩阵篇从行列式到矩阵的完整攻略">线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#线性代数高效学习指南矩阵篇从行列式到矩阵的完整攻略" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>说实话，线性代数是大学数学里最”结构化”的一门课。</p>
+<p>它的概念、定理都很抽象，但一旦理解了，就会发现其实很有规律。</p>
+<p>今天学长分享矩阵运算与秩的学习方法，帮你建立线性代数的框架。</p>
+<h2 id="行列式矩阵的基础">行列式：矩阵的基础<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行列式矩阵的基础" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="行列式的定义">行列式的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行列式的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>二阶行列式：</strong></p>
+<pre><code>|a₁₁  a₁₂|
+|a₂₁  a₂₂| = a₁₁a₂₂ - a₁₂a₂₁
+</code></pre>
+<p><strong>三阶行列式（沙路法）：</strong></p>
+<pre><code>|a₁₁  a₁₂  a₁₃|
+|a₂₁  a₂₂  a₂₃| = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂
+|a₃₁  a₃₂  a₃₃|     - a₁₃a₂₂a₃₁ - a₁₂a₂₁a₃₃ - a₁₁a₂₃a₃₂
+</code></pre>
+<h3 id="行列式的性质">行列式的性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行列式的性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>基本性质：</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>性质</th><th>说明</th></tr></thead><tbody><tr><td>转置相等</td><td>D = D^T</td></tr><tr><td>互换行</td><td>变号</td></tr><tr><td>两行相等</td><td>D = 0</td></tr><tr><td>行元素公因子</td><td>可提出</td></tr><tr><td>两行成比例</td><td>D = 0</td></tr><tr><td>某行为零</td><td>D = 0</td></tr><tr><td>行加性</td><td>可拆成两个行列式之和</td></tr></tbody></table></div>
+<p><strong>重要推论：</strong></p>
+<ul>
+<li>某行全为0 → D=0</li>
+<li>两行相同 → D=0</li>
+<li>两行成比例 → D=0</li>
+</ul>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>行列式的性质是简化计算的基础。
+<strong>看到行列式，先想能不能用性质化简。</strong></p>
+</blockquote>
+<h3 id="行列式的计算">行列式的计算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行列式的计算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<h4 id="按行列展开">按行（列）展开<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#按行列展开" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>按第i行展开：</strong></p>
+<pre><code>D = aᵢ₁Aᵢ₁ + aᵢ₂Aᵢ₂ + ... + aᵢₙAᵢₙ
+</code></pre>
+<p>其中Aᵢⱼ是aᵢⱼ的代数余子式（余子式Mᵢⱼ乘以(-1)^(i+j)）</p>
+<h4 id="常用技巧">常用技巧<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#常用技巧" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>技巧1：化三角形</strong></p>
+<blockquote>
+<p>用性质把行列式化成上（下）三角形，主对角线元素乘积即为行列式值。</p>
+</blockquote>
+<p><strong>技巧2：加边法</strong></p>
+<blockquote>
+<p>行列式加一行（列），在满足条件下不影响值。</p>
+</blockquote>
+<p><strong>技巧3：范德蒙行列式</strong></p>
+<pre><code>|1      1       1      ... 1     |
+|a₁    a₂      a₃      ... aₙ   |
+|a₁²   a₂²     a₃²     ... aₙ²  |
+|...   ...     ...     ... ...   |
+|a₁^(n-1) a₂^(n-1) a₃^(n-1) ... aₙ^(n-1)|
+
+= ∏(aⱼ - aᵢ), i&lt;j
+</code></pre>
+<p><strong>技巧4：递推法</strong></p>
+<blockquote>
+<p>用展开式建立递推关系。</p>
+</blockquote>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>行列式计算没有万能方法。
+<strong>观察结构，选择最合适的方法。</strong>
+多做题就会有感觉。</p>
+</blockquote>
+<h2 id="矩阵线性代数的核心">矩阵：线性代数的核心<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵线性代数的核心" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="矩阵的定义">矩阵的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>矩阵：</strong> m×n个数排成的数表</p>
+<p><strong>特殊矩阵：</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>类型</th><th>定义</th><th>记号</th></tr></thead><tbody><tr><td>方阵</td><td>m=n</td><td>n阶方阵</td></tr><tr><td>行矩阵</td><td>1×n</td><td>-</td></tr><tr><td>列矩阵</td><td>m×1</td><td>-</td></tr><tr><td>零矩阵</td><td>全部元素为0</td><td>O</td></tr><tr><td>对角矩阵</td><td>除主对角线外均为0</td><td>diag(λ₁,λ₂,…,λₙ)</td></tr><tr><td>单位矩阵</td><td>对角线为1，其余为0</td><td>E或I</td></tr><tr><td>数量矩阵</td><td>对角线为k，其余为0</td><td>kE</td></tr><tr><td>三角形矩阵</td><td>上（下）三角</td><td>-</td></tr></tbody></table></div>
+<h3 id="矩阵的运算">矩阵的运算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵的运算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<h4 id="加法与数乘">加法与数乘<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#加法与数乘" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>加法：</strong> 同型矩阵对应元素相加</p>
+<p><strong>数乘：</strong> 数乘每个元素</p>
+<p><strong>运算规律：</strong></p>
+<ul>
+<li>A+B = B+A</li>
+<li>(A+B)+C = A+(B+C)</li>
+<li>A+O = A</li>
+<li>A+(-A) = O</li>
+<li>1·A = A</li>
+<li>k(lA) = (kl)A</li>
+<li>(k+l)A = kA + lA</li>
+<li>k(A+B) = kA + kB</li>
+</ul>
+<h4 id="矩阵乘法">矩阵乘法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵乘法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>条件：</strong> A是m×s，B是s×n，则AB是m×n</p>
+<p><strong>计算：</strong> Cij = A的第i行与B的第j列对应元素乘积之和</p>
+<pre><code>Cij = Σ aᵢₖ · bₖⱼ (k=1 to s)
+</code></pre>
+<p><strong>运算规律（注意不是全部满足）：</strong></p>
+<ul>
+<li>(AB)C = A(BC)</li>
+<li>A(B+C) = AB + AC</li>
+<li>(B+C)A = BA + CA</li>
+<li>k(AB) = (kA)B = A(kB)</li>
+<li>AE = EA = A</li>
+</ul>
+<p><strong>注意：</strong></p>
+<pre><code>AB ≠ BA（不一定成立）
+AB = O ⇏ A=O或B=O
+AB = AC ⇏ B=C（除非A可逆）
+</code></pre>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>矩阵乘法不满足交换律，这是最容易出错的地方。
+<strong>做矩阵乘法时，一定要按”行×列”的顺序来。</strong></p>
+</blockquote>
+<h4 id="矩阵的转置">矩阵的转置<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵的转置" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>定义：</strong> 将矩阵的行换成列</p>
+<p id="T"><strong>记号：</strong> A</p>
+<p><strong>性质：</strong></p>
+<ul>
+<li>(A^T)^T = A</li>
+<li>(A+B)^T = A^T + B</li>
+<li>(kA)^T = kA</li>
+<li>(AB)^T = B^T A</li>
+</ul>
+<p><strong>对称矩阵：</strong> A^T = A
+<strong>反对称矩阵：</strong> A^T = -A</p>
+<h4 id="方阵的幂">方阵的幂<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#方阵的幂" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+<p><strong>定义：</strong> A^k = A·A·…·A（k个A相乘）</p>
+<p><strong>常用技巧：</strong></p>
+<ul>
+<li>找规律（有时需要化简表达式）</li>
+<li>数学归纳法</li>
+<li>秩1矩阵的性质</li>
+</ul>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>方阵的幂计算是难点。
+<strong>关键找规律，找到规律就简单了。</strong></p>
+</blockquote>
+<h2 id="逆矩阵">逆矩阵<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#逆矩阵" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="逆矩阵的定义">逆矩阵的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#逆矩阵的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>定义：</strong> 若存在矩阵B，使得AB = BA = E，则称A可逆，B是A的逆矩阵，记作A⁻¹</p>
+<p><strong>重要性质：</strong></p>
+<ul>
+<li>可逆矩阵必为方阵</li>
+<li>若AB=E，则BA=E（A必可逆）</li>
+<li>A的逆矩阵唯一</li>
+</ul>
+<h3 id="伴随矩阵法求逆">伴随矩阵法求逆<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#伴随矩阵法求逆" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>公式：</strong></p>
+<pre><code>A⁻¹ = A* / |A|
+
+其中 A* 是A的伴随矩阵（A*的(i,j)元是A的(j,i)元的代数余子式）
+</code></pre>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>伴随矩阵法适合小阶矩阵（2阶、3阶）。
+<strong>高阶矩阵一般用初等变换法求逆。</strong></p>
+</blockquote>
+<h3 id="初等变换法求逆">初等变换法求逆<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#初等变换法求逆" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>原理：</strong></p>
+<pre><code>[A|E] → [E|A⁻¹]
+</code></pre>
+<p><strong>行初等变换（行变换法）：</strong></p>
+<pre><code>[A|E] → 初等行变换 → [E|A⁻¹]
+</code></pre>
+<p><strong>步骤：</strong></p>
+<ol>
+<li>写增广矩阵[A|E]</li>
+<li>对A进行行变换，同时对E进行同样的变换</li>
+<li>当A变成E时，E就变成了A⁻¹</li>
+</ol>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>初等变换法是求逆矩阵的通用方法。
+<strong>必须熟练掌握！</strong></p>
+</blockquote>
+<h3 id="逆矩阵的性质">逆矩阵的性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#逆矩阵的性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>性质</th><th>说明</th></tr></thead><tbody><tr><td>(A⁻¹)⁻¹ = A</td><td>逆的逆是原矩阵</td></tr><tr><td>(kA)⁻¹ = (1/k)A⁻¹</td><td>数乘的逆</td></tr><tr><td>(AB)⁻¹ = B⁻¹A⁻¹</td><td>乘积的逆</td></tr><tr><td>(A⁻¹)^T = (A^T)⁻¹</td><td>转置的逆</td></tr></tbody></table></div>
+<h2 id="矩阵的秩">矩阵的秩<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#矩阵的秩" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="秩的定义">秩的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#秩的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>k阶子式：</strong> 在矩阵A中任取k行k列，位于交叉处的k²个元素构成的行列式</p>
+<p><strong>矩阵的秩：</strong> A的非零子式的最高阶数，记作r(A)</p>
+<p><strong>等价定义：</strong></p>
+<ul>
+<li>r(A)=r ↔ A中至少有一个r阶子式不为0，所有r+1阶子式均为0</li>
+<li>r(A)=r ↔ A的等价标准形为 diag(Eᵣ, O, O) （对角块）</li>
+</ul>
+<h3 id="秩的性质">秩的性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#秩的性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>性质</th><th>说明</th></tr></thead><tbody><tr><td>0 ≤ r(A) ≤ min(m,n)</td><td>m×n矩阵</td></tr><tr><td>r(A) = r(A^T)</td><td>转置不改变秩</td></tr><tr><td>r(kA) = r(A)</td><td>非零数乘不改变秩</td></tr><tr><td>r(AB) ≤ min(r(A), r(B))</td><td>乘积的秩</td></tr><tr><td>r(A+B) ≤ r(A) + r(B)</td><td>和的秩</td></tr><tr><td>r(A) + r(B) - n ≤ r(AB)</td><td>乘积的秩（下界）</td></tr></tbody></table></div>
+<h3 id="秩的计算">秩的计算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#秩的计算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>方法1：定义法</strong></p>
+<blockquote>
+<p>计算非零子式的最高阶数</p>
+</blockquote>
+<p><strong>方法2：初等变换法</strong></p>
+<blockquote>
+<p>用初等行变换化行阶梯形，非零行数即为秩</p>
+</blockquote>
+<p><strong>方法3：同时行列变换</strong></p>
+<blockquote>
+<p>既可用行变换也可用列变换</p>
+</blockquote>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>秩的计算是线性代数的基础技能。
+<strong>化行阶梯形是最常用、最简单的方法。</strong></p>
+</blockquote>
+<h3 id="秩的应用">秩的应用<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#秩的应用" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>1. 判断向量组线性相关性</strong></p>
+<pre><code>向量组α₁,α₂,...,αₛ构成矩阵A = [α₁,α₂,...,αₛ]
+r(A) = s → 线性无关
+r(A) &lt; s → 线性相关
+</code></pre>
+<p><strong>2. 判断方程组解的情况</strong></p>
+<pre><code>Ax = b 有解 ⟺ r(A) = r(A|b)
+有唯一解 ⟺ r(A) = r(A|b) = n
+无穷多解 ⟺ r(A) = r(A|b) &lt; n
+</code></pre>
+<p><strong>3. 求最大无关组</strong></p>
+<blockquote>
+<p>初等列变换化行最简形</p>
+</blockquote>
+<h2 id="分块矩阵">分块矩阵<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#分块矩阵" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="分块原则">分块原则<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#分块原则" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>按行列分块：</strong> 根据需要划分</p>
+<p><strong>常用分块：</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>分块方式</th><th>适用情况</th></tr></thead><tbody><tr><td>按列分块</td><td>讨论线性表示</td></tr><tr><td>按行分块</td><td>讨论线性方程组</td></tr><tr><td>对角分块</td><td>简化运算</td></tr></tbody></table></div>
+<h3 id="分块运算">分块运算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#分块运算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>加法：</strong> 同维分块，对应块相加</p>
+<p><strong>数乘：</strong> 数乘每个块</p>
+<p><strong>乘法：</strong> 块之间符合矩阵乘法规则</p>
+<p><strong>转置：</strong> 块转置，元素也转置</p>
+<p><strong>分块对角矩阵：</strong></p>
+<pre><code>A = diag(A₁, A₂, ..., Aₛ)
+
+则 |A| = |A₁|·|A₂|·...·|Aₛ|
+A⁻¹ = diag(A₁⁻¹, A₂⁻¹, ..., Aₛ⁻¹)
+</code></pre>
+<h2 id="初等矩阵">初等矩阵<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#初等矩阵" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="初等矩阵的定义">初等矩阵的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#初等矩阵的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>三种初等矩阵：</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>类型</th><th>行变换</th><th>矩阵形式</th></tr></thead><tbody><tr><td>E(i,j)</td><td>交换i,j两行</td><td>对调第i,j行</td></tr><tr><td>E(i(k))</td><td>第i行乘k</td><td>第i行乘k</td></tr><tr><td>E(i,j(k))</td><td>第i行加第j行的k倍</td><td>第i行加第j行的k倍</td></tr></tbody></table></div>
+<h3 id="初等矩阵的性质">初等矩阵的性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#初等矩阵的性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>性质1：</strong> 初等矩阵左乘A，相当于对A做相应的行变换</p>
+<p><strong>性质2：</strong> 初等矩阵右乘A，相当于对A做相应的列变换</p>
+<p><strong>性质3：</strong> 初等矩阵都是可逆的</p>
+<p><strong>性质4：</strong> 可逆矩阵可以表示为有限个初等矩阵的乘积</p>
+<blockquote>
+<p><strong>学长说</strong></p>
+<p>初等矩阵是联系初等变换和矩阵乘法的桥梁。
+<strong>记住：左乘做行变换，右乘做列变换。</strong></p>
+</blockquote>
+<h2 id="学长私房话">学长私房话<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#学长私房话" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>说实话，矩阵是线性代数的核心。</p>
+<p><strong>行列式是工具，矩阵是主角。</strong></p>
+<blockquote>
+<p><strong>学长的学习方法：</strong></p>
+<ol>
+<li><strong>理解概念</strong>
+<ul>
+<li>矩阵和行列式的区别要清楚</li>
+<li>秩的几何意义要理解</li>
+</ul>
+</li>
+<li><strong>熟练计算</strong>
+<ul>
+<li>矩阵乘法要多练</li>
+<li>求逆矩阵要熟练</li>
+</ul>
+</li>
+<li><strong>掌握性质</strong>
+<ul>
+<li>秩的性质要会用</li>
+<li>分块矩阵运算要掌握</li>
+</ul>
+</li>
+</ol>
+</blockquote>
+<blockquote>
+<p><strong>学长踩过的坑</strong></p>
+<p>我大一学线代，矩阵乘法总是算错。
+后来我发现，问题出在<strong>不按规则来</strong>。
+严格按照”行×列”的规则，一步步算，就不会错。
+<strong>按规则来，就不会出错！</strong></p>
+</blockquote>
+<p><strong>线代学习的关键是理解结构，掌握规则，多做练习！</strong></p>
+<p><strong>加油！</strong></p>
+
+<hr/>
+<h2 id="继续阅读导航">继续阅读导航<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#继续阅读导航" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="上级目录">上级目录<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上级目录" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/0000_目录索引">全库目录索引</a></li>
+<li><a href="../../0001大一核心信息差/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/0000_目录索引">0001大一核心信息差 目录索引</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/0000_目录索引">12.大学基础公共课 目录索引</a></li>
+</ul>
+<h3 id="同目录索引">同目录索引<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同目录索引" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/0000_目录索引">12.大学基础公共课 目录索引</a></li>
+</ul>
+<h3 id="跨库关联">跨库关联<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#跨库关联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>暂无明确跨库关联</li>
+</ul>
+<h3 id="同主题推荐">同主题推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同主题推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）">线性代数高效学习指南（特征值与特征向量篇）</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/思政课时政热点关联法" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/思政课时政热点关联法" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/思政课时政热点关联法">思政课时政热点关联法</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/线性代数满分指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/线性代数满分指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/线性代数满分指南">线性代数满分指南</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（习近平思想篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（习近平思想篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（习近平思想篇）">思政课高效学习指南（习近平思想篇）</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/C语言高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/C语言高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/C语言高效学习指南">C语言高效学习指南</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（思想道德与法治篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（思想道德与法治篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（思想道德与法治篇）">思政课高效学习指南（思想道德与法治篇）</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南">编程语言高效学习指南</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南">大学化学高效学习指南</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（理论篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（理论篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（理论篇）">大学化学高效学习指南（理论篇）</a></li>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（实验篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（实验篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/大学化学高效学习指南（实验篇）">大学化学高效学习指南（实验篇）</a></li>
+</ul>
+<h3 id="相关标签">相关标签<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关标签" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><code>大一核心信息差</code></li>
+<li><code>大学基础公共课</code></li>
+</ul>
+<h3 id="下一步阅读">下一步阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#下一步阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）">下一篇：线性代数高效学习指南（特征值与特征向量篇）</a></li>
+</ul>
+</article></div><hr/><div class="page-footer" data-reading-slot="after-content"></div></main><aside class="right sidebar" aria-label="上下文工具"><div class="graph-dock-slot" data-shell-slot="graph-dock"><aside class="graph-dock" data-graph-surface="dock" data-graph-auto-mount="intersection-idle" data-graph-renderer-id="article-graph-canvas-v1" data-node-count="0" data-label-count="0" data-visual-edge-count="0" style="--graph-dock-min-height:160px;--graph-dock-height:180px;--graph-dock-max-height:52vh" aria-label="当前文章关系图谱"><div class="graph-dock-heading"><div class="graph-dock-heading-copy"><p class="graph-dock-kicker"><span aria-hidden="true"></span>文章关系导航</p><h2 id="graph-dock-title">当前文章关系</h2></div><div class="graph-dock-counts" aria-live="polite"><span class="graph-dock-count-chip"><strong data-graph-count="nodes">0</strong><small>节点</small></span><span class="graph-dock-count-chip"><strong data-graph-count="visual-edges">0</strong><small>关系</small></span></div></div><div class="graph-dock-toolbar" role="toolbar" aria-label="文章知识图谱工具栏"><a class="internal" data-graph-action="fullscreen" href="../../关系图谱总览"><span class="graph-dock-cta-label">打开全量图谱</span><span class="graph-dock-cta-arrow" aria-hidden="true">↗</span></a></div><div class="graph-dock-normal-host" data-graph-normal-host="true"><div class="graph-dock-viewport" data-graph-viewport="true" data-graph-renderer-id="article-graph-canvas-v1" aria-label="当前文章局部知识图谱"></div><button type="button" class="graph-dock-resize" data-graph-resize-handle="true" aria-label="调整图谱高度"></button></div><p class="graph-dock-status" data-graph-status="true" role="status" aria-live="polite">图谱将在进入视口或浏览器空闲时自动加载</p><details class="graph-accessibility"><summary>键盘浏览关联节点</summary><div class="graph-accessibility-content" aria-labelledby="graph-accessibility-title"><h2 id="graph-accessibility-title">文章关联节点导航</h2><p>可使用方向键、Home、End、Page Up 和 Page Down 浏览关联节点。</p><div data-graph-accessibility-list="true"></div></div></details></aside></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-441" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#线性代数高效学习指南矩阵篇从行列式到矩阵的完整攻略" data-for="线性代数高效学习指南矩阵篇从行列式到矩阵的完整攻略">线性代数高效学习指南（矩阵篇）：从行列式到矩阵的完整攻略</a></li><li class="depth-1"><a href="#行列式矩阵的基础" data-for="行列式矩阵的基础">行列式：矩阵的基础</a></li><li class="depth-2"><a href="#行列式的定义" data-for="行列式的定义">行列式的定义</a></li><li class="depth-2"><a href="#行列式的性质" data-for="行列式的性质">行列式的性质</a></li><li class="depth-2"><a href="#行列式的计算" data-for="行列式的计算">行列式的计算</a></li><li class="depth-1"><a href="#矩阵线性代数的核心" data-for="矩阵线性代数的核心">矩阵：线性代数的核心</a></li><li class="depth-2"><a href="#矩阵的定义" data-for="矩阵的定义">矩阵的定义</a></li><li class="depth-2"><a href="#矩阵的运算" data-for="矩阵的运算">矩阵的运算</a></li><li class="depth-1"><a href="#逆矩阵" data-for="逆矩阵">逆矩阵</a></li><li class="depth-2"><a href="#逆矩阵的定义" data-for="逆矩阵的定义">逆矩阵的定义</a></li><li class="depth-2"><a href="#伴随矩阵法求逆" data-for="伴随矩阵法求逆">伴随矩阵法求逆</a></li><li class="depth-2"><a href="#初等变换法求逆" data-for="初等变换法求逆">初等变换法求逆</a></li><li class="depth-2"><a href="#逆矩阵的性质" data-for="逆矩阵的性质">逆矩阵的性质</a></li><li class="depth-1"><a href="#矩阵的秩" data-for="矩阵的秩">矩阵的秩</a></li><li class="depth-2"><a href="#秩的定义" data-for="秩的定义">秩的定义</a></li><li class="depth-2"><a href="#秩的性质" data-for="秩的性质">秩的性质</a></li><li class="depth-2"><a href="#秩的计算" data-for="秩的计算">秩的计算</a></li><li class="depth-2"><a href="#秩的应用" data-for="秩的应用">秩的应用</a></li><li class="depth-1"><a href="#分块矩阵" data-for="分块矩阵">分块矩阵</a></li><li class="depth-2"><a href="#分块原则" data-for="分块原则">分块原则</a></li><li class="depth-2"><a href="#分块运算" data-for="分块运算">分块运算</a></li><li class="depth-1"><a href="#初等矩阵" data-for="初等矩阵">初等矩阵</a></li><li class="depth-2"><a href="#初等矩阵的定义" data-for="初等矩阵的定义">初等矩阵的定义</a></li><li class="depth-2"><a href="#初等矩阵的性质" data-for="初等矩阵的性质">初等矩阵的性质</a></li><li class="depth-1"><a href="#学长私房话" data-for="学长私房话">学长私房话</a></li><li class="depth-1"><a href="#继续阅读导航" data-for="继续阅读导航">继续阅读导航</a></li><li class="depth-2"><a href="#上级目录" data-for="上级目录">上级目录</a></li><li class="depth-2"><a href="#同目录索引" data-for="同目录索引">同目录索引</a></li><li class="depth-2"><a href="#跨库关联" data-for="跨库关联">跨库关联</a></li><li class="depth-2"><a href="#同主题推荐" data-for="同主题推荐">同主题推荐</a></li><li class="depth-2"><a href="#相关标签" data-for="相关标签">相关标签</a></li><li class="depth-2"><a href="#下一步阅读" data-for="下一步阅读">下一步阅读</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../../0001大一核心信息差/12.大学基础公共课/0000_目录索引" class="internal">12.大学基础公共课 目录索引</a></li><li><a href="../../0001大一核心信息差/12.大学基础公共课/Java高效学习指南" class="internal">Java高效学习指南</a></li><li><a href="../../0001大一核心信息差/12.大学基础公共课/思政课时政热点关联法" class="internal">思政课时政热点关联法</a></li><li><a href="../../0001大一核心信息差/12.大学基础公共课/思政课高效学习指南（习近平思想篇）" class="internal">思政课高效学习指南（习近平思想篇）</a></li><li><a href="../../0001大一核心信息差/12.大学基础公共课/线性代数满分指南" class="internal">线性代数满分指南</a></li><li><a href="../../0001大一核心信息差/12.大学基础公共课/线性代数高效学习指南（特征值与特征向量篇）" class="internal">线性代数高效学习指南（特征值与特征向量篇）</a></li><li class="overflow-end"></li></ul></div></aside><footer class><p>引航者知识库 © 2026</p><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../postscript.js" type="module" data-persist="true"></script></html>

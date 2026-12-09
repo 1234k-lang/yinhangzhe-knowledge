@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>案例145-211软件工程-大厂测开</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="引航者知识库"/><meta property="og:title" content="案例145-211软件工程-大厂测开"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="案例145-211软件工程-大厂测开"/><meta name="twitter:description" content="211软件工程-大厂测开 你有没有发现，很多程序员都不愿意干测试？ 觉得测试low、测试没技术含量、测试是给开发打下手……这种偏见，让测试岗位的竞争远不如开发激烈。 但我偏偏选了测试开发。 我叫张天策，211软件工程专业毕业，现在在字节跳动当测试开发工程师，年薪40万出头。 不是因为我找不到开发的offer，而是我主动选择的。 高考选专业：软件工程 我老家在成都，我爸是程序员，我妈是护士。 从小在程序员爸爸的熏陶下，我接触电脑比较早。高中的时候，已经能写一些简单的程序了——计算器、记事本、扫雷小游戏……都是我自己琢磨出来的。 高考那年，我考了610分，可以上几所不错的211。我爸说：“学软件工..."/><meta property="og:description" content="211软件工程-大厂测开 你有没有发现，很多程序员都不愿意干测试？ 觉得测试low、测试没技术含量、测试是给开发打下手……这种偏见，让测试岗位的竞争远不如开发激烈。 但我偏偏选了测试开发。 我叫张天策，211软件工程专业毕业，现在在字节跳动当测试开发工程师，年薪40万出头。 不是因为我找不到开发的offer，而是我主动选择的。 高考选专业：软件工程 我老家在成都，我爸是程序员，我妈是护士。 从小在程序员爸爸的熏陶下，我接触电脑比较早。高中的时候，已经能写一些简单的程序了——计算器、记事本、扫雷小游戏……都是我自己琢磨出来的。 高考那年，我考了610分，可以上几所不错的211。我爸说：“学软件工..."/><meta property="og:image:alt" content="211软件工程-大厂测开 你有没有发现，很多程序员都不愿意干测试？ 觉得测试low、测试没技术含量、测试是给开发打下手……这种偏见，让测试岗位的竞争远不如开发激烈。 但我偏偏选了测试开发。 我叫张天策，211软件工程专业毕业，现在在字节跳动当测试开发工程师，年薪40万出头。 不是因为我找不到开发的offer，而是我主动选择的。 高考选专业：软件工程 我老家在成都，我爸是程序员，我妈是护士。 从小在程序员爸爸的熏陶下，我接触电脑比较早。高中的时候，已经能写一些简单的程序了——计算器、记事本、扫雷小游戏……都是我自己琢磨出来的。 高考那年，我考了610分，可以上几所不错的211。我爸说：“学软件工..."/><meta property="og:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:url" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta name="twitter:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="1234k-lang.github.io/langjian-knowledge"/><meta property="og:url" content="https://1234k-lang.github.io/langjian-knowledge/1001上百大学四年的规划案例/案例145-211软件工程-大厂测开"/><meta property="twitter:url" content="https://1234k-lang.github.io/langjian-knowledge/1001上百大学四年的规划案例/案例145-211软件工程-大厂测开"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="211软件工程-大厂测开 你有没有发现，很多程序员都不愿意干测试？ 觉得测试low、测试没技术含量、测试是给开发打下手……这种偏见，让测试岗位的竞争远不如开发激烈。 但我偏偏选了测试开发。 我叫张天策，211软件工程专业毕业，现在在字节跳动当测试开发工程师，年薪40万出头。 不是因为我找不到开发的offer，而是我主动选择的。 高考选专业：软件工程 我老家在成都，我爸是程序员，我妈是护士。 从小在程序员爸爸的熏陶下，我接触电脑比较早。高中的时候，已经能写一些简单的程序了——计算器、记事本、扫雷小游戏……都是我自己琢磨出来的。 高考那年，我考了610分，可以上几所不错的211。我爸说：“学软件工..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+    let __quartzNavIndexPromise
+    let __quartzGraphIndexPromise
+    let __quartzSearchManifestPromise
+    let __quartzSearchLightIndexPromise
+    let __quartzSearchIndexPromise
+    const __quartzFetchJson = (path) => fetch(path).then(data => data.json())
+    const __quartzJoinIndexPath = (indexPath, chunkPath) => {
+      if (chunkPath.startsWith("/") || /^https?:\/\//.test(chunkPath)) return chunkPath
+      const splitAt = indexPath.lastIndexOf("/")
+      return `${splitAt >= 0 ? indexPath.slice(0, splitAt + 1) : ""}${chunkPath}`
+    }
+    window.__quartzGraphRuntimePath = "../static/graph.runtime.js"
+    const __quartzFetchSearchManifest = () => {
+      __quartzSearchManifestPromise ??= __quartzFetchJson("../static/searchIndex.json")
+      return __quartzSearchManifestPromise
+    }
+    const __quartzFetchSearchChunk = (chunk) => __quartzFetchJson(__quartzJoinIndexPath("../static/searchIndex.json", chunk))
+    const __quartzFetchSearchLightData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (manifest?.lightIndex) return __quartzFetchJson(__quartzJoinIndexPath("../static/searchIndex.json", manifest.lightIndex))
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      return __quartzFetchSearchChunk(manifest.chunks[0])
+    }
+    const __quartzFetchSearchData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      const chunks = await Promise.all(
+        manifest.chunks.map(chunk => __quartzFetchSearchChunk(chunk)),
+      )
+      return Object.assign({}, ...chunks)
+    }
+    const fetchNavData = {
+      then(onFulfilled, onRejected) {
+        __quartzNavIndexPromise ??= __quartzFetchJson("../static/navIndex.json")
+        return __quartzNavIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchGraphData = {
+      then(onFulfilled, onRejected) {
+        __quartzGraphIndexPromise ??= __quartzFetchJson("../static/graphIndex.json")
+        return __quartzGraphIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchIndexPromise ??= __quartzFetchSearchData()
+        return __quartzSearchIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchLightData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchLightIndexPromise ??= __quartzFetchSearchLightData()
+        return __quartzSearchLightIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchChunkData = (chunk) => __quartzFetchSearchChunk(chunk)
+  </script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://1234k-lang.github.io/langjian-knowledge/index.xml"/></head><body data-slug="1001上百大学四年的规划案例/案例145-211软件工程-大厂测开"><script>window.__quartzGraphV3BasePath = "/langjian-knowledge/static/graph-v3/";</script><div id="quartz-root" class="page" data-page-kind="article"><a class="skip-link" href="#quartz-main">跳到正文</a><div id="quartz-body"><aside class="left sidebar" aria-label="左侧导航"><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-1522"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>目录</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-1522" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></aside><main id="quartz-main" tabindex="-1" class="center" data-page-kind="article"><div class="page-header"><div data-reading-slot="site-header"><header><h2 class="page-title"><a href="..">引航者知识库</a></h2><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div></header></div><div class="popover-hint" data-reading-slot="document-header"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../1001上百大学四年的规划案例/">1001上百大学四年的规划案例</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>案例145 211软件工程 大厂测开</a></div></nav><h1 class="article-title">案例145-211软件工程-大厂测开</h1><p show-comma="true" class="content-meta"><time datetime="2026-07-31T16:52:37.788Z">2026年8月01日</time><span>20分钟阅读</span></p></div></div><div data-reading-slot="content"><article class="popover-hint"><h1 id="211软件工程-大厂测开">211软件工程-大厂测开<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#211软件工程-大厂测开" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>你有没有发现，很多程序员都不愿意干测试？</p>
+<p>觉得测试low、测试没技术含量、测试是给开发打下手……这种偏见，让测试岗位的竞争远不如开发激烈。</p>
+<p>但我偏偏选了测试开发。</p>
+<p>我叫张天策，211软件工程专业毕业，现在在字节跳动当测试开发工程师，年薪40万出头。</p>
+<p>不是因为我找不到开发的offer，而是我主动选择的。</p>
+<h2 id="高考选专业软件工程">高考选专业：软件工程<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#高考选专业软件工程" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>我老家在成都，我爸是程序员，我妈是护士。</p>
+<p>从小在程序员爸爸的熏陶下，我接触电脑比较早。高中的时候，已经能写一些简单的程序了——计算器、记事本、扫雷小游戏……都是我自己琢磨出来的。</p>
+<p>高考那年，我考了610分，可以上几所不错的211。我爸说：“学软件工程吧，以后当程序员，赚钱多。”</p>
+<p>我想了想，说行。</p>
+<p>说实话，选软件工程没有太多情怀，就是觉得”这行好就业”。那时候AI还没这么火，程序员的工资虽然比不上金融，但比起大多数专业，已经算是高的了。</p>
+<p>大学四年，我过得比较”技术宅”。</p>
+<p>上课、写代码、泡实验室、参加ACM竞赛……室友们都在打游戏的时候，我在刷LeetCode；他们逃课睡觉的时候，我在图书馆看书。</p>
+<p>成绩还不错，绩点3.7，排专业前15%。拿了两次校级ACM竞赛二等奖，一次省级程序设计大赛三等奖。</p>
+<p>大三的时候，我开始思考未来的方向。</p>
+<p>开发or测试？</p>
+<p>这个问题我想了很久。</p>
+<h2 id="开发-vs-测试我的选择">开发 vs 测试：我的选择<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#开发-vs-测试我的选择" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>开发岗的竞争太激烈了。</p>
+<p>大厂开发岗的hc（headcount）越来越少，而投递的人越来越多。2025届秋招，某个头部大厂的后端开发岗，报录比超过500:1。我一个211的本科生，在学历上没有优势，在项目经验上也不如研究生，想拿到offer难度很大。</p>
+<p>但我发现了一个”捷径”——测试开发。</p>
+<p>测试开发（Test Development），简称测开，是软件测试岗位中偏”技术”的那一类。相比于手动测试点点点，测开需要写自动化脚本、开发测试工具、参与产品设计阶段的质量把控。</p>
+<p>这个岗位的竞争没那么激烈，但技术含量不低，薪资也不比开发低多少。</p>
+<p>我分析了一下自己的情况：</p>
+<p>优势：代码能力强，有ACM背景，编程基础扎实。</p>
+<p>劣势：学历一般，项目经验不足。</p>
+<p>测开更看重的是”能不能写代码”，而不是”项目经历有多丰富”。对于我这种项目经验不多但编程能力强的人来说，测开是一个很好的切入点。</p>
+<p>我决定主攻测开。</p>
+<h2 id="准备秋招两个月刷穿leetcode">准备秋招：两个月刷穿LeetCode<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#准备秋招两个月刷穿leetcode" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>决定走测开路线之后，我开始了系统性的准备。</p>
+<p>测开面试跟开发面试差不多，考察的内容包括：</p>
+<ol>
+<li>
+<p>数据结构与算法：数组、链表、树、图、动态规划……这是基本功，必须刷。</p>
+</li>
+<li>
+<p>计算机基础：操作系统、网络、数据库……这些也要复习。</p>
+</li>
+<li>
+<p>测试专业知识：测试方法论、测试用例设计、测试工具、自动化框架……</p>
+</li>
+<li>
+<p>项目经历：这个比较弱，我就把自己做过的几个小项目好好梳理了一遍。</p>
+</li>
+</ol>
+<p>其中，最重要也是最费时间的，是刷LeetCode。</p>
+<p>我给自己定了计划：每天刷5道题，周末刷10道题。两个多月时间，我把Hot 100刷完了，又刷了200道高频题。</p>
+<p>刷题的过程很痛苦。</p>
+<p>有些题看答案都看不懂，只能反复看、反复思考。有时候一道hard级别的题目，我要花两三个小时才能想出解法。有时候想出来了，写出来的代码却跑不通，要反复调试才能AC。</p>
+<p>但我没有放弃。</p>
+<p>因为我知道，刷题不是目的是手段。每刷一道题，我就在巩固一种思想方法、一种数据结构、一种算法思路。这些东西，会内化成我的”编程直觉”，在面试的时候发挥作用。</p>
+<p>两个月后，我自信地走进了秋招战场。</p>
+<h2 id="字节面试从笔试到hr面">字节面试：从笔试到HR面<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#字节面试从笔试到hr面" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>字节跳动的招聘流程是：笔试→技术面×2→HR面→offer。</p>
+<p>笔试是线上进行的，题目是算法题，三道，90分钟。我做了两道半，感觉还行。</p>
+<p>一周后，收到面试通知。</p>
+<p><strong>一面：技术面</strong></p>
+<p>面试官是个三十岁左右的技术leader，看起来挺和善的。寒暄了几句之后，他开始在白板上写题。</p>
+<p>“给定一个数组，找出其中第K大的元素。要求时间复杂度O(n)。”</p>
+<p>这道题我见过，用快速选择算法（Quick Select）可以做到。我稍微整理了一下思路，开始在白板上写代码。</p>
+<p>写了大概40行，一次过。他说：“好的，我再问一个。”</p>
+<p>“实现一个LRU Cache，要求get和put的时间复杂度都是O(1)。”</p>
+<p>这道题也不难，用哈希表+双向链表可以实现。我画了个图，解释了数据结构的思路，然后开始写代码。</p>
+<p>写了大概60行，他看了一会儿，说：“好，你讲讲你写的代码。”</p>
+<p>我从头到尾讲了一遍，他点点头，说：“没什么问题。基础挺扎实的。”</p>
+<p>然后开始问测试相关的知识。</p>
+<p>“你会怎么测试一个电梯？”</p>
+<p>我愣了一下，没想到会问这种”软问题”。我整理了一下思路，开始回答：</p>
+<p>“首先，我会了解需求——电梯的基本功能是什么？有哪些楼层？有哪些使用场景？”</p>
+<p>“然后，我会设计测试用例——正常场景（正常上下楼）、边界场景（最高层、最底层）、异常场景（电梯故障、超载）……”</p>
+<p>“最后，我会考虑非功能测试——性能、安全、易用性、兼容性……”</p>
+<p>他听完，点点头，说：“回答得不错，思路很清晰。”</p>
+<p>然后问了一些其他问题——你最项目里遇到的最大的技术挑战是什么？你怎么保证代码质量的？你用过哪些测试工具？……</p>
+<p>我一一回答，感觉还行。</p>
+<p>面试结束的时候，他说：“今天就到这里，回去等通知。”</p>
+<p><strong>二面：技术面</strong></p>
+<p>二面是另一轮技术面，难度比一面高一些。</p>
+<p>面试官是个四十岁左右的大叔，看起来更严肃一点。问的问题也更深入。</p>
+<p>算法题是：“给定一个字符串，找出其中最长的回文子串。“我写了Manacher算法，这个算法比较复杂，我解释了很久。面试官听完，问了几个细节问题，我都回答上了。</p>
+<p>然后开始聊项目。</p>
+<p>他问我做过的项目，让我详细介绍。我挑了三个项目——一个是课程设计做了一个聊天软件，一个是参加竞赛做的OJ系统，一个是自己写的一个博客网站。</p>
+<p>每个项目他都问了一些细节问题：为什么这么设计？遇到过什么技术难点？怎么解决的？</p>
+<p>我觉得这些问题不算难，因为我确实认真做过这些项目，知道每个细节。</p>
+<p>最后，他问了一个开放性问题：</p>
+<p>“你为什么想做测开，而不是开发？”</p>
+<p>我想了想，说：</p>
+<p>“测开的技术含量不比开发低，需要写自动化框架、开发测试工具、优化测试流程……这些都是技术活。但测开更关注质量保障，需要从全局视角看待一个产品，这种视角是我感兴趣的。”</p>
+<p>他点点头，没有再追问。</p>
+<p><strong>HR面</strong></p>
+<p>二面结束后两天，收到HR面的通知。</p>
+<p>HR是个年轻的女生，说话很温柔。她问了一些常规问题——为什么选字节？为什么做测开？你的职业规划是什么？你对加班怎么看？你有什么想问我的？</p>
+<p>我都一一回答了。</p>
+<p>关于加班的问题，我说了实话：“我知道互联网公司加班多，但我能接受。前提是有成长空间。”</p>
+<p>HR笑了笑，说：“我们确实加班多一些，但加班有加班费，也有调休。”</p>
+<p>最后轮到我问问题。我问了团队氛围、培养机制、技术成长路径……她都耐心解答了。</p>
+<p>面试结束后，我走出字节大楼，深深地呼了一口气。</p>
+<p>不管结果怎么样，我已经尽力了。</p>
+<h2 id="入职字节真实的测开生活">入职字节：真实的测开生活<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#入职字节真实的测开生活" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>一周后，收到offer。</p>
+<p>薪资是年薪40万，包含base+年终奖+股票。这在测开岗位里算是不错的水平。</p>
+<p>入职那天，我穿了一件白衬衫，提前半小时到了公司。</p>
+<p>HR带我们办入职手续，然后分配到了各自部门。我被分到了”抖音-增长-测试”团队，负责抖音App的质量保障工作。</p>
+<p>测开的工作内容，比我想象的要丰富。</p>
+<p><strong>自动化测试</strong>：这是最核心的工作。我要写自动化测试脚本，覆盖App的核心功能，确保每次发版前都能快速验证。用的技术栈主要是Python+Pytest，还有Appium做移动端自动化。</p>
+<p><strong>测试工具开发</strong>：有时候，现有的测试工具不好用，我需要自己开发工具。比如，我写了一个日志分析工具，可以自动提取错误日志、生成报告，大大提高了工作效率。</p>
+<p><strong>质量把控</strong>：测试不只是”找bug”，更重要的是”预防bug”。我会参与需求评审、代码review、测试用例评审……从源头把控质量。</p>
+<p><strong>性能测试</strong>：App的启动速度、卡顿率、内存占用……这些指标都需要测试。我用PerfDog、Argus等工具做性能测试，输出报告给开发优化。</p>
+<p>工作强度确实不小。</p>
+<p>刚入职那段时间，我每天加班到九点，周末也偶尔来公司。业务迭代很快，每两周发一个版本，测试时间被压缩得很紧，经常要在短时间内完成大量的测试任务。</p>
+<p>但我觉得能学到东西。</p>
+<p>字节的技术氛围很好，大家都很愿意分享。我跟着团队里的前辈学到了很多——怎么设计自动化框架、怎么做性能分析、怎么处理复杂的测试场景……这些都是学校里学不到的。</p>
+<h2 id="成长与收获">成长与收获<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#成长与收获" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>入职两年了，我从一个”新人”变成了”老人”。</p>
+<p>从最初只能做一些边边角角的工作，到现在能独立负责整个模块的质量保障；从最初写自动化脚本还要查文档，到现在闭着眼睛都能写出来；从最初跟开发battle还要紧张半天，到现在能从容应对各种技术讨论……</p>
+<p>每一步都在进步。</p>
+<p>我带的自动化测试框架，从最初的几百行代码，变成了现在几万行的”大家伙”，覆盖了App 80%的核心功能。每次发版前，运行一遍自动化测试，就能快速定位问题，大大节省了人力。</p>
+<p>有一次，我开发的日志分析工具被团队其他组借鉴使用，他们专门发了一条消息感谢我。那一刻，我真的很开心。</p>
+<p><strong>原来测试开发也可以有”技术成就感”。</strong></p>
+<p>很多人觉得测试没技术含量，那是因为他们没见过厉害的测开。一个好的测试开发，不仅要懂测试、懂代码、懂架构，还要懂产品、懂业务、懂用户。只有把这些都融会贯通，才能真正做好质量保障。</p>
+<h2 id="写给想走这条路的人">写给想走这条路的人<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#写给想走这条路的人" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>如果你也想做测开，或者正在犹豫要不要选这条路，我有几点建议：</p>
+<p><strong>第一，测开是个好方向。</strong></p>
+<p>相比纯开发，测开的竞争没那么激烈，但技术含量不低、薪资也不差。对于学历一般但技术扎实的人来说，这是一个很好的切入点。</p>
+<p><strong>第二，编程能力是核心。</strong></p>
+<p>测开虽然偏”测试”，但编程是必备技能。Python、Java、Shell……这些都要会。数据结构、算法、计算机基础……这些都要扎实。</p>
+<p><strong>第三，测试理论要系统。</strong></p>
+<p>测试不是”点点点”，而是一门系统化的学科。测试方法论、测试用例设计、测试策略、缺陷管理……这些知识要系统地学习。</p>
+<p><strong>第四，持续学习，不能躺平。</strong></p>
+<p>互联网行业变化很快，新的技术、新的框架、新的工具层出不穷。只有持续学习，才能不被淘汰。</p>
+<p><strong>第五，沟通能力也很重要。</strong></p>
+<p>测试要跟开发、产品、运维打交道，沟通能力必不可少。能把问题讲清楚、把方案说明白、把关系维护好，这些都是软实力。</p>
+<hr/>
+<p>有时候我会想，当初如果选了开发，现在会怎么样？</p>
+<p>也许薪资更高一点，也许技术栈更”主流”一点。</p>
+<p>但我不后悔。</p>
+<p>测开让我找到了自己的位置，也让我感受到了技术带来的成就感。</p>
+<p><strong>适合自己的路，才是最好的路。</strong></p>
+<hr/>
+<hr/>
+<h2 id="关联阅读">关联阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#关联阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>大厂就业参考 <a href="../0003大四核心信息差/4.【直接就业】高价值信息差/" data-graph-syntax="wikilink" data-graph-raw="0003大四核心信息差/4.【直接就业】高价值信息差" class="internal alias" data-slug="0003大四核心信息差/4.【直接就业】高价值信息差/index">4.【直接就业】高价值信息差</a></li>
+<li>专业参考 <a href="../1002中国大学的专业规划/08工学类/计算机类/软件工程" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/计算机类/软件工程.md" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/计算机类/软件工程">软件工程.md</a></li>
+<li>案例索引 <a href="../1001上百大学四年的规划案例/0000_1001案例总索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_1001案例总索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_1001案例总索引">0000_1001案例总索引</a></li>
+<li>知识库总索引 <a href="../" data-graph-syntax="wikilink" data-graph-raw="0000浪尖大学四年知识库_总索引" class="internal alias" data-slug="index">0000浪尖大学四年知识库_总索引</a></li>
+</ul>
+<p><em>字节跳动2026年薪资标准可能有所调整，仅供参考。</em></p>
+
+<hr/>
+<h2 id="继续阅读导航">继续阅读导航<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#继续阅读导航" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="上级目录">上级目录<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上级目录" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">全库目录索引</a></li>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">1001上百大学四年的规划案例 目录索引</a></li>
+</ul>
+<h3 id="同目录索引">同目录索引<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同目录索引" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">1001上百大学四年的规划案例 目录索引</a></li>
+</ul>
+<h3 id="跨库关联">跨库关联<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#跨库关联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1002中国大学的专业规划/08工学类/计算机类/软件工程" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/计算机类/软件工程" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/计算机类/软件工程">专业规划：软件工程：软件工程</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业" class="internal alias" data-slug="1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业">案例：软件工程：案例013-软件工程-目标腾讯就业</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例045-软件工程-阿里就业" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例045-软件工程-阿里就业" class="internal alias" data-slug="1001上百大学四年的规划案例/案例045-软件工程-阿里就业">案例：软件工程：案例045-软件工程-阿里就业</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例085-软件工程-本校保研" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例085-软件工程-本校保研" class="internal alias" data-slug="1001上百大学四年的规划案例/案例085-软件工程-本校保研">案例：软件工程：案例085-软件工程-本校保研</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南">计算机与 AI 基础：计算机基础高效学习指南</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南">计算机与 AI 基础：编程语言高效学习指南</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/Python高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/Python高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/Python高效学习指南">计算机与 AI 基础：Python高效学习指南</a></li>
+<li><a href="../0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖" data-graph-syntax="wikilink" data-graph-raw="0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖" class="internal alias" data-slug="0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖">计算机与 AI 基础：2026年AI实习岗位：大学生进入AI行业的敲门砖</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">竞赛：0000竞赛高价值信息差</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">竞赛：1000「高价值」竞赛信息获取全面指南</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧">竞赛：1000「高价值」竞赛成果转化与简历文书撰写技巧</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南">竞赛：1000「高价值」竞赛团队组建与分工协作指南</a></li>
+</ul>
+<h3 id="同主题推荐">同主题推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同主题推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1002中国大学的专业规划/08工学类/计算机类/软件工程" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/计算机类/软件工程" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/计算机类/软件工程">软件工程</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业" class="internal alias" data-slug="1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业">案例013-软件工程-目标腾讯就业</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例045-软件工程-阿里就业" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例045-软件工程-阿里就业" class="internal alias" data-slug="1001上百大学四年的规划案例/案例045-软件工程-阿里就业">案例045-软件工程-阿里就业</a></li>
+<li><a href="../1001上百大学四年的规划案例/案例085-软件工程-本校保研" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例085-软件工程-本校保研" class="internal alias" data-slug="1001上百大学四年的规划案例/案例085-软件工程-本校保研">案例085-软件工程-本校保研</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/计算机基础高效学习指南">计算机基础高效学习指南</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/编程语言高效学习指南">编程语言高效学习指南</a></li>
+<li><a href="../0001大一核心信息差/12.大学基础公共课/Python高效学习指南" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/12.大学基础公共课/Python高效学习指南" class="internal alias" data-slug="0001大一核心信息差/12.大学基础公共课/Python高效学习指南">Python高效学习指南</a></li>
+<li><a href="../0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖" data-graph-syntax="wikilink" data-graph-raw="0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖" class="internal alias" data-slug="0003大四核心信息差/2.【实习】高价值信息差/2026年AI实习岗位：大学生进入AI行业的敲门砖">2026年AI实习岗位：大学生进入AI行业的敲门砖</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">0000竞赛高价值信息差</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">1000「高价值」竞赛信息获取全面指南</a></li>
+</ul>
+<h3 id="相关标签">相关标签<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关标签" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><code>上百大学四年的规划案例</code></li>
+<li><code>竞赛</code></li>
+<li><code>科研</code></li>
+<li><code>就业</code></li>
+<li><code>考研</code></li>
+<li><code>保研</code></li>
+<li><code>创业</code></li>
+<li><code>软件工程案例</code></li>
+</ul>
+<h3 id="下一步阅读">下一步阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#下一步阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/案例146-护理-三甲医院" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例146-护理-三甲医院" class="internal alias" data-slug="1001上百大学四年的规划案例/案例146-护理-三甲医院">下一篇：案例146-护理-三甲医院</a></li>
+</ul>
+</article></div><hr/><div class="page-footer" data-reading-slot="after-content"></div></main><aside class="right sidebar" aria-label="上下文工具"><div class="graph-dock-slot" data-shell-slot="graph-dock"><aside class="graph-dock" data-graph-surface="dock" data-graph-auto-mount="intersection-idle" data-graph-renderer-id="article-graph-canvas-v1" data-node-count="0" data-label-count="0" data-visual-edge-count="0" style="--graph-dock-min-height:160px;--graph-dock-height:180px;--graph-dock-max-height:52vh" aria-label="当前文章关系图谱"><div class="graph-dock-heading"><div class="graph-dock-heading-copy"><p class="graph-dock-kicker"><span aria-hidden="true"></span>文章关系导航</p><h2 id="graph-dock-title">当前文章关系</h2></div><div class="graph-dock-counts" aria-live="polite"><span class="graph-dock-count-chip"><strong data-graph-count="nodes">0</strong><small>节点</small></span><span class="graph-dock-count-chip"><strong data-graph-count="visual-edges">0</strong><small>关系</small></span></div></div><div class="graph-dock-toolbar" role="toolbar" aria-label="文章知识图谱工具栏"><a class="internal" data-graph-action="fullscreen" href="../关系图谱总览"><span class="graph-dock-cta-label">打开全量图谱</span><span class="graph-dock-cta-arrow" aria-hidden="true">↗</span></a></div><div class="graph-dock-normal-host" data-graph-normal-host="true"><div class="graph-dock-viewport" data-graph-viewport="true" data-graph-renderer-id="article-graph-canvas-v1" aria-label="当前文章局部知识图谱"></div><button type="button" class="graph-dock-resize" data-graph-resize-handle="true" aria-label="调整图谱高度"></button></div><p class="graph-dock-status" data-graph-status="true" role="status" aria-live="polite">图谱将在进入视口或浏览器空闲时自动加载</p><details class="graph-accessibility"><summary>键盘浏览关联节点</summary><div class="graph-accessibility-content" aria-labelledby="graph-accessibility-title"><h2 id="graph-accessibility-title">文章关联节点导航</h2><p>可使用方向键、Home、End、Page Up 和 Page Down 浏览关联节点。</p><div data-graph-accessibility-list="true"></div></div></details></aside></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1113" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#211软件工程-大厂测开" data-for="211软件工程-大厂测开">211软件工程-大厂测开</a></li><li class="depth-1"><a href="#高考选专业软件工程" data-for="高考选专业软件工程">高考选专业：软件工程</a></li><li class="depth-1"><a href="#开发-vs-测试我的选择" data-for="开发-vs-测试我的选择">开发 vs 测试：我的选择</a></li><li class="depth-1"><a href="#准备秋招两个月刷穿leetcode" data-for="准备秋招两个月刷穿leetcode">准备秋招：两个月刷穿LeetCode</a></li><li class="depth-1"><a href="#字节面试从笔试到hr面" data-for="字节面试从笔试到hr面">字节面试：从笔试到HR面</a></li><li class="depth-1"><a href="#入职字节真实的测开生活" data-for="入职字节真实的测开生活">入职字节：真实的测开生活</a></li><li class="depth-1"><a href="#成长与收获" data-for="成长与收获">成长与收获</a></li><li class="depth-1"><a href="#写给想走这条路的人" data-for="写给想走这条路的人">写给想走这条路的人</a></li><li class="depth-1"><a href="#关联阅读" data-for="关联阅读">关联阅读</a></li><li class="depth-1"><a href="#继续阅读导航" data-for="继续阅读导航">继续阅读导航</a></li><li class="depth-2"><a href="#上级目录" data-for="上级目录">上级目录</a></li><li class="depth-2"><a href="#同目录索引" data-for="同目录索引">同目录索引</a></li><li class="depth-2"><a href="#跨库关联" data-for="跨库关联">跨库关联</a></li><li class="depth-2"><a href="#同主题推荐" data-for="同主题推荐">同主题推荐</a></li><li class="depth-2"><a href="#相关标签" data-for="相关标签">相关标签</a></li><li class="depth-2"><a href="#下一步阅读" data-for="下一步阅读">下一步阅读</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../1001上百大学四年的规划案例/0000_1001案例总索引" class="internal">1001大学四年的规划案例 - 分类索引</a></li><li><a href="../1001上百大学四年的规划案例/0000_目录索引" class="internal">1001上百大学四年的规划案例 目录索引</a></li><li><a href="../1001上百大学四年的规划案例/案例013-软件工程-目标腾讯就业" class="internal">案例013-软件工程-目标腾讯就业</a></li><li><a href="../1001上百大学四年的规划案例/案例045-软件工程-阿里就业" class="internal">案例045-软件工程-阿里就业</a></li><li><a href="../1001上百大学四年的规划案例/案例085-软件工程-本校保研" class="internal">案例085-软件工程-本校保研</a></li><li><a href="../1001上百大学四年的规划案例/案例144-高职老年服务与管理-养老院护理员" class="internal">案例144-高职老年服务与管理-养老院护理员</a></li><li><a href="../1002中国大学的专业规划/08工学类/计算机类/软件工程" class="internal">软件工程</a></li><li class="overflow-end"></li></ul></div></aside><footer class><p>引航者知识库 © 2026</p><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

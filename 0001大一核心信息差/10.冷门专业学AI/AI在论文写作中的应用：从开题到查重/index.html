@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>AI在论文写作中的应用：从开题到查重</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="引航者知识库"/><meta property="og:title" content="AI在论文写作中的应用：从开题到查重"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="AI在论文写作中的应用：从开题到查重"/><meta name="twitter:description" content="AI在论文写作中的应用：从开题到查重 Hey大家！我是叶子学姐～ 今天想跟你们聊聊AI在论文写作中的正确打开方式。 说实话，我大四那年写毕业论文的时候，AI还没这么火。现在想想还挺庆幸的，不然我肯定也会踩坑——毕竟我大一的时候真的干过让AI帮我写作业、然后被老师一眼看穿的蠢事… 后来我花了大半年研究怎么正确用AI，现在总算摸出点门道了。今天就把我的经验全部分享给你们！ 先泼一盆冷水：AI写论文最大的坑 在开始之前，学姐必须先跟你们说清楚一件事： AI写论文，最怕的不是AI不够好，而是你对AI太过信任。 我见过太多学弟学妹用AI写论文的方式了： ❌ “帮我写一篇8000字的毕业论文” → AI哗..."/><meta property="og:description" content="AI在论文写作中的应用：从开题到查重 Hey大家！我是叶子学姐～ 今天想跟你们聊聊AI在论文写作中的正确打开方式。 说实话，我大四那年写毕业论文的时候，AI还没这么火。现在想想还挺庆幸的，不然我肯定也会踩坑——毕竟我大一的时候真的干过让AI帮我写作业、然后被老师一眼看穿的蠢事… 后来我花了大半年研究怎么正确用AI，现在总算摸出点门道了。今天就把我的经验全部分享给你们！ 先泼一盆冷水：AI写论文最大的坑 在开始之前，学姐必须先跟你们说清楚一件事： AI写论文，最怕的不是AI不够好，而是你对AI太过信任。 我见过太多学弟学妹用AI写论文的方式了： ❌ “帮我写一篇8000字的毕业论文” → AI哗..."/><meta property="og:image:alt" content="AI在论文写作中的应用：从开题到查重 Hey大家！我是叶子学姐～ 今天想跟你们聊聊AI在论文写作中的正确打开方式。 说实话，我大四那年写毕业论文的时候，AI还没这么火。现在想想还挺庆幸的，不然我肯定也会踩坑——毕竟我大一的时候真的干过让AI帮我写作业、然后被老师一眼看穿的蠢事… 后来我花了大半年研究怎么正确用AI，现在总算摸出点门道了。今天就把我的经验全部分享给你们！ 先泼一盆冷水：AI写论文最大的坑 在开始之前，学姐必须先跟你们说清楚一件事： AI写论文，最怕的不是AI不够好，而是你对AI太过信任。 我见过太多学弟学妹用AI写论文的方式了： ❌ “帮我写一篇8000字的毕业论文” → AI哗..."/><meta property="og:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:url" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta name="twitter:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="1234k-lang.github.io/langjian-knowledge"/><meta property="og:url" content="https://1234k-lang.github.io/langjian-knowledge/0001大一核心信息差/10.冷门专业学AI/AI在论文写作中的应用：从开题到查重"/><meta property="twitter:url" content="https://1234k-lang.github.io/langjian-knowledge/0001大一核心信息差/10.冷门专业学AI/AI在论文写作中的应用：从开题到查重"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="AI在论文写作中的应用：从开题到查重 Hey大家！我是叶子学姐～ 今天想跟你们聊聊AI在论文写作中的正确打开方式。 说实话，我大四那年写毕业论文的时候，AI还没这么火。现在想想还挺庆幸的，不然我肯定也会踩坑——毕竟我大一的时候真的干过让AI帮我写作业、然后被老师一眼看穿的蠢事… 后来我花了大半年研究怎么正确用AI，现在总算摸出点门道了。今天就把我的经验全部分享给你们！ 先泼一盆冷水：AI写论文最大的坑 在开始之前，学姐必须先跟你们说清楚一件事： AI写论文，最怕的不是AI不够好，而是你对AI太过信任。 我见过太多学弟学妹用AI写论文的方式了： ❌ “帮我写一篇8000字的毕业论文” → AI哗..."/><meta name="generator" content="Quartz"/><link href="../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+    let __quartzNavIndexPromise
+    let __quartzGraphIndexPromise
+    let __quartzSearchManifestPromise
+    let __quartzSearchLightIndexPromise
+    let __quartzSearchIndexPromise
+    const __quartzFetchJson = (path) => fetch(path).then(data => data.json())
+    const __quartzJoinIndexPath = (indexPath, chunkPath) => {
+      if (chunkPath.startsWith("/") || /^https?:\/\//.test(chunkPath)) return chunkPath
+      const splitAt = indexPath.lastIndexOf("/")
+      return `${splitAt >= 0 ? indexPath.slice(0, splitAt + 1) : ""}${chunkPath}`
+    }
+    window.__quartzGraphRuntimePath = "../../static/graph.runtime.js"
+    const __quartzFetchSearchManifest = () => {
+      __quartzSearchManifestPromise ??= __quartzFetchJson("../../static/searchIndex.json")
+      return __quartzSearchManifestPromise
+    }
+    const __quartzFetchSearchChunk = (chunk) => __quartzFetchJson(__quartzJoinIndexPath("../../static/searchIndex.json", chunk))
+    const __quartzFetchSearchLightData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (manifest?.lightIndex) return __quartzFetchJson(__quartzJoinIndexPath("../../static/searchIndex.json", manifest.lightIndex))
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      return __quartzFetchSearchChunk(manifest.chunks[0])
+    }
+    const __quartzFetchSearchData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      const chunks = await Promise.all(
+        manifest.chunks.map(chunk => __quartzFetchSearchChunk(chunk)),
+      )
+      return Object.assign({}, ...chunks)
+    }
+    const fetchNavData = {
+      then(onFulfilled, onRejected) {
+        __quartzNavIndexPromise ??= __quartzFetchJson("../../static/navIndex.json")
+        return __quartzNavIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchGraphData = {
+      then(onFulfilled, onRejected) {
+        __quartzGraphIndexPromise ??= __quartzFetchJson("../../static/graphIndex.json")
+        return __quartzGraphIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchIndexPromise ??= __quartzFetchSearchData()
+        return __quartzSearchIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchLightData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchLightIndexPromise ??= __quartzFetchSearchLightData()
+        return __quartzSearchLightIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchChunkData = (chunk) => __quartzFetchSearchChunk(chunk)
+  </script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://1234k-lang.github.io/langjian-knowledge/index.xml"/></head><body data-slug="0001大一核心信息差/10.冷门专业学AI/AI在论文写作中的应用：从开题到查重"><script>window.__quartzGraphV3BasePath = "/langjian-knowledge/static/graph-v3/";</script><div id="quartz-root" class="page" data-page-kind="article"><a class="skip-link" href="#quartz-main">跳到正文</a><div id="quartz-body"><aside class="left sidebar" aria-label="左侧导航"><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-286"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>目录</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-286" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></aside><main id="quartz-main" tabindex="-1" class="center" data-page-kind="article"><div class="page-header"><div data-reading-slot="site-header"><header><h2 class="page-title"><a href="../..">引航者知识库</a></h2><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div></header></div><div class="popover-hint" data-reading-slot="document-header"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../0001大一核心信息差/">0001大一核心信息差</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../0001大一核心信息差/10.冷门专业学AI/">10.冷门专业学AI</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>AI在论文写作中的应用：从开题到查重</a></div></nav><h1 class="article-title">AI在论文写作中的应用：从开题到查重</h1><p show-comma="true" class="content-meta"><time datetime="2026-05-19T09:31:28.000Z">2026年5月19日</time><span>16分钟阅读</span></p></div></div><div data-reading-slot="content"><article class="popover-hint"><h1 id="ai在论文写作中的应用从开题到查重">AI在论文写作中的应用：从开题到查重<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai在论文写作中的应用从开题到查重" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>Hey大家！我是叶子学姐～</p>
+<p>今天想跟你们聊聊AI在论文写作中的正确打开方式。</p>
+<p>说实话，我大四那年写毕业论文的时候，AI还没这么火。现在想想还挺庆幸的，不然我肯定也会踩坑——毕竟我大一的时候真的干过让AI帮我写作业、然后被老师一眼看穿的蠢事…</p>
+<p>后来我花了大半年研究怎么正确用AI，现在总算摸出点门道了。今天就把我的经验全部分享给你们！</p>
+<h2 id="先泼一盆冷水ai写论文最大的坑">先泼一盆冷水：AI写论文最大的坑<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#先泼一盆冷水ai写论文最大的坑" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>在开始之前，学姐必须先跟你们说清楚一件事：</p>
+<p><strong>AI写论文，最怕的不是AI不够好，而是你对AI太过信任。</strong></p>
+<p>我见过太多学弟学妹用AI写论文的方式了：</p>
+<p>❌ <strong>“帮我写一篇8000字的毕业论文”</strong>
+→ AI哗啦啦给你输出一大篇，你一看还挺通顺，直接交了
+→ 结果：重复率高得离谱，逻辑混乱，一眼AI
+→ 轻则答辩被老师追问，重则学术不端记录</p>
+<p>❌ <strong>“帮我翻译这篇英文文献”</strong>
+→ AI翻译完你直接复制到论文里
+→ 结果：中式英语、专业术语错误、导师看了直摇头</p>
+<p>❌ <strong>“帮我查一下这个概念的定义”</strong>
+→ AI给了你一段话
+→ 结果：这段话根本不是这个领域的权威定义，可能是AI自己编的</p>
+<p><strong>所以啊，用AI写论文，最重要的不是AI有多强，而是你有多清醒。</strong></p>
+<h2 id="正确的打开方式全流程ai辅助">正确的打开方式：全流程AI辅助<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#正确的打开方式全流程ai辅助" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>下面学姐给你们详细说说，从开题到查重，AI应该怎么用。</p>
+<h3 id="第一阶段开题准备ai帮你找方向">第一阶段：开题准备（AI帮你找方向）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第一阶段开题准备ai帮你找方向" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>这个阶段AI的作用：帮你拓宽思路、找灵感</strong></p>
+<p>学姐当年的开题经历：</p>
+<p>导师说：“你研究一下新媒体传播效果吧。”</p>
+<p>我：？？？新媒体传播效果？这范围也太大了吧？</p>
+<p>然后我用AI帮我梳理：</p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>我是一名[专业]大四学生，需要写毕业论文。
+
+导师给的方向是：[研究方向]
+比如：研究新媒体传播效果
+
+请帮我：
+1. 把这个大方向拆分成3-5个具体的研究主题
+2. 每个主题推荐2-3个具体的研究角度
+3. 每个角度推荐几篇经典文献/核心概念
+4. 标注哪些角度比较新颖、哪些已经被研究得比较透了
+
+注意：我只是找灵感，不要直接给我结论。
+</code></pre>
+<p>AI帮我列了一大堆方向，我最后选了一个”短视频对大学生消费行为的影响”——既新颖，又有数据可查，还跟我的专业有点关系。</p>
+<p><strong>碎碎念</strong>：为什么这一步用AI好？因为它能快速帮你建立对这个领域的整体认知，比你自己啃文献效率高多了。</p>
+<h3 id="第二阶段文献综述ai帮你整理但你要把关">第二阶段：文献综述（AI帮你整理，但你要把关）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第二阶段文献综述ai帮你整理但你要把关" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>这个阶段AI的作用：帮你读文献、整理要点、翻译外文</strong></p>
+<p>说实话，文献综述是最费时间的环节。我那会儿要读50多篇文献，看得眼睛都花了。</p>
+<p><strong>用AI帮你读文献：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>请帮我分析这篇学术论文的核心内容：
+
+[粘贴论文摘要/关键段落]
+
+请用大白话告诉我：
+1. 这篇论文研究的是什么问题
+2. 它用了什么研究方法
+3. 主要结论是什么
+4. 对我的论文有什么参考价值
+
+请用我能听懂的语言，不要堆砌专业术语。
+</code></pre>
+<p><strong>用AI翻译外文文献：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>请帮我翻译这段学术论文的摘要，要求：
+1. 保持学术性，不要太口语化
+2. 专业术语要用领域内的标准译法
+3. 翻译后我自己会对照原文检查
+
+[粘贴英文摘要]
+</code></pre>
+<p><strong>⚠️ 注意：AI翻译完一定要对照原文检查！</strong></p>
+<p>学姐踩过的坑：
+有一次AI把”social media”翻译成”社交媒体”，但这篇论文里的”social media”特指”微信”这个平台…结果我理解错了论文的意思，差点跑偏。</p>
+<p><strong>用AI帮你整理文献笔记：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>我正在写文献综述，需要整理以下文献的核心观点：
+
+文献1：[核心观点]
+文献2：[核心观点]
+文献3：[核心观点]
+
+请帮我：
+1. 找出这些文献的共同点和分歧点
+2. 梳理这个领域的研究脉络（从早期到现在）
+3. 指出当前研究的不足之处
+4. 提出我的研究可以填补哪些空白
+
+请用表格或者逻辑图的形式呈现，方便我写进论文。
+</code></pre>
+<h3 id="第三阶段论文撰写ai帮你润色不帮你写">第三阶段：论文撰写（AI帮你润色，不帮你写）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第三阶段论文撰写ai帮你润色不帮你写" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>这个阶段的原则：AI是润色工具，不是写作工具</strong></p>
+<p>学姐见过太多人直接让AI写论文了，结果写出来的东西千篇一律，一眼AI。</p>
+<p><strong>正确的用法：你自己写，AI帮你改</strong></p>
+<p><strong>AI帮你优化表达：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>我写了一段话，但觉得表达不够流畅/学术：
+
+[你的原文]
+
+请帮我优化，要求：
+1. 保持原意不变
+2. 更加学术化
+3. 逻辑更清晰
+4. 字数控制在XXX字以内
+
+请给我优化后的版本，并说明主要改了什么。
+</code></pre>
+<p><strong>AI帮你检查逻辑：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>请帮我检查这段论文内容的逻辑问题：
+
+[你的段落]
+
+这段话的核心论点是：[你的论点]
+我想要表达的意思是：[你的意图]
+
+请告诉我：
+1. 我的论点和论据是否匹配
+2. 推理过程有没有漏洞
+3. 会不会让读者产生误解
+4. 有什么改进建议
+
+请直接指出问题，不要客气。
+</code></pre>
+<p><strong>AI帮你衔接段落：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>我的论文有两个段落，上一段讲的是[A内容]，
+下一段要讲[B内容]。
+
+请帮我写一段过渡句/段落：
+1. 承接上文
+2. 引出下文
+3. 逻辑自然过渡
+4. 50字以内
+
+不要太多废话，直接给我过渡句。
+</code></pre>
+<h3 id="第四阶段格式规范ai帮你检查">第四阶段：格式规范（AI帮你检查）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第四阶段格式规范ai帮你检查" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>这个阶段AI的作用：帮你检查格式是否符合要求</strong></p>
+<p>论文格式真的超级烦人！字体、行距、字号、引用格式、参考文献格式…一不小心就出错。</p>
+<p><strong>AI帮你检查引用格式：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>请帮我检查以下参考文献格式是否正确：
+
+[粘贴参考文献]
+
+要求是[学校/期刊]的格式要求：
+1. 作者姓名格式
+2. 出版年份位置
+3. 题目格式
+4. 期刊/出版社格式
+5. 页码格式
+
+请指出哪些地方格式不对，并给出正确版本。
+</code></pre>
+<p><strong>AI帮你核对学校要求的格式：</strong></p>
+<p><strong>prompt模板：</strong></p>
+<pre><code>请帮我检查这篇论文的格式是否符合以下要求：
+
+我的学校要求：
+- 正文字体：[具体要求]
+- 行距：[具体要求]
+- 一级标题：[格式要求]
+- 二级标题：[格式要求]
+- 页眉页脚：[格式要求]
+
+[粘贴你的论文开头和目录]
+
+请告诉我哪些地方不符合要求。
+</code></pre>
+<h3 id="第五阶段查重降重ai辅助但不推荐纯依赖">第五阶段：查重降重（AI辅助，但不推荐纯依赖）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第五阶段查重降重ai辅助但不推荐纯依赖" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>这个阶段学姐要特别提醒：查重降重有风险，使用需谨慎</strong></p>
+<p>我见过太多人用AI降重，结果越降越离谱…</p>
+<p><strong>正确的AI辅助方式：</strong></p>
+<p><strong>prompt模板（改写重复内容）：</strong></p>
+<pre><code>以下这段话被检测出重复率较高，但我不确定怎么改：
+
+[重复内容]
+
+请帮我改写，要求：
+1. 保持原意
+2. 用自己的话重新表达
+3. 不要改变学术性
+4. 改动幅度至少70%
+
+请先给我改写版本，然后告诉我主要改动了哪些地方。
+</code></pre>
+<p><strong>⚠️ 重要提醒：</strong></p>
+<ol>
+<li><strong>不要用AI降重软件</strong>：那些软件大多收费，而且降出来的内容质量堪忧</li>
+<li><strong>不要过度依赖AI降重</strong>：最好的降重方式是真正理解内容，用自己的话表达</li>
+<li><strong>降重后一定要通读</strong>：确保意思没有改变，逻辑没有混乱</li>
+</ol>
+<p><strong>学姐的降重心得：</strong></p>
+<ul>
+<li>理解核心意思</li>
+<li>真正用自己的话重新表述</li>
+<li>多参考几篇相关文献</li>
+<li>注意引用格式，该引用就引用</li>
+</ul>
+<h2 id="各阶段ai工具推荐">各阶段AI工具推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#各阶段ai工具推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="开题阶段">开题阶段<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#开题阶段" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工具</th><th>用途</th><th>推荐指数</th></tr></thead><tbody><tr><td>Kimi</td><td>帮你梳理研究框架</td><td>⭐⭐⭐⭐</td></tr><tr><td>秘塔AI搜索</td><td>查找研究方向</td><td>⭐⭐⭐⭐</td></tr><tr><td>ChatGPT</td><td>头脑风暴</td><td>⭐⭐⭐⭐</td></tr><tr><td>通义千问</td><td>中文语境理解</td><td>⭐⭐⭐⭐</td></tr></tbody></table></div>
+<h3 id="文献阅读阶段">文献阅读阶段<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#文献阅读阶段" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工具</th><th>用途</th><th>推荐指数</th></tr></thead><tbody><tr><td>Kimi</td><td>长文档处理</td><td>⭐⭐⭐⭐⭐</td></tr><tr><td>通义千问</td><td>文献翻译</td><td>⭐⭐⭐⭐</td></tr><tr><td>ChatGPT</td><td>解释复杂概念</td><td>⭐⭐⭐⭐</td></tr><tr><td>豆包</td><td>快速总结</td><td>⭐⭐⭐</td></tr></tbody></table></div>
+<h3 id="写作润色阶段">写作润色阶段<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#写作润色阶段" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工具</th><th>用途</th><th>推荐指数</th></tr></thead><tbody><tr><td>ChatGPT (Plus)</td><td>润色质量最好</td><td>⭐⭐⭐⭐⭐</td></tr><tr><td>Claude</td><td>逻辑检查强</td><td>⭐⭐⭐⭐⭐</td></tr><tr><td>秘塔写作</td><td>中文润色</td><td>⭐⭐⭐⭐</td></tr><tr><td>火龙果写作</td><td>改写降重</td><td>⭐⭐⭐</td></tr></tbody></table></div>
+<h3 id="查重阶段">查重阶段<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#查重阶段" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工具</th><th>用途</th><th>推荐指数</th></tr></thead><tbody><tr><td>知网</td><td>学校指定</td><td>⭐⭐⭐⭐⭐</td></tr><tr><td>维普</td><td>初检用</td><td>⭐⭐⭐⭐</td></tr><tr><td>PaperPass</td><td>参考用</td><td>⭐⭐⭐</td></tr></tbody></table></div>
+<h2 id="踩坑大合集学姐的血泪教训">踩坑大合集（学姐的血泪教训）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#踩坑大合集学姐的血泪教训" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="坑一太相信ai给的文献">坑一：太相信AI给的文献<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#坑一太相信ai给的文献" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>AI经常会说”据某研究表明”、“某权威学者指出”…结果我真去查，根本没有这篇文献。</p>
+<p><strong>教训</strong>：AI给的参考文献，一定要自己去数据库验证！</p>
+<h3 id="坑二直接用ai写的文献综述">坑二：直接用AI写的文献综述<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#坑二直接用ai写的文献综述" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>AI写的文献综述看起来很专业，但很多是它自己”编”的，不是真正学术界的观点。</p>
+<p><strong>教训</strong>：文献综述一定要自己读原文，AI只能辅助整理！</p>
+<h3 id="坑三ai降重降得面目全非">坑三：AI降重降得面目全非<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#坑三ai降重降得面目全非" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>有一次我让AI降重，结果改完之后整个段落意思都变了，差点逻辑不通。</p>
+<p><strong>教训</strong>：降重后一定要通读，确保意思没变！</p>
+<h3 id="坑四引用格式全靠ai">坑四：引用格式全靠AI<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#坑四引用格式全靠ai" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>AI给的引用格式经常有错，比如作者名字顺序错了、页码错了…</p>
+<p><strong>教训</strong>：AI给的引用一定要去原文核对！</p>
+<h2 id="碎碎念">碎碎念<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#碎碎念" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>写到最后，学姐想说几句真心话。</p>
+<p>说实话，AI确实帮了我很多。没有AI，我可能要多熬好几个通宵。</p>
+<p>但AI真的不是万能的。它可以帮你提高效率，但不能替你思考；它可以帮你润色表达，但不能替你写内容；它可以帮你整理文献，但不能替你读文献。</p>
+<p><strong>论文写作的核心是你的思考、你的观点、你的研究。AI只是工具，别让它变成你的主人。</strong></p>
+<p>还有，关于学术不端这件事，真的不是开玩笑的。一旦被认定，不只是论文被撤，严重的话会影响毕业、影响档案。</p>
+<p><strong>用AI，悠着点。</strong></p>
+
+<hr/>
+<h2 id="继续阅读导航">继续阅读导航<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#继续阅读导航" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="上级目录">上级目录<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上级目录" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/0000_目录索引">全库目录索引</a></li>
+<li><a href="../../0001大一核心信息差/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/0000_目录索引">0001大一核心信息差 目录索引</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/0000_目录索引">10.冷门专业学AI 目录索引</a></li>
+</ul>
+<h3 id="同目录索引">同目录索引<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同目录索引" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/0000_目录索引" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/0000_目录索引">10.冷门专业学AI 目录索引</a></li>
+</ul>
+<h3 id="跨库关联">跨库关联<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#跨库关联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">科研：1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">科研：本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">科研：1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程">科研：1000「高价值」科研论文撰写与投稿流程</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验">科研：科研经验分享与人物访谈：本科生科研成功案例与经验</a></li>
+</ul>
+<h3 id="同主题推荐">同主题推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同主题推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程">1000「高价值」科研论文撰写与投稿流程</a></li>
+<li><a href="../../0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验">科研经验分享与人物访谈：本科生科研成功案例与经验</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试">AI在求职就业中的应用：从简历到面试</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI在编程学习中的应用：代码助手全攻略" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/AI在编程学习中的应用：代码助手全攻略" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/AI在编程学习中的应用：代码助手全攻略">AI在编程学习中的应用：代码助手全攻略</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/ai在学习之中的应用" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/ai在学习之中的应用" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/ai在学习之中的应用">ai在学习之中的应用</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI时代人类不可替代的元技能" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/AI时代人类不可替代的元技能" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/AI时代人类不可替代的元技能">AI时代人类不可替代的元技能</a></li>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI在英语学习中的应用：口语陪练+翻译" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/AI在英语学习中的应用：口语陪练+翻译" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/AI在英语学习中的应用：口语陪练+翻译">AI在英语学习中的应用：口语陪练+翻译</a></li>
+</ul>
+<h3 id="相关标签">相关标签<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关标签" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><code>大一核心信息差</code></li>
+<li><code>冷门专业学AI</code></li>
+<li><code>科研</code></li>
+</ul>
+<h3 id="下一步阅读">下一步阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#下一步阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试" data-graph-syntax="wikilink" data-graph-raw="0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试" class="internal alias" data-slug="0001大一核心信息差/10.冷门专业学AI/AI在求职就业中的应用：从简历到面试">下一篇：AI在求职就业中的应用：从简历到面试</a></li>
+</ul>
+</article></div><hr/><div class="page-footer" data-reading-slot="after-content"></div></main><aside class="right sidebar" aria-label="上下文工具"><div class="graph-dock-slot" data-shell-slot="graph-dock"><aside class="graph-dock" data-graph-surface="dock" data-graph-auto-mount="intersection-idle" data-graph-renderer-id="article-graph-canvas-v1" data-node-count="0" data-label-count="0" data-visual-edge-count="0" style="--graph-dock-min-height:160px;--graph-dock-height:180px;--graph-dock-max-height:52vh" aria-label="当前文章关系图谱"><div class="graph-dock-heading"><div class="graph-dock-heading-copy"><p class="graph-dock-kicker"><span aria-hidden="true"></span>文章关系导航</p><h2 id="graph-dock-title">当前文章关系</h2></div><div class="graph-dock-counts" aria-live="polite"><span class="graph-dock-count-chip"><strong data-graph-count="nodes">0</strong><small>节点</small></span><span class="graph-dock-count-chip"><strong data-graph-count="visual-edges">0</strong><small>关系</small></span></div></div><div class="graph-dock-toolbar" role="toolbar" aria-label="文章知识图谱工具栏"><a class="internal" data-graph-action="fullscreen" href="../../关系图谱总览"><span class="graph-dock-cta-label">打开全量图谱</span><span class="graph-dock-cta-arrow" aria-hidden="true">↗</span></a></div><div class="graph-dock-normal-host" data-graph-normal-host="true"><div class="graph-dock-viewport" data-graph-viewport="true" data-graph-renderer-id="article-graph-canvas-v1" aria-label="当前文章局部知识图谱"></div><button type="button" class="graph-dock-resize" data-graph-resize-handle="true" aria-label="调整图谱高度"></button></div><p class="graph-dock-status" data-graph-status="true" role="status" aria-live="polite">图谱将在进入视口或浏览器空闲时自动加载</p><details class="graph-accessibility"><summary>键盘浏览关联节点</summary><div class="graph-accessibility-content" aria-labelledby="graph-accessibility-title"><h2 id="graph-accessibility-title">文章关联节点导航</h2><p>可使用方向键、Home、End、Page Up 和 Page Down 浏览关联节点。</p><div data-graph-accessibility-list="true"></div></div></details></aside></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-92" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#ai在论文写作中的应用从开题到查重" data-for="ai在论文写作中的应用从开题到查重">AI在论文写作中的应用：从开题到查重</a></li><li class="depth-1"><a href="#先泼一盆冷水ai写论文最大的坑" data-for="先泼一盆冷水ai写论文最大的坑">先泼一盆冷水：AI写论文最大的坑</a></li><li class="depth-1"><a href="#正确的打开方式全流程ai辅助" data-for="正确的打开方式全流程ai辅助">正确的打开方式：全流程AI辅助</a></li><li class="depth-2"><a href="#第一阶段开题准备ai帮你找方向" data-for="第一阶段开题准备ai帮你找方向">第一阶段：开题准备（AI帮你找方向）</a></li><li class="depth-2"><a href="#第二阶段文献综述ai帮你整理但你要把关" data-for="第二阶段文献综述ai帮你整理但你要把关">第二阶段：文献综述（AI帮你整理，但你要把关）</a></li><li class="depth-2"><a href="#第三阶段论文撰写ai帮你润色不帮你写" data-for="第三阶段论文撰写ai帮你润色不帮你写">第三阶段：论文撰写（AI帮你润色，不帮你写）</a></li><li class="depth-2"><a href="#第四阶段格式规范ai帮你检查" data-for="第四阶段格式规范ai帮你检查">第四阶段：格式规范（AI帮你检查）</a></li><li class="depth-2"><a href="#第五阶段查重降重ai辅助但不推荐纯依赖" data-for="第五阶段查重降重ai辅助但不推荐纯依赖">第五阶段：查重降重（AI辅助，但不推荐纯依赖）</a></li><li class="depth-1"><a href="#各阶段ai工具推荐" data-for="各阶段ai工具推荐">各阶段AI工具推荐</a></li><li class="depth-2"><a href="#开题阶段" data-for="开题阶段">开题阶段</a></li><li class="depth-2"><a href="#文献阅读阶段" data-for="文献阅读阶段">文献阅读阶段</a></li><li class="depth-2"><a href="#写作润色阶段" data-for="写作润色阶段">写作润色阶段</a></li><li class="depth-2"><a href="#查重阶段" data-for="查重阶段">查重阶段</a></li><li class="depth-1"><a href="#踩坑大合集学姐的血泪教训" data-for="踩坑大合集学姐的血泪教训">踩坑大合集（学姐的血泪教训）</a></li><li class="depth-2"><a href="#坑一太相信ai给的文献" data-for="坑一太相信ai给的文献">坑一：太相信AI给的文献</a></li><li class="depth-2"><a href="#坑二直接用ai写的文献综述" data-for="坑二直接用ai写的文献综述">坑二：直接用AI写的文献综述</a></li><li class="depth-2"><a href="#坑三ai降重降得面目全非" data-for="坑三ai降重降得面目全非">坑三：AI降重降得面目全非</a></li><li class="depth-2"><a href="#坑四引用格式全靠ai" data-for="坑四引用格式全靠ai">坑四：引用格式全靠AI</a></li><li class="depth-1"><a href="#碎碎念" data-for="碎碎念">碎碎念</a></li><li class="depth-1"><a href="#继续阅读导航" data-for="继续阅读导航">继续阅读导航</a></li><li class="depth-2"><a href="#上级目录" data-for="上级目录">上级目录</a></li><li class="depth-2"><a href="#同目录索引" data-for="同目录索引">同目录索引</a></li><li class="depth-2"><a href="#跨库关联" data-for="跨库关联">跨库关联</a></li><li class="depth-2"><a href="#同主题推荐" data-for="同主题推荐">同主题推荐</a></li><li class="depth-2"><a href="#相关标签" data-for="相关标签">相关标签</a></li><li class="depth-2"><a href="#下一步阅读" data-for="下一步阅读">下一步阅读</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../../0001大一核心信息差/0000_0001大类总索引" class="internal">0001大一核心信息差 - 分类索引</a></li><li><a href="../../0001大一核心信息差/10.冷门专业学AI/0000_目录索引" class="internal">10.冷门专业学AI 目录索引</a></li><li><a href="../../0001大一核心信息差/10.冷门专业学AI/AI在编程学习中的应用：代码助手全攻略" class="internal">AI在编程学习中的应用：代码助手全攻略</a></li><li class="overflow-end"></li></ul></div></aside><footer class><p>引航者知识库 © 2026</p><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../postscript.js" type="module" data-persist="true"></script></html>

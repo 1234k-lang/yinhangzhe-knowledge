@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>案例175-数学与应用数学-字节跳动算法岗</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="引航者知识库"/><meta property="og:title" content="案例175-数学与应用数学-字节跳动算法岗"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="案例175-数学与应用数学-字节跳动算法岗"/><meta name="twitter:description" content="数学与应用数学-字节跳动算法岗 你们有没有发现，学数学的人转行做什么都行？ 我学的是数学与应用数学，毕业后去了字节跳动做算法工程师。年薪50万+，还解决了北京户口。 说实话，这条路走得不容易。但我想说的是：数学专业不是死路，只要找对方向，一样可以年薪50万+。 选专业那天 高考出分那天，我躺在床上，看着天花板发呆。 理科613分，比一本线高了110分。这个分数可以报很多不错的学校。 我妈拿着志愿填报指南，问我：“你想学什么？” 我想了想，说：“数学吧。” 我妈愣了一下：“数学？当老师？” “不一定。“我说，“数学是基础学科，学好了什么都能转。” 我妈不太理解，但她尊重我的选择。后来我才知道，她..."/><meta property="og:description" content="数学与应用数学-字节跳动算法岗 你们有没有发现，学数学的人转行做什么都行？ 我学的是数学与应用数学，毕业后去了字节跳动做算法工程师。年薪50万+，还解决了北京户口。 说实话，这条路走得不容易。但我想说的是：数学专业不是死路，只要找对方向，一样可以年薪50万+。 选专业那天 高考出分那天，我躺在床上，看着天花板发呆。 理科613分，比一本线高了110分。这个分数可以报很多不错的学校。 我妈拿着志愿填报指南，问我：“你想学什么？” 我想了想，说：“数学吧。” 我妈愣了一下：“数学？当老师？” “不一定。“我说，“数学是基础学科，学好了什么都能转。” 我妈不太理解，但她尊重我的选择。后来我才知道，她..."/><meta property="og:image:alt" content="数学与应用数学-字节跳动算法岗 你们有没有发现，学数学的人转行做什么都行？ 我学的是数学与应用数学，毕业后去了字节跳动做算法工程师。年薪50万+，还解决了北京户口。 说实话，这条路走得不容易。但我想说的是：数学专业不是死路，只要找对方向，一样可以年薪50万+。 选专业那天 高考出分那天，我躺在床上，看着天花板发呆。 理科613分，比一本线高了110分。这个分数可以报很多不错的学校。 我妈拿着志愿填报指南，问我：“你想学什么？” 我想了想，说：“数学吧。” 我妈愣了一下：“数学？当老师？” “不一定。“我说，“数学是基础学科，学好了什么都能转。” 我妈不太理解，但她尊重我的选择。后来我才知道，她..."/><meta property="og:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:url" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta name="twitter:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="1234k-lang.github.io/langjian-knowledge"/><meta property="og:url" content="https://1234k-lang.github.io/langjian-knowledge/1001上百大学四年的规划案例/案例175-数学与应用数学-字节跳动算法岗"/><meta property="twitter:url" content="https://1234k-lang.github.io/langjian-knowledge/1001上百大学四年的规划案例/案例175-数学与应用数学-字节跳动算法岗"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="数学与应用数学-字节跳动算法岗 你们有没有发现，学数学的人转行做什么都行？ 我学的是数学与应用数学，毕业后去了字节跳动做算法工程师。年薪50万+，还解决了北京户口。 说实话，这条路走得不容易。但我想说的是：数学专业不是死路，只要找对方向，一样可以年薪50万+。 选专业那天 高考出分那天，我躺在床上，看着天花板发呆。 理科613分，比一本线高了110分。这个分数可以报很多不错的学校。 我妈拿着志愿填报指南，问我：“你想学什么？” 我想了想，说：“数学吧。” 我妈愣了一下：“数学？当老师？” “不一定。“我说，“数学是基础学科，学好了什么都能转。” 我妈不太理解，但她尊重我的选择。后来我才知道，她..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+    let __quartzNavIndexPromise
+    let __quartzGraphIndexPromise
+    let __quartzSearchManifestPromise
+    let __quartzSearchLightIndexPromise
+    let __quartzSearchIndexPromise
+    const __quartzFetchJson = (path) => fetch(path).then(data => data.json())
+    const __quartzJoinIndexPath = (indexPath, chunkPath) => {
+      if (chunkPath.startsWith("/") || /^https?:\/\//.test(chunkPath)) return chunkPath
+      const splitAt = indexPath.lastIndexOf("/")
+      return `${splitAt >= 0 ? indexPath.slice(0, splitAt + 1) : ""}${chunkPath}`
+    }
+    window.__quartzGraphRuntimePath = "../static/graph.runtime.js"
+    const __quartzFetchSearchManifest = () => {
+      __quartzSearchManifestPromise ??= __quartzFetchJson("../static/searchIndex.json")
+      return __quartzSearchManifestPromise
+    }
+    const __quartzFetchSearchChunk = (chunk) => __quartzFetchJson(__quartzJoinIndexPath("../static/searchIndex.json", chunk))
+    const __quartzFetchSearchLightData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (manifest?.lightIndex) return __quartzFetchJson(__quartzJoinIndexPath("../static/searchIndex.json", manifest.lightIndex))
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      return __quartzFetchSearchChunk(manifest.chunks[0])
+    }
+    const __quartzFetchSearchData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      const chunks = await Promise.all(
+        manifest.chunks.map(chunk => __quartzFetchSearchChunk(chunk)),
+      )
+      return Object.assign({}, ...chunks)
+    }
+    const fetchNavData = {
+      then(onFulfilled, onRejected) {
+        __quartzNavIndexPromise ??= __quartzFetchJson("../static/navIndex.json")
+        return __quartzNavIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchGraphData = {
+      then(onFulfilled, onRejected) {
+        __quartzGraphIndexPromise ??= __quartzFetchJson("../static/graphIndex.json")
+        return __quartzGraphIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchIndexPromise ??= __quartzFetchSearchData()
+        return __quartzSearchIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchLightData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchLightIndexPromise ??= __quartzFetchSearchLightData()
+        return __quartzSearchLightIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchChunkData = (chunk) => __quartzFetchSearchChunk(chunk)
+  </script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://1234k-lang.github.io/langjian-knowledge/index.xml"/></head><body data-slug="1001上百大学四年的规划案例/案例175-数学与应用数学-字节跳动算法岗"><script>window.__quartzGraphV3BasePath = "/langjian-knowledge/static/graph-v3/";</script><div id="quartz-root" class="page" data-page-kind="article"><a class="skip-link" href="#quartz-main">跳到正文</a><div id="quartz-body"><aside class="left sidebar" aria-label="左侧导航"><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-1552"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>目录</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-1552" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></aside><main id="quartz-main" tabindex="-1" class="center" data-page-kind="article"><div class="page-header"><div data-reading-slot="site-header"><header><h2 class="page-title"><a href="..">引航者知识库</a></h2><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div></header></div><div class="popover-hint" data-reading-slot="document-header"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../1001上百大学四年的规划案例/">1001上百大学四年的规划案例</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>案例175 数学与应用数学 字节跳动算法岗</a></div></nav><h1 class="article-title">案例175-数学与应用数学-字节跳动算法岗</h1><p show-comma="true" class="content-meta"><time datetime="2026-05-19T09:31:34.194Z">2026年5月19日</time><span>26分钟阅读</span></p></div></div><div data-reading-slot="content"><article class="popover-hint"><h1 id="数学与应用数学-字节跳动算法岗">数学与应用数学-字节跳动算法岗<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#数学与应用数学-字节跳动算法岗" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>你们有没有发现，学数学的人转行做什么都行？</p>
+<p>我学的是数学与应用数学，毕业后去了字节跳动做算法工程师。年薪50万+，还解决了北京户口。</p>
+<p>说实话，这条路走得不容易。但我想说的是：<strong>数学专业不是死路，只要找对方向，一样可以年薪50万+。</strong></p>
+<h2 id="选专业那天">选专业那天<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#选专业那天" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>高考出分那天，我躺在床上，看着天花板发呆。</p>
+<p>理科613分，比一本线高了110分。这个分数可以报很多不错的学校。</p>
+<p>我妈拿着志愿填报指南，问我：“你想学什么？”</p>
+<p>我想了想，说：“数学吧。”</p>
+<p>我妈愣了一下：“数学？当老师？”</p>
+<p>“不一定。“我说，“数学是基础学科，学好了什么都能转。”</p>
+<p>我妈不太理解，但她尊重我的选择。后来我才知道，她查了很多资料，问了很多前辈，才支持我选数学。</p>
+<p>我被华东师范大学数学与应用数学专业录取了。</p>
+<p>华东师大的数学专业在全国排名前十五，在师范类院校里算是很强的。</p>
+<p>后来我才知道，选数学是我做过的最正确的决定之一。</p>
+<h2 id="高中的阴影">高中的阴影<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#高中的阴影" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>说实话，我高中的时候数学挺好的。</p>
+<p>高考数学143分，是我们班的第二名。每次考试140+，是我妈在亲戚面前的骄傲。</p>
+<p>所以选数学专业，我是有点自信在里面的。</p>
+<p>结果大一就被打脸了。</p>
+<h2 id="大学第一课数学分析的暴击">大学第一课：数学分析的暴击<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#大学第一课数学分析的暴击" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>开学第一周，我就被数学分析给整懵了。</p>
+<p>第一节课，老师在黑板上写了一行字：<strong>“ε-δ语言”</strong>。</p>
+<p>然后开始讲什么叫极限。</p>
+<p>“对于任意给定的ε>0，存在δ>0，使得当0&lt;|x-x0|&lt;δ时，有|f(x)-A|&lt;ε，则称A为f(x)当x趋近于x0时的极限。”</p>
+<p>我盯着黑板，大脑一片空白。</p>
+<p>这是什么意思？什么叫”任意给定的ε”？什么叫”存在δ”？</p>
+<p>高中数学从来没见过这种东西啊！</p>
+<p>下课后，我找老师问：“老师，这个ε-δ语言是什么意思？”</p>
+<p>老师笑了笑：“这个是严格化的极限定义，是现代数学的基础。你们慢慢理解，不着急。”</p>
+<p>我回去看了三遍教材，查了五个小时的资料，还是不太理解。</p>
+<p>后来我去网上找了MIT的公开课，看了三个版本的讲解，才终于理解了这个概念。</p>
+<p><strong>高中数学是技巧，大学数学是思维；高中数学是套路，大学数学是证明。完全不是一个世界。</strong></p>
+<p>我记得第一节数分课，老师在黑板上写了一个证明题，全班鸦雀无声。我盯着看了半小时，一个字都写不出来。</p>
+<p>那一刻我才意识到：<strong>大学数学跟高中数学是两回事。</strong></p>
+<h2 id="大一下学期的危机">大一下学期的危机<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#大一下学期的危机" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>大一下学期期末考试，我数分才62分，差点挂科。</p>
+<p>那段时间我很沮丧，开始怀疑自己：<strong>我是不是根本不适合学数学？</strong></p>
+<p>室友小王学得很轻松，每次考试都是90+。我问他怎么学的，他说：“就是跟着老师走啊，课后题做一遍就行了。”</p>
+<p>我也做了啊，为什么我还是60多分？</p>
+<p>后来我才明白，我的方法有问题。</p>
+<p>高中学习是”刷题模式”——做大量的题，熟能生巧。但大学数学不一样。大学数学需要”理解模式”——理解概念的内涵，理解定理的证明，理解知识的联系。</p>
+<p>光做题不理解，做再多也是白搭。</p>
+<p>那段时间我一度想转专业。我去找辅导员，说想转到计算机专业。</p>
+<p>辅导员问我：“你想清楚了吗？数学专业虽然难，但出路很广。计算机专业虽然热门，但竞争也很激烈。”</p>
+<p>我想了想，说：“我再考虑考虑。“</p>
+<h2 id="找到学习方法">找到学习方法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#找到学习方法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>大一下学期暑假，我没有回家，留在学校自习。</p>
+<p>我重新开始学数分。方法跟之前不一样了：</p>
+<p><strong>1. 概念理解</strong>
+每一章的概念，我都看了至少三个版本的讲解。除了教材，我还看了复旦的《数学分析》、MIT的公开课、以及网上各种博客。</p>
+<p><strong>2. 定理证明</strong>
+每个重要定理的证明，我都自己推导一遍。推到卡住的地方，就去查资料、问老师，直到完全理解为止。</p>
+<p><strong>3. 例题练习</strong>
+每学完一章，做20-30道例题。不求多，但求理解。做完一道题，要能说出这道题用了什么知识点，用了什么方法。</p>
+<p><strong>4. 学习小组</strong>
+我和班上几个同学每周聚一次讨论难题。每个人的思路不一样，讨论中能学到很多。</p>
+<p>这套方法坚持下来，效果很明显。</p>
+<p>大一下学期，我数分考了78分。大二上学期，考了85分。大二下学期，考了92分。</p>
+<p>我终于找到了学数学的感觉。</p>
+<h2 id="数学系的日常">数学系的日常<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#数学系的日常" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>数学系的课程很繁重。</p>
+<p>大二要学：数学分析III、线性代数、概率论、常微分方程、复变函数……</p>
+<p>大三要学：实变函数、泛函分析、数理统计、随机过程、拓扑学……</p>
+<p>每一门课都很难，但每一门课都很有用。</p>
+<p>实变函数让我理解了”Lebesgue积分”，比Riemann积分更一般化。</p>
+<p>泛函分析让我理解了”无限维空间”，这是现代数学的重要工具。</p>
+<p>随机过程让我理解了”随机现象”，这对以后做机器学习很有帮助。</p>
+<p>到大三，我的平均GPA达到了3.5，在班上排前20%。</p>
+<h2 id="发现新方向">发现新方向<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#发现新方向" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>大三的时候，我开始考虑就业问题。</p>
+<p>数学系的就业方向其实挺广的：</p>
+<ul>
+<li>金融：量化投资、风险管理、精算师……</li>
+<li>互联网：算法工程师、数据科学家、产品经理……</li>
+<li>教育：数学老师、培训师……</li>
+<li>其他：咨询、公务员……</li>
+</ul>
+<p>但我不想当老师，也不想做纯金融。</p>
+<p>后来我接触到<strong>机器学习和人工智能</strong>，发现这正是数学的应用方向。</p>
+<p>机器学习的本质是数学：</p>
+<ul>
+<li>线性回归、逻辑回归：用优化方法求解参数</li>
+<li>神经网络：用梯度下降法更新参数</li>
+<li>支持向量机：用凸优化理论分析性能</li>
+<li>主成分分析：用矩阵论做降维</li>
+</ul>
+<p><strong>数学是机器学习的理论基础。</strong></p>
+<p>我开始自学编程和机器学习。</p>
+<p>Python是自学的，跟着网课学了两周。然后开始学机器学习：吴恩达的课看了两遍，周志华的西瓜书看了三遍。</p>
+<h2 id="第一次做项目">第一次做项目<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第一次做项目" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>大三下学期，我开始做自己的项目。</p>
+<p><strong>第一个项目：房价预测模型</strong></p>
+<p>我用Python的sklearn库，实现了线性回归、决策树、随机森林等算法。</p>
+<p>数据集是Kaggle上的房价预测比赛，大概有2万条数据，包含房屋面积、房间数、地段等信息。</p>
+<p>预测的目标是房屋售价。</p>
+<p>这个项目让我理解了机器学习的基本流程：数据预处理、特征工程、模型选择、参数调优……</p>
+<p><strong>第二个项目：图像分类模型</strong></p>
+<p>我用PyTorch实现了一个CNN网络，在CIFAR-10数据集上训练。</p>
+<p>CIFAR-10有10个类别：飞机、汽车、鸟、猫、鹿、狗、青蛙、马、船、卡车。</p>
+<p>CNN的训练需要大量的算力。我的笔记本跑不动，就去学校的服务器上跑。</p>
+<p>训练了大概10个小时，最后准确率达到了85%以上。</p>
+<p>这个项目让我理解了深度学习的原理，也让我对计算机视觉产生了兴趣。</p>
+<p><strong>第三个项目：Kaggle比赛</strong></p>
+<p>我还参加了Kaggle的一个比赛：泰坦尼克号生存预测。</p>
+<p>这是一个入门级的比赛，预测泰坦尼克号上的乘客是否生还。</p>
+<p>我用了随机森林和梯度提升树两种方法，最后排名在前20%。</p>
+<p>虽然不是前10%，但也积累了实战经验。</p>
+<p><strong>这些项目，成为我找工作的核心竞争力。</strong></p>
+<h2 id="找工作的准备">找工作的准备<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#找工作的准备" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>大四上学期，我开始找工作。</p>
+<p>我关注的岗位是：<strong>算法工程师</strong>，也叫<strong>机器学习工程师</strong>。</p>
+<p>算法工程师的薪资很高，大厂能给到30-50万。但要求也很高：扎实的数学基础、熟练的编程能力、丰富的项目经验。</p>
+<p>我当时的项目经验还算丰富，但编程能力一般。</p>
+<p>我花了两周时间刷算法题。每天刷3-5道LeetCode题目，主要是数组、链表、树、动态规划等常见题型。</p>
+<p>刷了大概200道题之后，算法能力有了明显提升。</p>
+<p>然后开始准备面试。</p>
+<p>算法工程师的面试分为三部分：</p>
+<ol>
+<li>编程题（Algorithm）：考察算法和数据结构</li>
+<li>机器学习基础（ML Theory）：考察机器学习理论</li>
+<li>项目介绍（Project）：介绍自己做过的项目</li>
+</ol>
+<h2 id="字节跳动面试经历">字节跳动面试经历<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#字节跳动面试经历" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>字节跳动是我最想去的公司。</p>
+<p>字节跳动是互联网新贵，抖音、TikTok、今日头条都是它的产品。算法工程师的需求量很大，薪资也很高。</p>
+<p>字节跳动的面试流程是：<strong>笔试→技术面×3→HR面→offer</strong>。</p>
+<h3 id="笔试">笔试<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#笔试" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>字节的笔试是ACM赛制的算法题，难度不小。</p>
+<p>我提前刷了两个月的LeetCode，大概刷了400道题。</p>
+<p>笔试那天，一共三道题，我做出来了两道半。</p>
+<p>第一道是字符串处理的简单题，我很快就做出来了。</p>
+<p>第二道是动态规划的medium题，我想了二十分钟，做出来了。</p>
+<p>第三道是图的遍历难题，我只做了一半。</p>
+<p>后来我通过了笔试，进入了面试环节。</p>
+<h3 id="一面">一面<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#一面" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>一面的面试官是个年轻的小哥哥，看起来很和善。</p>
+<p>一面的内容是：算法题+基础知识。</p>
+<p>算法题是一道二叉树的题目：“二叉树的层序遍历”。</p>
+<p>我很快就写出来了。他看了之后点了点头，然后让我写一个变体：“二叉树的锯齿形层序遍历”。</p>
+<p>我又写出来了。</p>
+<p>然后他问了一些机器学习的基础知识：</p>
+<ul>
+<li>“什么是过拟合？怎么防止过拟合？”</li>
+<li>“什么是梯度消失？怎么解决？”</li>
+<li>“L1正则化和L2正则化的区别是什么？”</li>
+</ul>
+<p>我都回答得不错。</p>
+<p>面试结束后，他说：“不错，基础很扎实。等下一轮面试通知吧。“</p>
+<h3 id="二面">二面<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二面" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>二面的面试官看起来更资深一些，是组的Tech Lead。</p>
+<p>二面的内容是：系统设计+项目介绍。</p>
+<p>系统设计问的是”如何设计一个推荐系统”。</p>
+<p>这道题我之前准备过，从数据收集、特征工程、模型选择、在线服务等几个方面回答的。</p>
+<p>面试官听完，点了点头：“思路很清晰。但你对推荐系统的冷启动问题有了解吗？”</p>
+<p>我想了想，说：“冷启动是新用户或新物品没有历史数据的问题。解决方法有：基于内容的推荐、利用社交网络数据、探索与利用策略等。”</p>
+<p>他表示满意。</p>
+<p>然后我介绍了我的项目经历。他对图像分类项目很感兴趣，问了很多技术细节。</p>
+<p>面试结束后，他说：“很好，进入下一轮。“</p>
+<h3 id="三面">三面<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三面" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>三面是主管面，面试官是组的负责人。</p>
+<p>主管面问得比较宏观：</p>
+<ul>
+<li>“你的职业规划是什么？”</li>
+<li>“为什么选择字节跳动？”</li>
+<li>“你对AI的理解是什么？”</li>
+<li>“你觉得自己有什么优势？”</li>
+</ul>
+<p>我根据自己的经历，如实回答了。</p>
+<p>面试结束后，他说：“你很不错，等HR联系你。“</p>
+<h2 id="拿到offer">拿到offer<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#拿到offer" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>一周后，我收到了offer。</p>
+<p>薪资结构是这样的：</p>
+<ul>
+<li>底薪：月薪35000元（年薪42万）</li>
+<li>年终奖：通常2-4个月工资，按绩效发放</li>
+<li>股票：入职时授予一定数量的期权，分四年行权（第一年25%，后面每年25%）</li>
+<li>补贴：餐补、房补、交通补贴等，每月约2000元</li>
+</ul>
+<p>五险一金按实际工资缴纳，公积金12%。公司帮助解决北京户口。</p>
+<p>算下来一年到手大概50-60万。</p>
+<p>我还拿到了腾讯和阿里的offer，但综合考虑后选择了字节。</p>
+<p>选择字节的理由：</p>
+<ol>
+<li>字节的推荐算法很强，能学到很多东西</li>
+<li>字节的成长速度很快，机会多</li>
+<li>薪资待遇更好</li>
+</ol>
+<h2 id="入职体验">入职体验<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#入职体验" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>入职字节后，我被分到了抖音的推荐算法组。</p>
+<p>说实话，一开始有点不适应。</p>
+<p>学校的项目是小打小闹，公司的项目是大规模系统工程。</p>
+<p>一个推荐系统要处理几亿用户的数据，每天产生几十TB的日志。这跟我在学校里做的项目完全不是一个量级。</p>
+<p>第一次做code review的时候，我的代码被打回来三次。</p>
+<p>组长说我的变量命名不规范，注释不够详细，代码逻辑不够清晰。</p>
+<p>“在学校里，你写的代码只有你自己看。在公司里，你写的代码别人要看、维护、修改。要对代码质量负责。”</p>
+<p>这句话让我印象深刻。</p>
+<p>组里的导师是清华的博士，人很好，带着我熟悉业务。有不懂的问题可以随时问他。</p>
+<p>前三个月是新人培训期，主要学习公司的技术栈、业务逻辑、代码规范。</p>
+<p>我学会了：</p>
+<ul>
+<li>用Flink做实时数据处理</li>
+<li>用TensorFlow Serving做模型部署</li>
+<li>用A/B测试评估算法效果</li>
+<li>用Jira做项目管理</li>
+</ul>
+<p>现在我已经工作一年多了，技术能力提升了很多，也逐渐适应了互联网的工作节奏。</p>
+<h2 id="工作日常">工作日常<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#工作日常" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>算法工程师的工作，大概分为三类：</p>
+<p><strong>1. 算法研发</strong>
+根据业务需求，研发新的算法模型。比如改进推荐算法，提高用户点击率。</p>
+<p><strong>2. 模型优化</strong>
+对现有模型进行优化。比如调参、改进模型结构、提升模型效率。</p>
+<p><strong>3. 工程开发</strong>
+把算法模型落地成服务。需要写很多工程代码，跟纯算法研究不一样。</p>
+<p>我的一天大概是这样的：</p>
+<ul>
+<li>9:00：到公司，看昨天的数据指标</li>
+<li>10:00：组会，汇报工作进展</li>
+<li>11:00-12:00：开发工作</li>
+<li>12:00-13:30：午休</li>
+<li>13:30-18:00：开发工作</li>
+<li>18:00-19:00：吃饭</li>
+<li>19:00-21:00：加班（看情况）</li>
+</ul>
+<p>忙的时候加班到晚上十一点，闲的时候六点准时下班。</p>
+<p>平均下来，一周工作50-55个小时。</p>
+<h2 id="我的规划">我的规划<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#我的规划" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>1年规划</strong>：
+深入理解推荐系统的业务逻辑，成为组里的骨干力量。</p>
+<p><strong>3年规划</strong>：
+成为技术专家，有机会带新人，职级争取到3-1或更高。</p>
+<p>字节的职级体系是这样的：</p>
+<ul>
+<li>1-1：初级工程师</li>
+<li>1-2：工程师</li>
+<li>2-1：高级工程师</li>
+<li>2-2：资深工程师</li>
+<li>3-1：专家</li>
+<li>3-2：高级专家</li>
+</ul>
+<p>我目前是1-2，争取三年内升到2-1。</p>
+<p><strong>5年规划</strong>：
+考虑转管理，或者跳槽到其他大厂拓宽视野。</p>
+<p><strong>长期规划</strong>：
+如果有机会，想创业或者加入初创公司。</p>
+<h2 id="碎碎念">碎碎念<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#碎碎念" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>学数学不是没有出路，关键是要<strong>找到应用方向</strong>。</p>
+<p>纯数学确实难就业，但数学+计算机、数学+金融、数学+AI……这些都是黄金组合。</p>
+<p>我身边学数学的同学，去向各不相同：</p>
+<ul>
+<li>有的去了金融行业：量化研究员、风险管理师、精算师……</li>
+<li>有的去了互联网行业：算法工程师、数据分析师、产品经理……</li>
+<li>有的去了教育行业：数学老师、培训师……</li>
+<li>有的继续深造：保研、考研、出国读博……</li>
+</ul>
+<p>如果你也想从数学转行做AI，我的建议是：</p>
+<p><strong>1. 数学基础要扎实</strong></p>
+<p>这是你最大的优势，不要丢了。线性代数、概率论、统计学……这些是机器学习的数学基础。工作之后你会发现，数学好的人学新东西特别快。</p>
+<p><strong>2. 早点学编程</strong></p>
+<p>Python是首选，越早学会越好。建议大一大二就开始学，不要等到大三大四才着急。</p>
+<p><strong>3. 多做项目</strong></p>
+<p>项目经验比成绩重要，能写到简历上的项目才是真本事。建议参加Kaggle比赛、做开源项目、去公司实习。</p>
+<p><strong>4. 刷题准备面试</strong></p>
+<p>算法题是互联网大厂的标配，早准备早受益。建议刷300-500道LeetCode。</p>
+<p><strong>5. 找实习</strong></p>
+<p>实习经历很重要，大厂实习经历更是加分项。建议大三暑假就去大厂实习，表现好的话可以直接拿到return offer。</p>
+<p><strong>6. 保持好奇心</strong></p>
+<p>AI领域发展很快，新的模型、新的技术层出不穷。要保持学习的热情，跟上时代的步伐。</p>
+<p>最后，送数学系的同学一句话：<strong>数学是最强大的武器，关键看你用在什么地方。</strong></p>
+<p>我们学数学的人，不要妄自菲薄。我们的逻辑思维能力、抽象思维能力、解决问题的能力……这些都是宝贵的财富。</p>
+<p>只要找准方向，我们一样可以年薪50万+。</p>
+<p>加油！你们也可以的。</p>
+<hr/>
+<h2 id="关联阅读">关联阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#关联阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>大厂就业参考 <a href="../0003大四核心信息差/4.【直接就业】高价值信息差/" data-graph-syntax="wikilink" data-graph-raw="0003大四核心信息差/4.【直接就业】高价值信息差" class="internal alias" data-slug="0003大四核心信息差/4.【直接就业】高价值信息差/index">4.【直接就业】高价值信息差</a></li>
+<li>专业参考 <a href="../1002中国大学的专业规划/07理学类/数学类/数学类" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/07理学类/数学类/数学类.md" class="internal alias" data-slug="1002中国大学的专业规划/07理学类/数学类/数学类">数学类.md</a></li>
+<li>案例索引 <a href="../1001上百大学四年的规划案例/0000_1001案例总索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_1001案例总索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_1001案例总索引">0000_1001案例总索引</a></li>
+<li>知识库总索引 <a href="../" data-graph-syntax="wikilink" data-graph-raw="0000浪尖大学四年知识库_总索引" class="internal alias" data-slug="index">0000浪尖大学四年知识库_总索引</a></li>
+</ul>
+
+<hr/>
+<h2 id="继续阅读导航">继续阅读导航<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#继续阅读导航" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="上级目录">上级目录<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上级目录" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">全库目录索引</a></li>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">1001上百大学四年的规划案例 目录索引</a></li>
+</ul>
+<h3 id="同目录索引">同目录索引<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同目录索引" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/0000_目录索引" class="internal alias" data-slug="1001上百大学四年的规划案例/0000_目录索引">1001上百大学四年的规划案例 目录索引</a></li>
+</ul>
+<h3 id="跨库关联">跨库关联<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#跨库关联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1002中国大学的专业规划/07理学类/数学类/数学与应用数学" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/07理学类/数学类/数学与应用数学" class="internal alias" data-slug="1002中国大学的专业规划/07理学类/数学类/数学与应用数学">专业规划：数学与应用数学：数学与应用数学</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">竞赛：0000竞赛高价值信息差</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">竞赛：1000「高价值」竞赛信息获取全面指南</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧">竞赛：1000「高价值」竞赛成果转化与简历文书撰写技巧</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南">竞赛：1000「高价值」竞赛团队组建与分工协作指南</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习">竞赛：竞赛经验分享与人物访谈：向成功者学习</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">科研：1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">科研：本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">科研：1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程">科研：1000「高价值」科研论文撰写与投稿流程</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验">科研：科研经验分享与人物访谈：本科生科研成功案例与经验</a></li>
+<li><a href="../0003大四核心信息差/2.【实习】高价值信息差/实习经验分享与人物访谈" data-graph-syntax="wikilink" data-graph-raw="0003大四核心信息差/2.【实习】高价值信息差/实习经验分享与人物访谈" class="internal alias" data-slug="0003大四核心信息差/2.【实习】高价值信息差/实习经验分享与人物访谈">实习：实习经验分享与人物访谈</a></li>
+</ul>
+<h3 id="同主题推荐">同主题推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同主题推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1002中国大学的专业规划/07理学类/数学类/数学与应用数学" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/07理学类/数学类/数学与应用数学" class="internal alias" data-slug="1002中国大学的专业规划/07理学类/数学类/数学与应用数学">数学与应用数学</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">0000竞赛高价值信息差</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">1000「高价值」竞赛信息获取全面指南</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧">1000「高价值」竞赛成果转化与简历文书撰写技巧</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南">1000「高价值」竞赛团队组建与分工协作指南</a></li>
+<li><a href="../0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习">竞赛经验分享与人物访谈：向成功者学习</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+<li><a href="../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程">1000「高价值」科研论文撰写与投稿流程</a></li>
+</ul>
+<h3 id="相关标签">相关标签<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关标签" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><code>上百大学四年的规划案例</code></li>
+<li><code>竞赛</code></li>
+<li><code>科研</code></li>
+<li><code>实习</code></li>
+<li><code>就业</code></li>
+<li><code>考研</code></li>
+<li><code>保研</code></li>
+<li><code>留学</code></li>
+<li><code>考公考编</code></li>
+<li><code>创业</code></li>
+<li><code>数学与应用数学案例</code></li>
+</ul>
+<h3 id="下一步阅读">下一步阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#下一步阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../1001上百大学四年的规划案例/案例176-电子商务-淘宝创业" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例176-电子商务-淘宝创业" class="internal alias" data-slug="1001上百大学四年的规划案例/案例176-电子商务-淘宝创业">下一篇：案例176-电子商务-淘宝创业</a></li>
+</ul>
+</article></div><hr/><div class="page-footer" data-reading-slot="after-content"></div></main><aside class="right sidebar" aria-label="上下文工具"><div class="graph-dock-slot" data-shell-slot="graph-dock"><aside class="graph-dock" data-graph-surface="dock" data-graph-auto-mount="intersection-idle" data-graph-renderer-id="article-graph-canvas-v1" data-node-count="0" data-label-count="0" data-visual-edge-count="0" style="--graph-dock-min-height:160px;--graph-dock-height:180px;--graph-dock-max-height:52vh" aria-label="当前文章关系图谱"><div class="graph-dock-heading"><div class="graph-dock-heading-copy"><p class="graph-dock-kicker"><span aria-hidden="true"></span>文章关系导航</p><h2 id="graph-dock-title">当前文章关系</h2></div><div class="graph-dock-counts" aria-live="polite"><span class="graph-dock-count-chip"><strong data-graph-count="nodes">0</strong><small>节点</small></span><span class="graph-dock-count-chip"><strong data-graph-count="visual-edges">0</strong><small>关系</small></span></div></div><div class="graph-dock-toolbar" role="toolbar" aria-label="文章知识图谱工具栏"><a class="internal" data-graph-action="fullscreen" href="../关系图谱总览"><span class="graph-dock-cta-label">打开全量图谱</span><span class="graph-dock-cta-arrow" aria-hidden="true">↗</span></a></div><div class="graph-dock-normal-host" data-graph-normal-host="true"><div class="graph-dock-viewport" data-graph-viewport="true" data-graph-renderer-id="article-graph-canvas-v1" aria-label="当前文章局部知识图谱"></div><button type="button" class="graph-dock-resize" data-graph-resize-handle="true" aria-label="调整图谱高度"></button></div><p class="graph-dock-status" data-graph-status="true" role="status" aria-live="polite">图谱将在进入视口或浏览器空闲时自动加载</p><details class="graph-accessibility"><summary>键盘浏览关联节点</summary><div class="graph-accessibility-content" aria-labelledby="graph-accessibility-title"><h2 id="graph-accessibility-title">文章关联节点导航</h2><p>可使用方向键、Home、End、Page Up 和 Page Down 浏览关联节点。</p><div data-graph-accessibility-list="true"></div></div></details></aside></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1143" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#数学与应用数学-字节跳动算法岗" data-for="数学与应用数学-字节跳动算法岗">数学与应用数学-字节跳动算法岗</a></li><li class="depth-1"><a href="#选专业那天" data-for="选专业那天">选专业那天</a></li><li class="depth-1"><a href="#高中的阴影" data-for="高中的阴影">高中的阴影</a></li><li class="depth-1"><a href="#大学第一课数学分析的暴击" data-for="大学第一课数学分析的暴击">大学第一课：数学分析的暴击</a></li><li class="depth-1"><a href="#大一下学期的危机" data-for="大一下学期的危机">大一下学期的危机</a></li><li class="depth-1"><a href="#找到学习方法" data-for="找到学习方法">找到学习方法</a></li><li class="depth-1"><a href="#数学系的日常" data-for="数学系的日常">数学系的日常</a></li><li class="depth-1"><a href="#发现新方向" data-for="发现新方向">发现新方向</a></li><li class="depth-1"><a href="#第一次做项目" data-for="第一次做项目">第一次做项目</a></li><li class="depth-1"><a href="#找工作的准备" data-for="找工作的准备">找工作的准备</a></li><li class="depth-1"><a href="#字节跳动面试经历" data-for="字节跳动面试经历">字节跳动面试经历</a></li><li class="depth-2"><a href="#笔试" data-for="笔试">笔试</a></li><li class="depth-2"><a href="#一面" data-for="一面">一面</a></li><li class="depth-2"><a href="#二面" data-for="二面">二面</a></li><li class="depth-2"><a href="#三面" data-for="三面">三面</a></li><li class="depth-1"><a href="#拿到offer" data-for="拿到offer">拿到offer</a></li><li class="depth-1"><a href="#入职体验" data-for="入职体验">入职体验</a></li><li class="depth-1"><a href="#工作日常" data-for="工作日常">工作日常</a></li><li class="depth-1"><a href="#我的规划" data-for="我的规划">我的规划</a></li><li class="depth-1"><a href="#碎碎念" data-for="碎碎念">碎碎念</a></li><li class="depth-1"><a href="#关联阅读" data-for="关联阅读">关联阅读</a></li><li class="depth-1"><a href="#继续阅读导航" data-for="继续阅读导航">继续阅读导航</a></li><li class="depth-2"><a href="#上级目录" data-for="上级目录">上级目录</a></li><li class="depth-2"><a href="#同目录索引" data-for="同目录索引">同目录索引</a></li><li class="depth-2"><a href="#跨库关联" data-for="跨库关联">跨库关联</a></li><li class="depth-2"><a href="#同主题推荐" data-for="同主题推荐">同主题推荐</a></li><li class="depth-2"><a href="#相关标签" data-for="相关标签">相关标签</a></li><li class="depth-2"><a href="#下一步阅读" data-for="下一步阅读">下一步阅读</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../1001上百大学四年的规划案例/0000_1001案例总索引" class="internal">1001大学四年的规划案例 - 分类索引</a></li><li><a href="../1001上百大学四年的规划案例/0000_目录索引" class="internal">1001上百大学四年的规划案例 目录索引</a></li><li><a href="../1001上百大学四年的规划案例/案例174-高职动漫制作-短视频剪辑" class="internal">案例174-高职动漫制作-短视频剪辑</a></li><li><a href="../1002中国大学的专业规划/07理学类/数学类/数学与应用数学" class="internal">数学与应用数学</a></li><li class="overflow-end"></li></ul></div></aside><footer class><p>引航者知识库 © 2026</p><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

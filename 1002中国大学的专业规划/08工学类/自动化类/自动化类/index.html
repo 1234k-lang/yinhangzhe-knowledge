@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>自动化类</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="引航者知识库"/><meta property="og:title" content="自动化类"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="自动化类"/><meta name="twitter:description" content="自动化类:工科万金油，智能时代的”控制中枢” 自动化是工科万金油，智能时代的”控制中枢” 专业定位 这个专业到底研究什么 自动化类是个大类，本科阶段主要包含自动化、轨道交通信号与控制、机器人工程、工业智能、智能装备与系统等专业。说白了，就是研究怎么让机器”自己动起来”——不需要人一直盯着，能自己感知环境、自己做决策、自己执行动作。 核心围绕三条线：感知（传感器、信号采集）、决策（控制算法、逻辑判断）、执行（电机驱动、执行机构）。不管你做的是工业流水线上的PLC控制，还是工厂里的移动机器人，还是智能驾驶的决策系统，原理都是这三条线。 国家政策定位 2025年，工信部等八部门联合印发《“十四五”智..."/><meta property="og:description" content="自动化类:工科万金油，智能时代的”控制中枢” 自动化是工科万金油，智能时代的”控制中枢” 专业定位 这个专业到底研究什么 自动化类是个大类，本科阶段主要包含自动化、轨道交通信号与控制、机器人工程、工业智能、智能装备与系统等专业。说白了，就是研究怎么让机器”自己动起来”——不需要人一直盯着，能自己感知环境、自己做决策、自己执行动作。 核心围绕三条线：感知（传感器、信号采集）、决策（控制算法、逻辑判断）、执行（电机驱动、执行机构）。不管你做的是工业流水线上的PLC控制，还是工厂里的移动机器人，还是智能驾驶的决策系统，原理都是这三条线。 国家政策定位 2025年，工信部等八部门联合印发《“十四五”智..."/><meta property="og:image:alt" content="自动化类:工科万金油，智能时代的”控制中枢” 自动化是工科万金油，智能时代的”控制中枢” 专业定位 这个专业到底研究什么 自动化类是个大类，本科阶段主要包含自动化、轨道交通信号与控制、机器人工程、工业智能、智能装备与系统等专业。说白了，就是研究怎么让机器”自己动起来”——不需要人一直盯着，能自己感知环境、自己做决策、自己执行动作。 核心围绕三条线：感知（传感器、信号采集）、决策（控制算法、逻辑判断）、执行（电机驱动、执行机构）。不管你做的是工业流水线上的PLC控制，还是工厂里的移动机器人，还是智能驾驶的决策系统，原理都是这三条线。 国家政策定位 2025年，工信部等八部门联合印发《“十四五”智..."/><meta property="og:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:url" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta name="twitter:image" content="https://1234k-lang.github.io/langjian-knowledge/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="1234k-lang.github.io/langjian-knowledge"/><meta property="og:url" content="https://1234k-lang.github.io/langjian-knowledge/1002中国大学的专业规划/08工学类/自动化类/自动化类"/><meta property="twitter:url" content="https://1234k-lang.github.io/langjian-knowledge/1002中国大学的专业规划/08工学类/自动化类/自动化类"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="自动化类:工科万金油，智能时代的”控制中枢” 自动化是工科万金油，智能时代的”控制中枢” 专业定位 这个专业到底研究什么 自动化类是个大类，本科阶段主要包含自动化、轨道交通信号与控制、机器人工程、工业智能、智能装备与系统等专业。说白了，就是研究怎么让机器”自己动起来”——不需要人一直盯着，能自己感知环境、自己做决策、自己执行动作。 核心围绕三条线：感知（传感器、信号采集）、决策（控制算法、逻辑判断）、执行（电机驱动、执行机构）。不管你做的是工业流水线上的PLC控制，还是工厂里的移动机器人，还是智能驾驶的决策系统，原理都是这三条线。 国家政策定位 2025年，工信部等八部门联合印发《“十四五”智..."/><meta name="generator" content="Quartz"/><link href="../../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+    let __quartzNavIndexPromise
+    let __quartzGraphIndexPromise
+    let __quartzSearchManifestPromise
+    let __quartzSearchLightIndexPromise
+    let __quartzSearchIndexPromise
+    const __quartzFetchJson = (path) => fetch(path).then(data => data.json())
+    const __quartzJoinIndexPath = (indexPath, chunkPath) => {
+      if (chunkPath.startsWith("/") || /^https?:\/\//.test(chunkPath)) return chunkPath
+      const splitAt = indexPath.lastIndexOf("/")
+      return `${splitAt >= 0 ? indexPath.slice(0, splitAt + 1) : ""}${chunkPath}`
+    }
+    window.__quartzGraphRuntimePath = "../../../static/graph.runtime.js"
+    const __quartzFetchSearchManifest = () => {
+      __quartzSearchManifestPromise ??= __quartzFetchJson("../../../static/searchIndex.json")
+      return __quartzSearchManifestPromise
+    }
+    const __quartzFetchSearchChunk = (chunk) => __quartzFetchJson(__quartzJoinIndexPath("../../../static/searchIndex.json", chunk))
+    const __quartzFetchSearchLightData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (manifest?.lightIndex) return __quartzFetchJson(__quartzJoinIndexPath("../../../static/searchIndex.json", manifest.lightIndex))
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      return __quartzFetchSearchChunk(manifest.chunks[0])
+    }
+    const __quartzFetchSearchData = async () => {
+      const manifest = await __quartzFetchSearchManifest()
+      if (!Array.isArray(manifest?.chunks)) return manifest
+      const chunks = await Promise.all(
+        manifest.chunks.map(chunk => __quartzFetchSearchChunk(chunk)),
+      )
+      return Object.assign({}, ...chunks)
+    }
+    const fetchNavData = {
+      then(onFulfilled, onRejected) {
+        __quartzNavIndexPromise ??= __quartzFetchJson("../../../static/navIndex.json")
+        return __quartzNavIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchGraphData = {
+      then(onFulfilled, onRejected) {
+        __quartzGraphIndexPromise ??= __quartzFetchJson("../../../static/graphIndex.json")
+        return __quartzGraphIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchIndexPromise ??= __quartzFetchSearchData()
+        return __quartzSearchIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchLightData = {
+      then(onFulfilled, onRejected) {
+        __quartzSearchLightIndexPromise ??= __quartzFetchSearchLightData()
+        return __quartzSearchLightIndexPromise.then(onFulfilled, onRejected)
+      },
+    }
+    const fetchSearchChunkData = (chunk) => __quartzFetchSearchChunk(chunk)
+  </script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://1234k-lang.github.io/langjian-knowledge/index.xml"/></head><body data-slug="1002中国大学的专业规划/08工学类/自动化类/自动化类"><script>window.__quartzGraphV3BasePath = "/langjian-knowledge/static/graph-v3/";</script><div id="quartz-root" class="page" data-page-kind="article"><a class="skip-link" href="#quartz-main">跳到正文</a><div id="quartz-body"><aside class="left sidebar" aria-label="左侧导航"><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-2283"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>目录</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-2283" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></aside><main id="quartz-main" tabindex="-1" class="center" data-page-kind="article"><div class="page-header"><div data-reading-slot="site-header"><header><h2 class="page-title"><a href="../../..">引航者知识库</a></h2><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div></header></div><div class="popover-hint" data-reading-slot="document-header"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1002中国大学的专业规划/">1002中国大学的专业规划</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1002中国大学的专业规划/08工学类/">08工学类</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1002中国大学的专业规划/08工学类/自动化类/">自动化类</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>自动化类</a></div></nav><h1 class="article-title">自动化类</h1><p show-comma="true" class="content-meta"><time datetime="2026-07-31T16:52:38.070Z">2026年8月01日</time><span>26分钟阅读</span></p></div></div><div data-reading-slot="content"><article class="popover-hint"><h1 id="自动化类工科万金油智能时代的控制中枢">自动化类:工科万金油，智能时代的”控制中枢”<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#自动化类工科万金油智能时代的控制中枢" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>自动化是工科万金油，智能时代的”控制中枢”</p>
+<hr/>
+<h2 id="专业定位">专业定位<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#专业定位" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h2 id="这个专业到底研究什么">这个专业到底研究什么<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#这个专业到底研究什么" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>自动化类是个大类，本科阶段主要包含自动化、轨道交通信号与控制、机器人工程、工业智能、智能装备与系统等专业。说白了，就是研究怎么让机器”自己动起来”——不需要人一直盯着，能自己感知环境、自己做决策、自己执行动作。</p>
+<p>核心围绕三条线：<strong>感知</strong>（传感器、信号采集）、<strong>决策</strong>（控制算法、逻辑判断）、<strong>执行</strong>（电机驱动、执行机构）。不管你做的是工业流水线上的PLC控制，还是工厂里的移动机器人，还是智能驾驶的决策系统，原理都是这三条线。</p>
+<h3 id="国家政策定位">国家政策定位<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#国家政策定位" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>2025年，工信部等八部门联合印发《“十四五”智能制造发展规划》中期评估报告，明确提出要加快智能制造示范工厂建设，到2027年建成2000个以上省级智能工厂。</p>
+<p>2026年，“新质生产力”成为政策热词，工业自动化、机器人、新能源装备被列为重点发展方向。人形机器人赛道更是火爆，上海、北京、深圳等地都在砸钱布局，优必选、小米、宇树科技等企业都在招人。</p>
+<p>教育部也在推进自动化类专业的改革，鼓励增设机器人工程、工业智能等新方向，强化人工智能与传统自动化的融合。</p>
+<h3 id="二级方向有哪些">二级方向有哪些<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二级方向有哪些" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>工业自动化方向</strong>：PLC控制、工控系统、工业网络、MES/ERP系统集成。这个方向偏传统但需求稳定，工厂、车间、设备商都需要。</p>
+<p><strong>过程控制方向</strong>：连续过程控制（化工、食品、制药等流程工业）、 DCS系统、先进控制策略。这个方向偏化工、冶金等流程工业。</p>
+<p><strong>运动控制方向</strong>：电机拖动、伺服控制、运动控制器、机器人控制。这个方向偏精密制造、半导体设备、医疗设备。</p>
+<p><strong>智能系统方向</strong>：机器视觉、深度学习控制、强化学习控制、无人系统。这个方向是风口，跟AI结合紧密。</p>
+<p><strong>轨道交通方向</strong>：铁路信号、城市轨道交通控制、列车运行控制系统。这个方向偏铁路系统，工作稳定。</p>
+<h3 id="行业规模和市场需求">行业规模和市场需求<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行业规模和市场需求" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>根据中国工控网数据，2025年我国工业自动化市场规模突破4000亿元，同比增长约12%。工业机器人销量连续多年全球第一，2025年销量预计超过30万台。</p>
+<p>薪资方面，自动化工程师应届生月薪普遍在8K-15K（2025-2026年数据），有经验后可达15K-30K。工业软件、机器人方向薪资更高，大厂算法岗可达30K-50K。但整体不如互联网，不过稳定性强很多。</p>
+<hr/>
+<h2 id="适合人群">适合人群<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#适合人群" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h2 id="适合的人">适合的人<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#适合的人" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>第一类：动手能力强的人。</strong> 自动化实验课特别多，焊电路、调电机、接PLC、写程序——得愿意动手、敢于动手。认识一个学长，大二就在宿舍焊了一块PLC开发板，后来去西门子做PLC开发了。</p>
+<p><strong>对”让机器干活”感兴趣的人</strong>：不管是无人机、机器人、自动化生产线，只要是你能让它动起来、让它智能起来就兴奋的人，这个专业会让你很开心。</p>
+<p><strong>想进制造业的人</strong>：如果你对工业4.0、智能制造、新能源装备这些赛道有兴趣，自动化是科班出身。</p>
+<p><strong>希望工作稳定的人</strong>：自动化对口的工作主要是工厂、央企、研究所，工作相对稳定，不会有互联网那种大起大落。</p>
+<h2 id="不适合的人">不适合的人<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#不适合的人" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>只想赚大钱的人</strong>：自动化的薪资天花板不如计算机。如果你目标是年入50万+，这行比较难。当然，做到顶尖（如机器人算法、大厂AI控制）也不是不行，但需要付出更多。</p>
+<p><strong>对工厂环境排斥的人</strong>：很多自动化岗位要去车间、工厂调试设备，环境可能不如写字楼好。娇气的人可能受不了。</p>
+<p><strong>对编程完全没兴趣的人</strong>：自动化现在对编程要求越来越高，Python、C、C++、PLC梯形图都得会。你要是完全不想写代码，只能做最基础的接线工。</p>
+<p><strong>急功近利的人</strong>：这行需要积累，刚毕业工资一般，但熬几年会有成长。想一毕业就拿高薪的不建议来。</p>
+<hr/>
+<h2 id="四年路线图">四年路线图<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#四年路线图" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>大一：</strong> 工科基础，别偏科</p>
+<p><strong>主要课程</strong>：高等数学、线性代数、概率论、大学物理、C语言程序设计、工程制图。</p>
+<p>大一的基础课很重要，但也是最容易被忽视的。高数线代是后面控制理论的基础，物理是理解电机拖动的底层原理，C语言是写控制程序的工具。</p>
+<p><strong>关键任务</strong>：</p>
+<ul>
+<li>把高数和线代学扎实，尤其是微积分和矩阵运算</li>
+<li>学好C语言，能独立写小程序</li>
+<li>可以玩一玩Arduino或单片机，感受嵌入式开发</li>
+<li>了解自动化专业是干什么的，看看相关科普视频</li>
+</ul>
+<p><strong>常见坑</strong>：</p>
+<ul>
+<li>觉得大一是公共课不重要，结果大二课程听不懂。</li>
+<li>对专业没概念，不知道自己喜欢软件还是硬件、喜欢理论还是实践。</li>
+<li>疯狂参加社团活动，忽视了学习。</li>
+</ul>
+<p><strong>大二：</strong> 专业基础，打基本功</p>
+<p><strong>主要课程</strong>：电路原理、模拟电子技术、数字电子技术、自动控制原理、信号与系统、微机原理与接口技术。</p>
+<p>大二开始上专业课，最核心的是自动控制原理，这是整个自动化的理论基础。模电数电也是基本功，后面的电机拖动、电力电子都靠它们。</p>
+<p><strong>关键任务</strong>：</p>
+<ul>
+<li>自动控制原理必须学透，这是后续所有控制方向的基础</li>
+<li>模电数电要掌握，不能挂科</li>
+<li>开始接触PLC，做一些简单的逻辑控制实验</li>
+<li>参加智能车比赛、机器人比赛等学科竞赛</li>
+</ul>
+<p><strong>常见坑</strong>：</p>
+<ul>
+<li>控制理论太抽象，只背公式不理解。PID控制、稳定性分析、根轨迹这些概念要理解本质。</li>
+<li>光看书不动手。自动化的实验课要认真做，不只是”混学分”。</li>
+<li>竞赛参加太多，精力分散。</li>
+</ul>
+<p><strong>大三：</strong> 选方向，冲刺期</p>
+<p><strong>主要课程</strong>：电机拖动与变频技术、电力电子技术、过程控制、运动控制、PLC高级应用、计算机控制技术、人工智能导论（选修）。</p>
+<p>大三是最关键的分化期，你要确定自己的方向并深入钻研。这个选择会影响你毕业后的就业或深造。</p>
+<p><strong>关键任务</strong>：</p>
+<ul>
+<li>确定方向（工控/过程控制/运动控制/AI控制等），选修相应课程</li>
+<li>学PLC或运动控制器，做完整的控制系统项目</li>
+<li>找暑期实习，有条件去大公司实习（西门子、ABB、汇川等）</li>
+<li>准备保研/考研/秋招</li>
+</ul>
+<p><strong>常见坑</strong>：</p>
+<ul>
+<li>方向选得太杂，什么都学一点但不精。</li>
+<li>忽视编程能力。不管哪个方向，编程都是必备技能。</li>
+<li>实习目标太高，只投大公司。中型企业反而更能锻炼人。</li>
+</ul>
+<p><strong>大四：</strong> 收获与过渡</p>
+<p><strong>主要课程</strong>：毕业设计、专业选修课。</p>
+<p>大四主要是毕设和收尾，如果之前没找到理想的工作，春招还有机会。</p>
+<p><strong>关键任务</strong>：</p>
+<ul>
+<li>认真做毕业设计，选跟就业方向相关的题目</li>
+<li>秋招全力冲刺，拿offer</li>
+<li>如果想读研，大四上学期就要开始准备考研或申请</li>
+<li>补齐短板</li>
+</ul>
+<p><strong>常见坑</strong>：</p>
+<ul>
+<li>毕设敷衍了事。</li>
+<li>拿到offer后彻底躺平。</li>
+<li>错过秋招时间节点。</li>
+</ul>
+<hr/>
+<h2 id="核心课程">核心课程<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#核心课程" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="自动控制原理">自动控制原理<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#自动控制原理" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>自动化专业的灵魂课程，讲控制系统的分析和设计方法——时域分析、根轨迹法、频域分析、PID控制等。</p>
+<p>学习方法：这是一门理论课，但光看公式没用。要结合MATLAB/Simulink做仿真，把控制器的设计过程跑一遍才能理解。PID调参最好有实物体验，PLC或者Arduino都可以。</p>
+<h3 id="电机拖动与变频技术">电机拖动与变频技术<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电机拖动与变频技术" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>讲电动机的工作原理、拖动系统和变频调速方法。</p>
+<p>学习方法：配合实验课，多看电机的铭牌参数，理解转速、转矩、功率之间的关系。变频器的使用是实用技能，建议动手操作。</p>
+<h3 id="电力电子技术">电力电子技术<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电力电子技术" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>讲电能转换技术——整流、逆变、斩波、调压等。</p>
+<p>学习方法：内容抽象，建议用仿真软件（MATLAB/Simulink或PSpice）做电路仿真，理解各个拓扑的工作原理。</p>
+<h3 id="plc原理及应用">PLC原理及应用<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#plc原理及应用" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>讲可编程逻辑控制器的工作原理和编程应用。</p>
+<p>学习方法：PLC是工业自动化的”吃饭家伙”，必须熟练掌握。推荐学习西门子S7-1200/1500或三菱FX/Q系列，用仿真软件或真实PLC做实验。</p>
+<h3 id="过程控制运动控制">过程控制/运动控制<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#过程控制运动控制" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>根据方向选择，过程控制讲连续过程的控制策略，运动控制讲伺服电机和运动轨迹的控制。</p>
+<p>学习方法：过程控制偏化工、冶金等流程工业；运动控制偏数控机床、机器人、包装机械等。选择自己感兴趣的方向深入学习。</p>
+<h3 id="计算机控制技术">计算机控制技术<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#计算机控制技术" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>讲计算机控制系统的设计——采样、量化、数字控制器实现、通信总线等。</p>
+<p>学习方法：结合单片机或嵌入式开发板做实验，理解数字控制和模拟控制的区别。</p>
+<hr/>
+<h2 id="能力栈">能力栈<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#能力栈" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="plc编程能力">PLC编程能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#plc编程能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>这是工业自动化的”吃饭家伙”，必须熟练。西门子、三菱、欧姆龙至少要会一个。</p>
+<p>怎么培养：买一个PLC或用仿真软件，从点灯开始，逐步做逻辑控制、顺序控制、PID控制。</p>
+<p>有什么用：工厂、车间、设备商都需要，找工作很实用。</p>
+<h3 id="运动控制能力">运动控制能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#运动控制能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>伺服电机控制、运动轨迹规划、机器人运动学……这是做机器人、数控机床的基础。</p>
+<p>怎么培养：学习运动控制器的使用（固高、雷赛等），理解PID参数调节方法，有条件可以做一个小项目（如写字机器人、雕刻机等）。</p>
+<p>有什么用：做机器人、精密制造、医疗设备的必备技能。</p>
+<h3 id="编程能力">编程能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#编程能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>C/C++、Python是基础，PLC梯形图、结构化文本也得会。</p>
+<p>怎么培养：多写代码，做项目。可以从单片机开始，逐步学嵌入式Linux。</p>
+<p>有什么用：几乎所有岗位都需要，是基础能力。</p>
+<h3 id="机器视觉能力">机器视觉能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#机器视觉能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>工业视觉检测、缺陷识别、定位引导……视觉是自动化的重要感知手段。</p>
+<p>怎么培养：学习OpenCV、Halcon或VisionPro，用Python或C++实现图像处理算法。</p>
+<p>有什么用：智能制造、机器人应用的标配技能。</p>
+<h3 id="系统集成能力">系统集成能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#系统集成能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>把传感器、控制器、执行器、通信网络集成一个系统。</p>
+<p>怎么培养：做完整的控制系统项目，从方案设计到硬件选型到软件开发到调试优化。</p>
+<p>有什么用：项目经理、系统工程师的必备能力。</p>
+<hr/>
+<h2 id="升学就业">升学就业<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#升学就业" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h2 id="深造">深造<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#深造" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h2 id="保研">保研<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#保研" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>985/211的自动化类专业，保研率一般在10%-20%之间。前提是GPA排名靠前（通常前15%），无挂科记录。</p>
+<p>加分项：竞赛获奖（智能车、机器人、挑战杯等）、科研经历、项目经验。</p>
+<p>方向建议：控制科学与工程、机器人工程、智能科学与技术、人工智能等。</p>
+<h2 id="考研">考研<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#考研" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>2025年控制科学与工程学术硕士国家线是273分（工科），控制工程专硕也是273分。985高校分数线普遍在300-350之间。</p>
+<p>初试科目：政治、英语一/英语二、数学一/数学二、专业课（自控原理/电路/信号等）。</p>
+<p>难度评估：竞争比计算机缓和很多，但顶尖院校（清华、浙大、上交、哈工大）也很卷。</p>
+<h3 id="留学">留学<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#留学" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>美国：MIT、Stanford、UC Berkeley的控制/机器人方向是顶尖选择。</p>
+<p>欧洲：代尔夫特理工（荷兰）、KTH（瑞典）、慕尼黑工业大学（德国）都有不错的自动化/机器人方向。</p>
+<p>香港/新加坡：港科大、港中文、新加坡国立、南洋理工，性价比高。</p>
+<h2 id="就业方向">就业方向<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#就业方向" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="工业自动化">工业自动化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#工业自动化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>自动化工程师</strong>：做PLC编程、工控系统集成、调试维护。薪资：8K-18K/月（应届生），有经验后15K-30K。</p>
+<p><strong>电气工程师</strong>：做电气图纸设计、电气柜组装、现场调试。薪资：8K-16K/月，技术扎实的老工程师可达20K+。</p>
+<p><strong>工控系统集成商</strong>：西门子、ABB、施耐德等外资企业，或汇川、英威腾等国内龙头。</p>
+<h3 id="机器人行业">机器人行业<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#机器人行业" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>机器人算法工程师</strong>：做运动控制、路径规划、SLAM等。薪资：大厂20K-45K/月，顶尖人才更高。</p>
+<p><strong>机器人应用工程师</strong>：做机器人集成、调试、维护。薪资：10K-20K/月，需求量大。</p>
+<p><strong>机器人销售/技术支持</strong>：懂技术又懂沟通的可以做这个方向。</p>
+<h3 id="新能源汽车电子">新能源/汽车电子<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#新能源汽车电子" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>BMS工程师</strong>：做电池管理系统。薪资：12K-25K/月，新能源核心岗位。</p>
+<p><strong>VCU工程师</strong>：做整车控制单元。薪资：12K-25K/月，汽车行业。</p>
+<p><strong>电机控制工程师</strong>：做电机驱动控制。薪资：12K-28K/月，制造业。</p>
+<h3 id="央企研究所">央企/研究所<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#央企研究所" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>军工研究所</strong>：航天科技、航天科工、中船重工等研究所，稳定但有保密要求。</p>
+<p><strong>电网/能源央企</strong>：国家电网、南方电网、华能等，有对口岗位。</p>
+<p><strong>轨道交通</strong>：中国中车、各铁路局、城市地铁公司，稳定。</p>
+<hr/>
+<h2 id="避坑点">避坑点<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#避坑点" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="自动控制原理没学明白后面全是坑">自动控制原理没学明白，后面全是坑<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#自动控制原理没学明白后面全是坑" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>控制理论是自动化的核心，PID、稳定性分析、校正设计这些没搞懂，后面的PLC、过程控制、运动控制全部受影响。很多同学只背公式不理解，结果做项目的时候调参全靠蒙。</p>
+<p><strong>怎么避</strong>：理解PID三个参数（Kp、Ki、Kd）的物理意义，自己动手调一调。稳定性分析、根轨迹这些概念要在Simulink里跑一跑才有感觉。</p>
+<h3 id="重硬件轻软件或重软件轻硬件">重硬件轻软件，或重软件轻硬件<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#重硬件轻软件或重软件轻硬件" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>自动化是”软硬结合”的专业，只懂硬件或只懂软件都有问题。纯硬件工资低、机会少；纯软件你又竞争不过计算机专业的。</p>
+<p><strong>怎么避</strong>：软硬都要学，但可以有所侧重。硬件方向也要会PLC编程，软件方向也要懂电气原理和传感器。</p>
+<h3 id="对编程重视不够">对编程重视不够<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#对编程重视不够" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>很多同学觉得自动化是”电气”专业，编程不重要。结果找工作的发现，面试都要考编程（尤其是大厂）。</p>
+<p><strong>怎么避</strong>：把C语言和Python学扎实，刷刷算法题（不用像计算机那么高强度，但基本能力要有）。</p>
+<hr/>
+<h2 id="与ai新产业结合">与AI新产业结合<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#与ai新产业结合" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="ai如何影响这个专业">AI如何影响这个专业<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai如何影响这个专业" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>AI对自动化专业的冲击是巨大的，也是机遇：</p>
+<p><strong>工业智能化</strong>：AI视觉检测、AI工艺优化、AI预测性维护……工厂正在从”自动化”向”智能化”升级。</p>
+<p><strong>机器人2.0</strong>：传统的工业机器人只能做固定动作，AI让机器人有了”眼睛”和”大脑”，能自主感知和决策。人形机器人、服务机器人、协作机器人都是这个方向。</p>
+<p><strong>自动驾驶</strong>：自动驾驶本质是自动化的极致——感知识别、决策规划、运动控制，全是自动化的活儿。</p>
+<h3 id="新兴岗位">新兴岗位<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#新兴岗位" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>AI控制算法工程师</strong>：用深度学习、强化学习做控制器设计，比传统PID更智能。薪资高，门槛也高。</p>
+<p><strong>机器人感知工程师</strong>：做视觉感知、激光雷达感知、传感器融合等。薪资20K-45K/月。</p>
+<p><strong>工业AI工程师</strong>：做工厂的AI应用——视觉检测、缺陷分类、预测性维护等。需求量大。</p>
+<p><strong>自动驾驶算法工程师</strong>：做感知、规划、控制等岗位。薪资高，但竞争也激烈。</p>
+<h3 id="如何准备ai技能">如何准备AI技能<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#如何准备ai技能" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>学Python和机器学习基础</strong>：这是AI的入门，coursera上吴恩达的课是经典入门课。</p>
+<p><strong>学深度学习框架</strong>：PyTorch或TensorFlow至少要会一个，能跑demo、做微调。</p>
+<p><strong>做AI+控制的交叉项目</strong>：比如用强化学习训练一个平衡小车，或者用视觉做工件分拣。动手做比光看书有用。</p>
+<p><strong>关注AI控制和机器人方向的前沿</strong>：多读论文、多看技术博客、关注顶会（ICRA、IROS、CoRL等）。</p>
+<hr/>
+<h2 id="推荐阅读">推荐阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#推荐阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="入门">入门<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#入门" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>《自动控制原理》——胡寿松</strong>——国内自动控制经典教材，但比较枯燥，配合视频课程看效果更好。</p>
+<p><strong>《PLC自学手册》</strong>——PLC入门经典，实操性强。</p>
+<p><strong>《Arduino开发实战指南》</strong>——Arduino入门，建立对嵌入式控制的兴趣。</p>
+<h3 id="进阶">进阶<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#进阶" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>《现代控制理论》——刘豹</strong>——状态空间、状态反馈、观测器设计等进阶内容。</p>
+<p><strong>《电机拖动基础》</strong>——电机原理和拖动系统，打牢硬件基础。</p>
+<p><strong>《运动控制系统》</strong>——运动控制的经典教材，伺服控制、轨迹规划等内容。</p>
+<h3 id="行业">行业<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#行业" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>《工业4.0：即将到来的第三次工业革命》</strong>——理解制造业转型升级的大背景。</p>
+<p><strong>《机器人时代》</strong>——马丁·福特写的，讲机器人对就业和经济的影响。</p>
+<p><strong>《我在硅谷管芯片》</strong>——芯片行业老兵写的，但自动化方向也能借鉴职业发展思路。</p>
+<hr/>
+
+<hr/>
+<h2 id="继续阅读导航">继续阅读导航<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#继续阅读导航" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="上级目录">上级目录<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上级目录" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../../0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="0000_目录索引" class="internal alias" data-slug="0000_目录索引">全库目录索引</a></li>
+<li><a href="../../../1002中国大学的专业规划/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/0000_目录索引" class="internal alias" data-slug="1002中国大学的专业规划/0000_目录索引">1002中国大学的专业规划 目录索引</a></li>
+<li><a href="../../../1002中国大学的专业规划/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/0000_目录索引" class="internal alias" data-slug="1002中国大学的专业规划/0000_目录索引">08工学类 目录索引</a></li>
+<li><a href="../../../1002中国大学的专业规划/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/自动化类/0000_目录索引" class="internal alias" data-slug="1002中国大学的专业规划/0000_目录索引">自动化类 目录索引</a></li>
+</ul>
+<h3 id="同目录索引">同目录索引<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同目录索引" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../../1002中国大学的专业规划/0000_目录索引" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/自动化类/0000_目录索引" class="internal alias" data-slug="1002中国大学的专业规划/0000_目录索引">自动化类 目录索引</a></li>
+</ul>
+<h3 id="跨库关联">跨库关联<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#跨库关联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/自动化" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/自动化类/自动化" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/自动化类/自动化">专业规划：自动化：自动化</a></li>
+<li><a href="../../../1001上百大学四年的规划案例/案例156-自动化-保研浙江大学" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例156-自动化-保研浙江大学" class="internal alias" data-slug="1001上百大学四年的规划案例/案例156-自动化-保研浙江大学">案例：自动化：案例156-自动化-保研浙江大学</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">竞赛：0000竞赛高价值信息差</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">竞赛：1000「高价值」竞赛信息获取全面指南</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧">竞赛：1000「高价值」竞赛成果转化与简历文书撰写技巧</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南">竞赛：1000「高价值」竞赛团队组建与分工协作指南</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习">竞赛：竞赛经验分享与人物访谈：向成功者学习</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">科研：1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">科研：本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">科研：1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研论文撰写与投稿流程">科研：1000「高价值」科研论文撰写与投稿流程</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/科研经验分享与人物访谈：本科生科研成功案例与经验">科研：科研经验分享与人物访谈：本科生科研成功案例与经验</a></li>
+</ul>
+<h3 id="同主题推荐">同主题推荐<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#同主题推荐" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/自动化" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/自动化类/自动化" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/自动化类/自动化">自动化</a></li>
+<li><a href="../../../1001上百大学四年的规划案例/案例156-自动化-保研浙江大学" data-graph-syntax="wikilink" data-graph-raw="1001上百大学四年的规划案例/案例156-自动化-保研浙江大学" class="internal alias" data-slug="1001上百大学四年的规划案例/案例156-自动化-保研浙江大学">案例156-自动化-保研浙江大学</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/0000竞赛高价值信息差">0000竞赛高价值信息差</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛信息获取全面指南">1000「高价值」竞赛信息获取全面指南</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛成果转化与简历文书撰写技巧">1000「高价值」竞赛成果转化与简历文书撰写技巧</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/1000「高价值」竞赛团队组建与分工协作指南">1000「高价值」竞赛团队组建与分工协作指南</a></li>
+<li><a href="../../../0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习" class="internal alias" data-slug="0002大二大三核心信息差/3.【竞赛】高价值信息差/竞赛经验分享与人物访谈：向成功者学习">竞赛经验分享与人物访谈：向成功者学习</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」科研基本认知与规划">1000「高价值」科研基本认知与规划</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/本科生科研入门：如何联系导师与进入实验室">本科生科研入门：如何联系导师与进入实验室</a></li>
+<li><a href="../../../0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" data-graph-syntax="wikilink" data-graph-raw="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南" class="internal alias" data-slug="0002大二大三核心信息差/6.【进行科研】高价值信息差/1000「高价值」文献阅读与综述撰写：科研基础能力构建指南">1000「高价值」文献阅读与综述撰写：科研基础能力构建指南</a></li>
+</ul>
+<h3 id="相关标签">相关标签<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关标签" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><code>中国大学的专业规划</code></li>
+<li><code>工学类</code></li>
+<li><code>自动化类</code></li>
+<li><code>竞赛</code></li>
+<li><code>科研</code></li>
+<li><code>实习</code></li>
+<li><code>就业</code></li>
+<li><code>考研</code></li>
+<li><code>保研</code></li>
+<li><code>留学</code></li>
+<li><code>考公考编</code></li>
+<li><code>创业</code></li>
+</ul>
+<h3 id="下一步阅读">下一步阅读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#下一步阅读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/工业智能" data-graph-syntax="wikilink" data-graph-raw="1002中国大学的专业规划/08工学类/自动化类/工业智能" class="internal alias" data-slug="1002中国大学的专业规划/08工学类/自动化类/工业智能">下一篇：工业智能</a></li>
+</ul>
+</article></div><hr/><div class="page-footer" data-reading-slot="after-content"></div></main><aside class="right sidebar" aria-label="上下文工具"><div class="graph-dock-slot" data-shell-slot="graph-dock"><aside class="graph-dock" data-graph-surface="dock" data-graph-auto-mount="intersection-idle" data-graph-renderer-id="article-graph-canvas-v1" data-node-count="0" data-label-count="0" data-visual-edge-count="0" style="--graph-dock-min-height:160px;--graph-dock-height:180px;--graph-dock-max-height:52vh" aria-label="当前文章关系图谱"><div class="graph-dock-heading"><div class="graph-dock-heading-copy"><p class="graph-dock-kicker"><span aria-hidden="true"></span>文章关系导航</p><h2 id="graph-dock-title">当前文章关系</h2></div><div class="graph-dock-counts" aria-live="polite"><span class="graph-dock-count-chip"><strong data-graph-count="nodes">0</strong><small>节点</small></span><span class="graph-dock-count-chip"><strong data-graph-count="visual-edges">0</strong><small>关系</small></span></div></div><div class="graph-dock-toolbar" role="toolbar" aria-label="文章知识图谱工具栏"><a class="internal" data-graph-action="fullscreen" href="../../../关系图谱总览"><span class="graph-dock-cta-label">打开全量图谱</span><span class="graph-dock-cta-arrow" aria-hidden="true">↗</span></a></div><div class="graph-dock-normal-host" data-graph-normal-host="true"><div class="graph-dock-viewport" data-graph-viewport="true" data-graph-renderer-id="article-graph-canvas-v1" aria-label="当前文章局部知识图谱"></div><button type="button" class="graph-dock-resize" data-graph-resize-handle="true" aria-label="调整图谱高度"></button></div><p class="graph-dock-status" data-graph-status="true" role="status" aria-live="polite">图谱将在进入视口或浏览器空闲时自动加载</p><details class="graph-accessibility"><summary>键盘浏览关联节点</summary><div class="graph-accessibility-content" aria-labelledby="graph-accessibility-title"><h2 id="graph-accessibility-title">文章关联节点导航</h2><p>可使用方向键、Home、End、Page Up 和 Page Down 浏览关联节点。</p><div data-graph-accessibility-list="true"></div></div></details></aside></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1874" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#自动化类工科万金油智能时代的控制中枢" data-for="自动化类工科万金油智能时代的控制中枢">自动化类:工科万金油，智能时代的”控制中枢”</a></li><li class="depth-1"><a href="#专业定位" data-for="专业定位">专业定位</a></li><li class="depth-1"><a href="#这个专业到底研究什么" data-for="这个专业到底研究什么">这个专业到底研究什么</a></li><li class="depth-2"><a href="#国家政策定位" data-for="国家政策定位">国家政策定位</a></li><li class="depth-2"><a href="#二级方向有哪些" data-for="二级方向有哪些">二级方向有哪些</a></li><li class="depth-2"><a href="#行业规模和市场需求" data-for="行业规模和市场需求">行业规模和市场需求</a></li><li class="depth-1"><a href="#适合人群" data-for="适合人群">适合人群</a></li><li class="depth-1"><a href="#适合的人" data-for="适合的人">适合的人</a></li><li class="depth-1"><a href="#不适合的人" data-for="不适合的人">不适合的人</a></li><li class="depth-1"><a href="#四年路线图" data-for="四年路线图">四年路线图</a></li><li class="depth-1"><a href="#核心课程" data-for="核心课程">核心课程</a></li><li class="depth-2"><a href="#自动控制原理" data-for="自动控制原理">自动控制原理</a></li><li class="depth-2"><a href="#电机拖动与变频技术" data-for="电机拖动与变频技术">电机拖动与变频技术</a></li><li class="depth-2"><a href="#电力电子技术" data-for="电力电子技术">电力电子技术</a></li><li class="depth-2"><a href="#plc原理及应用" data-for="plc原理及应用">PLC原理及应用</a></li><li class="depth-2"><a href="#过程控制运动控制" data-for="过程控制运动控制">过程控制/运动控制</a></li><li class="depth-2"><a href="#计算机控制技术" data-for="计算机控制技术">计算机控制技术</a></li><li class="depth-1"><a href="#能力栈" data-for="能力栈">能力栈</a></li><li class="depth-2"><a href="#plc编程能力" data-for="plc编程能力">PLC编程能力</a></li><li class="depth-2"><a href="#运动控制能力" data-for="运动控制能力">运动控制能力</a></li><li class="depth-2"><a href="#编程能力" data-for="编程能力">编程能力</a></li><li class="depth-2"><a href="#机器视觉能力" data-for="机器视觉能力">机器视觉能力</a></li><li class="depth-2"><a href="#系统集成能力" data-for="系统集成能力">系统集成能力</a></li><li class="depth-1"><a href="#升学就业" data-for="升学就业">升学就业</a></li><li class="depth-1"><a href="#深造" data-for="深造">深造</a></li><li class="depth-1"><a href="#保研" data-for="保研">保研</a></li><li class="depth-1"><a href="#考研" data-for="考研">考研</a></li><li class="depth-2"><a href="#留学" data-for="留学">留学</a></li><li class="depth-1"><a href="#就业方向" data-for="就业方向">就业方向</a></li><li class="depth-2"><a href="#工业自动化" data-for="工业自动化">工业自动化</a></li><li class="depth-2"><a href="#机器人行业" data-for="机器人行业">机器人行业</a></li><li class="depth-2"><a href="#新能源汽车电子" data-for="新能源汽车电子">新能源/汽车电子</a></li><li class="depth-2"><a href="#央企研究所" data-for="央企研究所">央企/研究所</a></li><li class="depth-1"><a href="#避坑点" data-for="避坑点">避坑点</a></li><li class="depth-2"><a href="#自动控制原理没学明白后面全是坑" data-for="自动控制原理没学明白后面全是坑">自动控制原理没学明白，后面全是坑</a></li><li class="depth-2"><a href="#重硬件轻软件或重软件轻硬件" data-for="重硬件轻软件或重软件轻硬件">重硬件轻软件，或重软件轻硬件</a></li><li class="depth-2"><a href="#对编程重视不够" data-for="对编程重视不够">对编程重视不够</a></li><li class="depth-1"><a href="#与ai新产业结合" data-for="与ai新产业结合">与AI新产业结合</a></li><li class="depth-2"><a href="#ai如何影响这个专业" data-for="ai如何影响这个专业">AI如何影响这个专业</a></li><li class="depth-2"><a href="#新兴岗位" data-for="新兴岗位">新兴岗位</a></li><li class="depth-2"><a href="#如何准备ai技能" data-for="如何准备ai技能">如何准备AI技能</a></li><li class="depth-1"><a href="#推荐阅读" data-for="推荐阅读">推荐阅读</a></li><li class="depth-2"><a href="#入门" data-for="入门">入门</a></li><li class="depth-2"><a href="#进阶" data-for="进阶">进阶</a></li><li class="depth-2"><a href="#行业" data-for="行业">行业</a></li><li class="depth-1"><a href="#继续阅读导航" data-for="继续阅读导航">继续阅读导航</a></li><li class="depth-2"><a href="#上级目录" data-for="上级目录">上级目录</a></li><li class="depth-2"><a href="#同目录索引" data-for="同目录索引">同目录索引</a></li><li class="depth-2"><a href="#跨库关联" data-for="跨库关联">跨库关联</a></li><li class="depth-2"><a href="#同主题推荐" data-for="同主题推荐">同主题推荐</a></li><li class="depth-2"><a href="#相关标签" data-for="相关标签">相关标签</a></li><li class="depth-2"><a href="#下一步阅读" data-for="下一步阅读">下一步阅读</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/工业智能" class="internal">工业智能</a></li><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/智能工程与创意设计" class="internal">智能工程与创意设计</a></li><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/智能装备与系统" class="internal">智能装备与系统</a></li><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/机器人工程" class="internal">机器人工程</a></li><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/自动化" class="internal">自动化</a></li><li><a href="../../../1002中国大学的专业规划/08工学类/自动化类/轨道交通信号与控制" class="internal">轨道交通信号与控制</a></li><li class="overflow-end"></li></ul></div></aside><footer class><p>引航者知识库 © 2026</p><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../postscript.js" type="module" data-persist="true"></script></html>
