@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "university-map-index/v1",
+  "contentReleaseId": "UNIV-2026-06-17-fe71eb2e4774801b23dc6b3188fb6f05a2363c2aa8bc832b09f671e97e8268db",
+  "baseDatasetReleaseId": "MOE-2026-06-17",
+  "effectiveDate": "2026-06-17",
+  "schoolCount": 3196,
+  "counts": {
+    "total": 3196
+  },
+  "provinces": [
+    {
+      "code": "11",
+      "province": "北京市",
+      "schoolCount": 115,
+      "cityCount": 2
+    },
+    {
+      "code": "12",
+      "province": "天津市",
+      "schoolCount": 68,
+      "cityCount": 2
+    },
+    {
+      "code": "13",
+      "province": "河北省",
+      "schoolCount": 138,
+      "cityCount": 13
+    },
+    {
+      "code": "14",
+      "province": "山西省",
+      "schoolCount": 91,
+      "cityCount": 12
+    },
+    {
+      "code": "15",
+      "province": "内蒙古自治区",
+      "schoolCount": 56,
+      "cityCount": 13
+    },
+    {
+      "code": "21",
+      "province": "辽宁省",
+      "schoolCount": 132,
+      "cityCount": 15
+    },
+    {
+      "code": "22",
+      "province": "吉林省",
+      "schoolCount": 82,
+      "cityCount": 10
+    },
+    {
+      "code": "23",
+      "province": "黑龙江省",
+      "schoolCount": 97,
+      "cityCount": 14
+    },
+    {
+      "code": "31",
+      "province": "上海市",
+      "schoolCount": 81,
+      "cityCount": 2
+    },
+    {
+      "code": "32",
+      "province": "江苏省",
+      "schoolCount": 183,
+      "cityCount": 15
+    },
+    {
+      "code": "33",
+      "province": "浙江省",
+      "schoolCount": 119,
+      "cityCount": 12
+    },
+    {
+      "code": "34",
+      "province": "安徽省",
+      "schoolCount": 132,
+      "cityCount": 17
+    },
+    {
+      "code": "35",
+      "province": "福建省",
+      "schoolCount": 93,
+      "cityCount": 10
+    },
+    {
+      "code": "36",
+      "province": "江西省",
+      "schoolCount": 124,
+      "cityCount": 12
+    },
+    {
+      "code": "37",
+      "province": "山东省",
+      "schoolCount": 180,
+      "cityCount": 17
+    },
+    {
+      "code": "41",
+      "province": "河南省",
+      "schoolCount": 192,
+      "cityCount": 19
+    },
+    {
+      "code": "42",
+      "province": "湖北省",
+      "schoolCount": 147,
+      "cityCount": 17
+    },
+    {
+      "code": "43",
+      "province": "湖南省",
+      "schoolCount": 159,
+      "cityCount": 15
+    },
+    {
+      "code": "44",
+      "province": "广东省",
+      "schoolCount": 181,
+      "cityCount": 22
+    },
+    {
+      "code": "45",
+      "province": "广西壮族自治区",
+      "schoolCount": 97,
+      "cityCount": 15
+    },
+    {
+      "code": "46",
+      "province": "海南省",
+      "schoolCount": 30,
+      "cityCount": 9
+    },
+    {
+      "code": "50",
+      "province": "重庆市",
+      "schoolCount": 80,
+      "cityCount": 2
+    },
+    {
+      "code": "51",
+      "province": "四川省",
+      "schoolCount": 157,
+      "cityCount": 22
+    },
+    {
+      "code": "52",
+      "province": "贵州省",
+      "schoolCount": 83,
+      "cityCount": 10
+    },
+    {
+      "code": "53",
+      "province": "云南省",
+      "schoolCount": 92,
+      "cityCount": 17
+    },
+    {
+      "code": "54",
+      "province": "西藏自治区",
+      "schoolCount": 8,
+      "cityCount": 4
+    },
+    {
+      "code": "61",
+      "province": "陕西省",
+      "schoolCount": 112,
+      "cityCount": 11
+    },
+    {
+      "code": "62",
+      "province": "甘肃省",
+      "schoolCount": 53,
+      "cityCount": 15
+    },
+    {
+      "code": "63",
+      "province": "青海省",
+      "schoolCount": 15,
+      "cityCount": 4
+    },
+    {
+      "code": "64",
+      "province": "宁夏回族自治区",
+      "schoolCount": 25,
+      "cityCount": 5
+    },
+    {
+      "code": "65",
+      "province": "新疆维吾尔自治区",
+      "schoolCount": 74,
+      "cityCount": 25
+    }
+  ],
+  "displayRegions": [
+    {
+      "code": "71",
+      "province": "台湾省",
+      "schoolCount": 0,
+      "cityCount": 0,
+      "catalogueStatus": "excluded-from-moe-2026",
+      "note": "教育部2026全国高等学校名单未包含台湾地区高等学校；本地图先展示区域，学校目录需独立数据集接入。"
+    },
+    {
+      "code": "81",
+      "province": "香港特别行政区",
+      "schoolCount": 0,
+      "cityCount": 0,
+      "catalogueStatus": "excluded-from-moe-2026",
+      "note": "教育部2026全国高等学校名单未包含香港特别行政区高等学校；本地图先展示区域，学校目录需独立数据集接入。"
+    },
+    {
+      "code": "82",
+      "province": "澳门特别行政区",
+      "schoolCount": 0,
+      "cityCount": 0,
+      "catalogueStatus": "excluded-from-moe-2026",
+      "note": "教育部2026全国高等学校名单未包含澳门特别行政区高等学校；本地图先展示区域，学校目录需独立数据集接入。"
+    }
+  ],
+  "tagDefinitions": {
+    "level_bachelor": {
+      "code": "level_bachelor",
+      "label": "本科",
+      "group": "official_level",
+      "filterable": true
+    },
+    "level_vocational": {
+      "code": "level_vocational",
+      "label": "专科",
+      "group": "official_level",
+      "filterable": true
+    },
+    "double_first_class_round2": {
+      "code": "double_first_class_round2",
+      "label": "双一流",
+      "group": "national_project",
+      "filterable": true
+    },
+    "project_211": {
+      "code": "project_211",
+      "label": "211工程",
+      "group": "national_project",
+      "filterable": true
+    },
+    "project_985": {
+      "code": "project_985",
+      "label": "985工程",
+      "group": "national_project",
+      "filterable": true
+    },
+    "level_adult": {
+      "code": "level_adult",
+      "label": "成人高校",
+      "group": "official_level",
+      "filterable": true
+    }
+  },
+  "tagCounts": {
+    "level_bachelor": 1412,
+    "level_vocational": 1540,
+    "double_first_class_round2": 144,
+    "project_211": 112,
+    "project_985": 38,
+    "level_adult": 244
+  },
+  "classificationPolicy": null
+}

@@ -2,7 +2,7 @@
   const app = document.querySelector("#university-app")
   if (!app) return
 
-  const base = `/static/universities/releases/${app.dataset.contentReleaseId}`
+  const base = `/langjian-knowledge/static/universities/releases/${app.dataset.contentReleaseId}`
   const state = {
     index: null,
     geometry: null,
@@ -75,7 +75,7 @@
     if (category) params.set("category", category)
     if (tag) params.set("tag", tag)
     if (school) params.set("school", school)
-    return `/university-map${params.size ? `?${params}` : ""}`
+    return `/langjian-knowledge/university-map/${params.size ? `?${params}` : ""}`
   }
 
   function writeHistory(method = "replace", school = "") {
@@ -263,15 +263,36 @@
     try {
       const data = code ? await getJson(`provinces/${code}.json`) : null
       if (token !== state.provinceRequest) return
-      state.provinceSchools = data ? data.cities.flatMap((city) => city.schools) : []
+      if (data && Array.isArray(data.cities)) {
+        state.provinceSchools = data.cities.flatMap((city) => city.schools)
+      } else if (code) {
+        // Static deployment fallback: global search index already contains all
+        // public school summaries, so no per-province request is required.
+        state.provinceSchools = state.allSchools.filter((item) => item.provinceCode === code)
+      } else {
+        state.provinceSchools = []
+      }
       $("#province-select").value = state.province
       renderGeometry()
       renderProvinces()
       renderSchools()
-      $("#map-status").textContent = data ? `${data.province} · ${data.schoolCount} 所高校` : `全国 · ${state.index.schoolCount} 所高校`
+      const provinceName = state.index.provinces.find((item) => item.code === code)?.province
+      const count = code ? state.provinceSchools.length : state.index.schoolCount
+      $("#map-status").textContent = code ? `${provinceName || "当前地区"} · ${count} 所高校` : `全国 · ${state.index.schoolCount} 所高校`
       if (syncUrl) scheduleHistory("replace")
     } catch (error) {
-      if (token === state.provinceRequest) $("#map-status").innerHTML = `<span class="error">${esc(error.message)}</span>`
+      if (token !== state.provinceRequest) return
+      if (code && Array.isArray(state.allSchools)) {
+        state.provinceSchools = state.allSchools.filter((item) => item.provinceCode === code)
+        $("#province-select").value = state.province
+        renderGeometry()
+        renderProvinces()
+        renderSchools()
+        $("#map-status").textContent = `${selectedProvinceName()} · ${state.provinceSchools.length} 所高校`
+        if (syncUrl) scheduleHistory("replace")
+      } else {
+        $("#map-status").innerHTML = `<span class="error">${esc(error.message)}</span>`
+      }
     }
   }
 
@@ -380,10 +401,21 @@
     const content = $("#drawer-content")
     content.innerHTML = `<p class="muted">正在加载官方资料…</p>`
     try {
-      const school = await getJson(`schools/${id}.json`)
+      let school
+      try {
+        school = await getJson(`schools/${id}.json`)
+      } catch (detailError) {
+        const summary = state.allSchools.find((item) => item.universityId === id)
+        if (!summary) throw detailError
+        school = {
+          ...summary,
+          officialWebsite: summary.officialWebsite ? { value: summary.officialWebsite } : null,
+          sources: [],
+        }
+      }
       if (token !== state.schoolRequest) return
       const officialHref = safeHref(school.officialWebsite?.value)
-      const detailHref = `/universities/${school.universityId}`
+      const detailHref = `/langjian-knowledge/university-map/?school=${encodeURIComponent(school.universityId)}`
       $("#school-result-meta").textContent = `${school.province || "地域待补"} · ${statusText(school.researchStatus)}`
       content.innerHTML = `<div class="school-hero"><div><h2>${esc(school.name)}</h2><p class="muted">${esc(school.province)} · ${esc(school.city || "所在地待补充")} · ${esc(school.pilotType || "官方资料")}</p></div><a class="detail-open" href="${esc(detailHref)}">独立打开</a></div><div class="detail-grid"><div><span>学校类型</span><b>${esc(school.institutionCategory)}</b></div><div><span>办学层次</span><b>${esc(school.educationLevel || "待补充")}</b></div><div><span>主管部门</span><b>${esc(school.supervisingAuthority || "待补充")}</b></div><div><span>资料状态</span><b>${esc(statusText(school.researchStatus))}</b></div></div>${renderClassification(school)}${officialHref ? `<p><a href="${esc(officialHref)}" target="_blank" rel="noopener">访问学校官网</a></p>` : ""}${renderDocument(school) || renderFallbackDetail(school)}${renderAllSources(school)}`
       if (push) scheduleHistory("push", id)
