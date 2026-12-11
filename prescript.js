@@ -11,3 +11,14 @@
   style.textContent="[data-auth-status]{display:none!important}";
   (document.head||document.documentElement).appendChild(style);
 })();
+
+/* 强制整页跳转到实习就业专题子站：Quartz router 会把同域跨目录链接当站内页做 SPA 替换，
+   导致子站脚本不执行。捕获阶段截断事件，交给浏览器默认导航。 */
+(function(){
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    var a = t && t.closest ? t.closest('a[href*="yinhangzhe-shixiknowledge"]') : null;
+    if (!a) return;
+    e.stopImmediatePropagation();
+  }, true);
+})();
