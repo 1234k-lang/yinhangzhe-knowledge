@@ -3,10 +3,10 @@
   try{
     Object.defineProperty(window,"__quartzGraphV3BasePath",{
       configurable:true,
-      get:function(){return "/langjian-knowledge/static/graph-v3/";},
+      get:function(){return "/yinhangzhe-knowledge/static/graph-v3/";},
       set:function(){}
     });
-  }catch(e){window.__quartzGraphV3BasePath="/langjian-knowledge/static/graph-v3/";}
+  }catch(e){window.__quartzGraphV3BasePath="/yinhangzhe-knowledge/static/graph-v3/";}
   var style=document.createElement("style");
   style.textContent="[data-auth-status]{display:none!important}";
   (document.head||document.documentElement).appendChild(style);
